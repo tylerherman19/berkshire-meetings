@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T14:20:44-05:00",
+ "updated": "2026-11-28T12:56:42-05:00",
  "meetings": [
   {
    "town": "Otis",
@@ -325,19 +325,6 @@
    "agenda_url": "https://www.townofbecket.org/conservation-commission/agenda/conservation-commission-agenda-105",
    "minutes_url": "https://www.townofbecket.org/conservation-commission/minutes/conservation-commission-minutes-124",
    "source_url": "https://www.townofbecket.org/conservation-commission/agenda/conservation-commission-agenda-105"
-  },
-  {
-   "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Minutes",
-   "date": "2026-06-09",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": null,
-   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-88",
-   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-88"
   },
   {
    "town": "Egremont",
@@ -819,19 +806,6 @@
    "agenda_url": "https://www.townofbecket.org/planning-board/agenda/planning-board-agenda-amended-1",
    "minutes_url": "https://www.townofbecket.org/planning-board/minutes/planning-board-minutes-103",
    "source_url": "https://www.townofbecket.org/planning-board/agenda/planning-board-agenda-91"
-  },
-  {
-   "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Minutes",
-   "date": "2026-06-24",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": null,
-   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-89",
-   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-89"
   },
   {
    "town": "Richmond",
@@ -2017,19 +1991,6 @@
    "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-67"
   },
   {
-   "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Minutes",
-   "date": "2026-08-11",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": null,
-   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-90",
-   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-90"
-  },
-  {
    "town": "Egremont",
    "board": "Egremont Municipal Housing Trust",
    "title": "Egremont Municipal Housing Trust Regular Meeting (PDF)",
@@ -2784,19 +2745,6 @@
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
   },
   {
-   "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Minutes",
-   "date": "2026-09-08",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": null,
-   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-91",
-   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-91"
-  },
-  {
    "town": "New Marlborough",
    "board": "Board of Health",
    "title": "Board of Health Meeting Agenda",
@@ -3520,7 +3468,7 @@
    "end": null,
    "all_day": false,
    "location": null,
-   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/agenda_10-13-26.pdf",
+   "agenda_url": "https://www.townofbecket.org/parks-recreation-committee/agenda/parks-recreation-committee-agenda-21",
    "minutes_url": null,
    "source_url": "https://www.townofbecket.org/parks-recreation-committee/agenda/parks-recreation-committee-agenda-21"
   },
@@ -3533,7 +3481,7 @@
    "end": null,
    "all_day": false,
    "location": null,
-   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/2026_oct_13_historical_commission_agenda.pdf",
+   "agenda_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-69",
    "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-92",
    "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-69"
   },
@@ -3549,19 +3497,6 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
-  },
-  {
-   "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Minutes",
-   "date": "2026-10-13",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": null,
-   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-92",
-   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-92"
   },
   {
    "town": "Egremont",
@@ -4866,19 +4801,6 @@
   {
    "town": "Egremont",
    "board": "Select Board",
-   "title": "Select Board Regular Meeting (PDF)",
-   "date": "2026-11-17",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_11172026-2064",
-   "minutes_url": null,
-   "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
-  },
-  {
-   "town": "Egremont",
-   "board": "Select Board",
    "title": "Select Board Executive Session (PDF)",
    "date": "2026-11-17",
    "start": null,
@@ -4886,6 +4808,19 @@
    "all_day": false,
    "location": null,
    "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_11172026-2061",
+   "minutes_url": null,
+   "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
+   "town": "Egremont",
+   "board": "Select Board",
+   "title": "Select Board Regular Meeting (PDF)",
+   "date": "2026-11-17",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_11172026-2064",
    "minutes_url": null,
    "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
   },
@@ -5031,45 +4966,6 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://www.richmondma.org/agendas_and_minutes/2026.php"
-  },
-  {
-   "town": "Monterey",
-   "board": "Cemetery Commission",
-   "title": "Cemetery Commission Meeting",
-   "date": "2026-11-19",
-   "start": "09:30",
-   "end": "09:30",
-   "all_day": false,
-   "location": "Monterey Town Hall Meeting Room 435 Main Road Monterey MA 01245 United States",
-   "agenda_url": null,
-   "minutes_url": null,
-   "source_url": "https://www.montereyma.gov/cemetery-commission/events/46516"
-  },
-  {
-   "town": "Monterey",
-   "board": "Conservation Commission",
-   "title": "Conservation Committee Meeting",
-   "date": "2026-11-19",
-   "start": "17:00",
-   "end": "18:30",
-   "all_day": false,
-   "location": null,
-   "agenda_url": null,
-   "minutes_url": null,
-   "source_url": "https://www.montereyma.gov/conservation-commission/events/46326"
-  },
-  {
-   "town": "Monterey",
-   "board": "Lake Garfield Committee",
-   "title": "Lake Garfield Committee Meeting",
-   "date": "2026-11-19",
-   "start": "19:00",
-   "end": "19:00",
-   "all_day": false,
-   "location": "REMOTE ONLY United States",
-   "agenda_url": null,
-   "minutes_url": null,
-   "source_url": "https://www.montereyma.gov/lake-garfield-committee/events/46711"
   },
   {
    "town": "Egremont",
@@ -5394,7 +5290,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=510&month=11&year=2026&day=27&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=510&month=11&year=2026&day=28&calType=0"
   },
   {
    "town": "Alford",
@@ -5407,7 +5303,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=646&month=11&year=2026&day=27&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=646&month=11&year=2026&day=28&calType=0"
   },
   {
    "town": "Otis",
@@ -5447,6 +5343,19 @@
    "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_11302026-558",
    "minutes_url": null,
    "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
+   "town": "Monterey",
+   "board": "Select Board",
+   "title": "Select Board Meeting",
+   "date": "2026-12-01",
+   "start": "18:00",
+   "end": "18:00",
+   "all_day": false,
+   "location": "Town Hall Meeting Room 435 Main Road Monterey MA 01245 United States",
+   "agenda_url": null,
+   "minutes_url": null,
+   "source_url": "https://www.montereyma.gov/select-board/events/46766"
   },
   {
    "town": "Sandisfield",
@@ -6362,14 +6271,14 @@
  "towns": {
   "Otis": 61,
   "New Marlborough": 77,
-  "Becket": 117,
+  "Becket": 112,
   "Richmond": 68,
   "Egremont": 83,
   "BHRSD": 18,
   "SBRSD": 6,
   "Sheffield": 2,
-  "Monterey": 21,
   "Sandisfield": 32,
+  "Monterey": 19,
   "Tyringham": 1,
   "Great Barrington": 1,
   "Alford": 2
@@ -6377,96 +6286,96 @@
  "sources": {
   "Sandisfield": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
    "meetings": 32
   },
   "Monterey": {
-   "ok": false,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-26T14:25:09-05:00",
-   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/calendar/day/2026-11-28 (2 more requests failed)",
-   "retained": 21,
-   "meetings": 21
-  },
-  "Great Barrington": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
+   "meetings": 19
+  },
+  "Great Barrington": {
+   "ok": false,
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "error": "Source returned zero records while previously published records are still in range",
+   "retained": 1,
    "meetings": 1
   },
   "Egremont": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
    "meetings": 83
   },
   "New Marlborough": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
    "meetings": 77
   },
   "Sheffield": {
-   "ok": false,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-25T14:45:50-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/minutes-and-agendas",
-   "retained": 2,
+   "ok": true,
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "error": null,
+   "retained": 0,
    "meetings": 2
   },
   "Alford": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
    "meetings": 2
   },
   "Otis": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
    "meetings": 61
   },
   "Tyringham": {
    "ok": false,
-   "checked_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
    "last_success_at": "2026-11-26T14:25:09-05:00",
    "error": "Source returned zero records while previously published records are still in range",
    "retained": 1,
    "meetings": 1
   },
   "Becket": {
-   "ok": false,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-25T14:45:50-05:00",
-   "error": "RuntimeError: board index fetch failed: 403 Client Error: Forbidden for url: https://www.townofbecket.org/minutes-and-agendas",
-   "retained": 117,
-   "meetings": 117
+   "ok": true,
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "error": null,
+   "retained": 0,
+   "meetings": 112
   },
   "Richmond": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
    "meetings": 68
   },
   "BHRSD": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
    "note": "Berkshire Hills Regional School District",
@@ -6474,8 +6383,8 @@
   },
   "SBRSD": {
    "ok": true,
-   "checked_at": "2026-11-27T14:20:44-05:00",
-   "last_success_at": "2026-11-27T14:20:44-05:00",
+   "checked_at": "2026-11-28T12:56:42-05:00",
+   "last_success_at": "2026-11-28T12:56:42-05:00",
    "error": null,
    "retained": 0,
    "note": "District notices reposted by member towns",
