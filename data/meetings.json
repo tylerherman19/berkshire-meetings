@@ -1,58 +1,6 @@
 {
- "updated": "2026-11-28T12:56:42-05:00",
+ "updated": "2026-11-29T13:31:00-05:00",
  "meetings": [
-  {
-   "town": "Otis",
-   "board": "Revitalization Committee",
-   "title": "Revitalization Committee Meeting",
-   "date": "2026-06-01",
-   "start": "10:00",
-   "end": null,
-   "all_day": false,
-   "location": "Town Hall",
-   "agenda_url": null,
-   "minutes_url": null,
-   "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
-  },
-  {
-   "town": "Otis",
-   "board": "Zoning Board",
-   "title": "Zoning Board Meeting",
-   "date": "2026-06-01",
-   "start": "19:00",
-   "end": null,
-   "all_day": false,
-   "location": "1 North Main road, Otis, MA 01253",
-   "agenda_url": null,
-   "minutes_url": null,
-   "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
-  },
-  {
-   "town": "New Marlborough",
-   "board": "Planning Board",
-   "title": "Planning Board Public Hearing Meeting Agenda",
-   "date": "2026-06-01",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_06012026-424",
-   "minutes_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Minutes/_06012026-424",
-   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
-  },
-  {
-   "town": "New Marlborough",
-   "board": "Select Board",
-   "title": "Select Board Meeting Agenda",
-   "date": "2026-06-01",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_06012026-422",
-   "minutes_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Minutes/_06012026-422",
-   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
-  },
   {
    "town": "Becket",
    "board": "Community Preservation Committee",
@@ -3572,7 +3520,7 @@
    "end": null,
    "all_day": false,
    "location": null,
-   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/boh_agenda_1001426.pdf",
+   "agenda_url": "https://www.townofbecket.org/board-health/agenda/board-health-agenda-85",
    "minutes_url": null,
    "source_url": "https://www.townofbecket.org/board-health/agenda/board-health-agenda-85"
   },
@@ -3926,71 +3874,6 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://www.bhrsd.org/sc-meeting-calendar"
-  },
-  {
-   "town": "Egremont",
-   "board": "Conservation Commission",
-   "title": "Conservation Commission Special Meeting (PDF)",
-   "date": "2026-10-29",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_10292026-2045",
-   "minutes_url": null,
-   "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
-  },
-  {
-   "town": "Egremont",
-   "board": "Select Board",
-   "title": "Select Board Closed Session Meeting (PDF)",
-   "date": "2026-10-29",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_10292026-2042",
-   "minutes_url": null,
-   "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
-  },
-  {
-   "town": "New Marlborough",
-   "board": "Conservation Commission",
-   "title": "Conservation Commission Meeting Agenda",
-   "date": "2026-10-29",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_10292026-526",
-   "minutes_url": null,
-   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
-  },
-  {
-   "town": "New Marlborough",
-   "board": "Town Clerk",
-   "title": "Testing Ballots Agenda",
-   "date": "2026-10-29",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_10292026-527",
-   "minutes_url": null,
-   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
-  },
-  {
-   "town": "SBRSD",
-   "board": "School Committee",
-   "title": "Southern Berkshire Regional School District School Committee Meeting (PDF)",
-   "date": "2026-10-29",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_10292026-2046",
-   "minutes_url": null,
-   "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
   },
   {
    "town": "Egremont",
@@ -5282,19 +5165,6 @@
   {
    "town": "Alford",
    "board": "Highway",
-   "title": "Transfer Station",
-   "date": "2026-11-28",
-   "start": "08:00",
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": null,
-   "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=510&month=11&year=2026&day=28&calType=0"
-  },
-  {
-   "town": "Alford",
-   "board": "Highway",
    "title": "Transfer Station Open",
    "date": "2026-11-29",
    "start": "14:00",
@@ -5303,7 +5173,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=646&month=11&year=2026&day=28&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=646&month=11&year=2026&day=29&calType=0"
   },
   {
    "town": "Otis",
@@ -6269,40 +6139,40 @@
   }
  ],
  "towns": {
-  "Otis": 61,
-  "New Marlborough": 77,
   "Becket": 112,
   "Richmond": 68,
-  "Egremont": 83,
+  "Otis": 59,
+  "Egremont": 81,
+  "New Marlborough": 73,
   "BHRSD": 18,
-  "SBRSD": 6,
+  "SBRSD": 5,
   "Sheffield": 2,
   "Sandisfield": 32,
   "Monterey": 19,
   "Tyringham": 1,
   "Great Barrington": 1,
-  "Alford": 2
+  "Alford": 1
  },
  "sources": {
   "Sandisfield": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
    "meetings": 32
   },
   "Monterey": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
    "meetings": 19
   },
   "Great Barrington": {
    "ok": false,
-   "checked_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
    "last_success_at": "2026-11-27T14:20:44-05:00",
    "error": "Source returned zero records while previously published records are still in range",
    "retained": 1,
@@ -6310,47 +6180,47 @@
   },
   "Egremont": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 83
+   "meetings": 81
   },
   "New Marlborough": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 77
+   "meetings": 73
   },
   "Sheffield": {
-   "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
+   "ok": false,
+   "checked_at": "2026-11-29T13:31:00-05:00",
    "last_success_at": "2026-11-28T12:56:42-05:00",
-   "error": null,
+   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/community-preservation-committee/files/community-preservation-plan-2026-2027 (2 more requests failed)",
    "retained": 0,
    "meetings": 2
   },
   "Alford": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 2
+   "meetings": 1
   },
   "Otis": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 61
+   "meetings": 59
   },
   "Tyringham": {
    "ok": false,
-   "checked_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
    "last_success_at": "2026-11-26T14:25:09-05:00",
    "error": "Source returned zero records while previously published records are still in range",
    "retained": 1,
@@ -6358,24 +6228,24 @@
   },
   "Becket": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
    "meetings": 112
   },
   "Richmond": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
    "meetings": 68
   },
   "BHRSD": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
    "note": "Berkshire Hills Regional School District",
@@ -6383,12 +6253,12 @@
   },
   "SBRSD": {
    "ok": true,
-   "checked_at": "2026-11-28T12:56:42-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
+   "checked_at": "2026-11-29T13:31:00-05:00",
+   "last_success_at": "2026-11-29T13:31:00-05:00",
    "error": null,
    "retained": 0,
    "note": "District notices reposted by member towns",
-   "meetings": 6
+   "meetings": 5
   }
  }
 }
