@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:57:57-05:00",
+ "updated": "2026-11-29T14:09:05-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2867,45 +2867,12 @@
    "date_only": true,
    "url": "https://www.townofbecket.org/home/news/becket-swap-shop-closed-today-due-inclement-weather-please-do-not-leave-any-items-outside",
    "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "New Marlborough",
-   "category": "General",
-   "topic": null,
-   "headline": "Town Hall Renovation Project Newsletter 1",
-   "summary": "Please click Town Hall Renovation Newsletter 1 August 28 2026 to read the latest update about the project. For information about the Public Information Center, click HERE .",
-   "posted": "2026-08-31T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.newmarlboroughma.gov/m/newsflash/Home/Detail/120",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Tyringham",
-   "category": "General",
-   "topic": "Board of Health",
-   "headline": "Flu and Covid Clinic 10.15.2026",
-   "summary": null,
-   "posted": "2026-08-31T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.tyringham-ma.gov/m/newsflash/Home/Detail/35",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Becket",
-   "category": "General",
-   "topic": null,
-   "headline": "Buckley Dunton boat ramp will be closed today (Aug. 31) through Sept. 4 for construction.",
-   "summary": null,
-   "posted": "2026-08-31T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofbecket.org/home/news/buckley-dunton-boat-ramp-will-be-closed-today-aug-31-through-sept-4-construction",
-   "first_seen": "2026-09-14T15:25:03-04:00"
   }
  ],
  "towns": {
-  "New Marlborough": 19,
-  "Tyringham": 7,
-  "Becket": 37,
+  "New Marlborough": 18,
+  "Tyringham": 6,
+  "Becket": 36,
   "Sheffield": 9,
   "Sandisfield": 27,
   "Monterey": 12,
@@ -2923,18 +2890,18 @@
    "ok": true,
    "scraped": 35,
    "items": 52,
-   "checked_at": "2026-11-28T20:57:57-05:00",
+   "checked_at": "2026-11-29T14:09:05-05:00",
    "error": null
   },
   {
    "town": "Sheffield",
    "name": "Sheffield Town News",
    "url": "https://www.sheffieldma.gov/news",
-   "ok": false,
-   "scraped": 0,
+   "ok": true,
+   "scraped": 11,
    "items": 9,
-   "checked_at": "2026-11-28T20:57:57-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
+   "checked_at": "2026-11-29T14:09:05-05:00",
+   "error": null
   },
   {
    "town": "Egremont",
@@ -2943,7 +2910,7 @@
    "ok": true,
    "scraped": 4,
    "items": 55,
-   "checked_at": "2026-11-28T20:57:57-05:00",
+   "checked_at": "2026-11-29T14:09:05-05:00",
    "error": null
   },
   {
@@ -2952,29 +2919,29 @@
    "url": "https://www.newmarlboroughma.gov/m/newsflash?cat=1",
    "ok": true,
    "scraped": 100,
-   "items": 19,
-   "checked_at": "2026-11-28T20:57:57-05:00",
+   "items": 18,
+   "checked_at": "2026-11-29T14:09:05-05:00",
    "error": null
   },
   {
    "town": "Monterey",
    "name": "Monterey Town News",
    "url": "https://www.montereyma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
+   "ok": true,
+   "scraped": 19,
    "items": 12,
-   "checked_at": "2026-11-28T20:57:57-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
+   "checked_at": "2026-11-29T14:09:05-05:00",
+   "error": null
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
+   "ok": true,
+   "scraped": 20,
    "items": 27,
-   "checked_at": "2026-11-28T20:57:57-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
+   "checked_at": "2026-11-29T14:09:05-05:00",
+   "error": null
   },
   {
    "town": "Otis",
@@ -2983,7 +2950,7 @@
    "ok": true,
    "scraped": 5,
    "items": 19,
-   "checked_at": "2026-11-28T20:57:57-05:00",
+   "checked_at": "2026-11-29T14:09:05-05:00",
    "error": null
   },
   {
@@ -2992,8 +2959,8 @@
    "url": "https://www.tyringham-ma.gov/m/newsflash?cat=1,7,17,19",
    "ok": false,
    "scraped": 0,
-   "items": 7,
-   "checked_at": "2026-11-28T20:57:57-05:00",
+   "items": 6,
+   "checked_at": "2026-11-29T14:09:05-05:00",
    "error": null
   },
   {
@@ -3002,8 +2969,8 @@
    "url": "https://www.townofbecket.org/node/1/news",
    "ok": true,
    "scraped": 20,
-   "items": 37,
-   "checked_at": "2026-11-28T20:57:57-05:00",
+   "items": 36,
+   "checked_at": "2026-11-29T14:09:05-05:00",
    "error": null
   },
   {
@@ -3013,7 +2980,7 @@
    "ok": true,
    "scraped": 3,
    "items": 6,
-   "checked_at": "2026-11-28T20:57:57-05:00",
+   "checked_at": "2026-11-29T14:09:05-05:00",
    "error": null
   },
   {
@@ -3023,7 +2990,7 @@
    "ok": true,
    "scraped": 8,
    "items": 20,
-   "checked_at": "2026-11-28T20:57:57-05:00",
+   "checked_at": "2026-11-29T14:09:05-05:00",
    "error": null
   }
  ]
