@@ -1,4 +1,86 @@
 {
- "updated": "2026-11-29T13:31:00-05:00",
- "changes": []
+ "updated": "2026-11-30T18:07:25-05:00",
+ "changes": [
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "Monterey",
+   "board": "Renewable Energy Working Group",
+   "title": "Renewable Working Group Meeting",
+   "date": "2026-12-02",
+   "start": "17:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Agenda",
+   "date": "2026-12-02",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "Richmond",
+   "board": "Board of Selectmen",
+   "title": "Board of Selectmen Meeting",
+   "date": "2026-12-02",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "SBRSD",
+   "board": "Finance Subcommittee",
+   "title": "SBRSD Finance Subcommittee Meeting Agenda",
+   "date": "2026-12-02",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "Egremont",
+   "board": "Board of Health",
+   "title": "Board of Health Regular Meeting with Executive Session (PDF)",
+   "date": "2026-12-03",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "Egremont",
+   "board": "Egremont Historical Commission",
+   "title": "Historical Commission Monthly Meeting (PDF)",
+   "date": "2026-12-03",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "New Marlborough",
+   "board": "Capital Planning Committee",
+   "title": "Capital Planning Committee Meeting Agenda",
+   "date": "2026-12-03",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "Egremont",
+   "board": "Cemetery Commission",
+   "title": "Cemetery Commission Monthly Meeting (PDF)",
+   "date": "2026-12-04",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-11-30T18:07:25-05:00",
+   "town": "Sandisfield",
+   "board": "Yanner Park Committee",
+   "title": "Yanner Park Committee meeting",
+   "date": "2026-12-08",
+   "start": "19:00"
+  }
+ ]
 }

@@ -1,45 +1,6 @@
 {
- "updated": "2026-11-29T13:31:00-05:00",
+ "updated": "2026-11-30T18:07:25-05:00",
  "meetings": [
-  {
-   "town": "Becket",
-   "board": "Community Preservation Committee",
-   "title": "Community Preservation Committee Agenda",
-   "date": "2026-06-02",
-   "start": "18:00",
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.townofbecket.org/community-preservation-committee/agenda/community-preservation-committee-agenda-12",
-   "minutes_url": null,
-   "source_url": "https://www.townofbecket.org/community-preservation-committee/agenda/community-preservation-committee-agenda-12"
-  },
-  {
-   "town": "Richmond",
-   "board": "Board of Health",
-   "title": "Board of Health Meeting",
-   "date": "2026-06-02",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.richmondma.org/Board of Health Agenda June 2 2026 stamped.pdf?t=202605211837540",
-   "minutes_url": "https://www.richmondma.org/BOH June 2 minutes.pdf?t=202608170957580",
-   "source_url": "https://www.richmondma.org/agendas_and_minutes/2026.php"
-  },
-  {
-   "town": "Richmond",
-   "board": "Board of Selectmen",
-   "title": "Board of Selectmen Meeting",
-   "date": "2026-06-02",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.richmondma.org/BOS Agenda 6-1-26  6 pm.pdf?t=202605281630040",
-   "minutes_url": "https://www.richmondma.org/BOS Minutes 6-2-26  5 pm.pdf?t=202606241748430",
-   "source_url": "https://www.richmondma.org/agendas_and_minutes/2026.php"
-  },
   {
    "town": "Becket",
    "board": "Municipal Buildings Advisory Committee",
@@ -3031,6 +2992,19 @@
    "source_url": "https://www.townofbecket.org/select-board/agenda/select-board-agenda-143"
   },
   {
+   "town": "New Marlborough",
+   "board": "Planning Board",
+   "title": "Planning Board Meeting Agenda",
+   "date": "2026-09-23",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_09232026-497",
+   "minutes_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Minutes/_09232026-497",
+   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
    "town": "Richmond",
    "board": "Board of Assessors",
    "title": "Board of Assessors Meeting",
@@ -3473,6 +3447,19 @@
    "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
   },
   {
+   "town": "New Marlborough",
+   "board": "Designer Selection/Design Review Committee",
+   "title": "Design Selection Review Committee Meeting Agenda",
+   "date": "2026-10-13",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_10132026-513",
+   "minutes_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Minutes/_10132026-513",
+   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
    "town": "Richmond",
    "board": "Conservation Commission",
    "title": "Conservation Commission Meeting",
@@ -3889,19 +3876,6 @@
    "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
   },
   {
-   "town": "New Marlborough",
-   "board": "Cable Advisory and Broadband Committee",
-   "title": "Cable Advisory Broadband Committee Meeting Agenda",
-   "date": "2026-10-30",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_10302026-528",
-   "minutes_url": null,
-   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
-  },
-  {
    "town": "Becket",
    "board": "Planning Board",
    "title": "Planning Board Agenda",
@@ -4288,7 +4262,7 @@
    "all_day": false,
    "location": null,
    "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_11102026-2054",
-   "minutes_url": null,
+   "minutes_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Minutes/_11102026-2054",
    "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
   },
   {
@@ -4704,7 +4678,7 @@
    "all_day": false,
    "location": null,
    "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_11172026-2064",
-   "minutes_url": null,
+   "minutes_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Minutes/_11172026-2064",
    "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
   },
   {
@@ -5306,6 +5280,32 @@
    "source_url": "https://www.townofbecket.org/board-health/agenda/board-health-agenda-86"
   },
   {
+   "town": "Monterey",
+   "board": "Renewable Energy Working Group",
+   "title": "Renewable Working Group Meeting",
+   "date": "2026-12-02",
+   "start": "17:00",
+   "end": "17:00",
+   "all_day": false,
+   "location": "REMOTE ONLY United States",
+   "agenda_url": null,
+   "minutes_url": null,
+   "source_url": "https://www.montereyma.gov/renewable-energy-working-group/events/46776"
+  },
+  {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Agenda",
+   "date": "2026-12-02",
+   "start": "18:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/2026.12.02_property_tax_classification.pdf",
+   "minutes_url": null,
+   "source_url": "https://www.townofbecket.org/select-board/agenda/select-board-agenda-148"
+  },
+  {
    "town": "Otis",
    "board": "Recreation Commission",
    "title": "Recreation Commission Meeting",
@@ -5343,6 +5343,32 @@
    "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_12022026-2076",
    "minutes_url": null,
    "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
+   "town": "Richmond",
+   "board": "Board of Selectmen",
+   "title": "Board of Selectmen Meeting",
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.richmondma.org/BOS Agenda 12-2-26 .pdf?t=202611301609310",
+   "minutes_url": null,
+   "source_url": "https://www.richmondma.org/agendas_and_minutes/2026.php"
+  },
+  {
+   "town": "SBRSD",
+   "board": "Finance Subcommittee",
+   "title": "SBRSD Finance Subcommittee Meeting Agenda",
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_12022026-560",
+   "minutes_url": null,
+   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
   },
   {
    "town": "Monterey",
@@ -5411,6 +5437,32 @@
   },
   {
    "town": "Egremont",
+   "board": "Board of Health",
+   "title": "Board of Health Regular Meeting with Executive Session (PDF)",
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_12032026-2080",
+   "minutes_url": null,
+   "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
+   "town": "Egremont",
+   "board": "Egremont Historical Commission",
+   "title": "Historical Commission Monthly Meeting (PDF)",
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_12032026-2082",
+   "minutes_url": null,
+   "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
+   "town": "Egremont",
    "board": "Egremont Municipal Housing Trust",
    "title": "Egremont Municipal Housing Trust Regular Meeting (PDF)",
    "date": "2026-12-03",
@@ -5462,6 +5514,32 @@
    "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
   },
   {
+   "town": "New Marlborough",
+   "board": "Capital Planning Committee",
+   "title": "Capital Planning Committee Meeting Agenda",
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.newmarlboroughma.gov/AgendaCenter/ViewFile/Agenda/_12032026-559",
+   "minutes_url": null,
+   "source_url": "https://www.newmarlboroughma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
+   "town": "Egremont",
+   "board": "Cemetery Commission",
+   "title": "Cemetery Commission Monthly Meeting (PDF)",
+   "date": "2026-12-04",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_12042026-2083",
+   "minutes_url": null,
+   "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
    "town": "Egremont",
    "board": "Community Preservation Committee",
    "title": "Community Preservation Committee Regular Meeting (PDF)",
@@ -5473,6 +5551,19 @@
    "agenda_url": "https://www.egremont-ma.gov/AgendaCenter/ViewFile/Agenda/_12042026-2075",
    "minutes_url": null,
    "source_url": "https://www.egremont-ma.gov/AgendaCenter/Search/?term=&CIDs=all"
+  },
+  {
+   "town": "Sandisfield",
+   "board": "Yanner Park Committee",
+   "title": "Yanner Park Committee meeting",
+   "date": "2026-12-08",
+   "start": "19:00",
+   "end": "20:00",
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": null,
+   "source_url": "https://www.sandisfieldma.gov/yanner-park-committee/events/45516"
   },
   {
    "town": "Sandisfield",
@@ -6140,15 +6231,15 @@
  ],
  "towns": {
   "Becket": 112,
-  "Richmond": 68,
   "Otis": 59,
-  "Egremont": 81,
-  "New Marlborough": 73,
+  "Egremont": 84,
+  "New Marlborough": 75,
+  "Richmond": 67,
   "BHRSD": 18,
-  "SBRSD": 5,
+  "SBRSD": 6,
   "Sheffield": 2,
-  "Sandisfield": 32,
-  "Monterey": 19,
+  "Sandisfield": 33,
+  "Monterey": 20,
   "Tyringham": 1,
   "Great Barrington": 1,
   "Alford": 1
@@ -6156,23 +6247,23 @@
  "sources": {
   "Sandisfield": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 32
+   "meetings": 33
   },
   "Monterey": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 19
+   "meetings": 20
   },
   "Great Barrington": {
    "ok": false,
-   "checked_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
    "last_success_at": "2026-11-27T14:20:44-05:00",
    "error": "Source returned zero records while previously published records are still in range",
    "retained": 1,
@@ -6180,47 +6271,47 @@
   },
   "Egremont": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 81
+   "meetings": 84
   },
   "New Marlborough": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 73
+   "meetings": 75
   },
   "Sheffield": {
-   "ok": false,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-28T12:56:42-05:00",
-   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/community-preservation-committee/files/community-preservation-plan-2026-2027 (2 more requests failed)",
+   "ok": true,
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
+   "error": null,
    "retained": 0,
    "meetings": 2
   },
   "Alford": {
-   "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
+   "ok": false,
+   "checked_at": "2026-11-30T18:07:25-05:00",
    "last_success_at": "2026-11-29T13:31:00-05:00",
-   "error": null,
-   "retained": 0,
+   "error": "Source returned zero records while previously published records are still in range",
+   "retained": 1,
    "meetings": 1
   },
   "Otis": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
    "meetings": 59
   },
   "Tyringham": {
    "ok": false,
-   "checked_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
    "last_success_at": "2026-11-26T14:25:09-05:00",
    "error": "Source returned zero records while previously published records are still in range",
    "retained": 1,
@@ -6228,24 +6319,24 @@
   },
   "Becket": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
    "meetings": 112
   },
   "Richmond": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 68
+   "meetings": 67
   },
   "BHRSD": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
    "note": "Berkshire Hills Regional School District",
@@ -6253,12 +6344,12 @@
   },
   "SBRSD": {
    "ok": true,
-   "checked_at": "2026-11-29T13:31:00-05:00",
-   "last_success_at": "2026-11-29T13:31:00-05:00",
+   "checked_at": "2026-11-30T18:07:25-05:00",
+   "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": null,
    "retained": 0,
    "note": "District notices reposted by member towns",
-   "meetings": 5
+   "meetings": 6
   }
  }
 }
