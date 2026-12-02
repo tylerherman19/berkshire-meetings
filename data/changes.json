@@ -1,36 +1,9 @@
 {
- "updated": "2026-11-30T18:07:25-05:00",
+ "updated": "2026-12-02T02:33:58-05:00",
  "changes": [
   {
-   "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
-   "town": "Monterey",
-   "board": "Renewable Energy Working Group",
-   "title": "Renewable Working Group Meeting",
-   "date": "2026-12-02",
-   "start": "17:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
-   "town": "Becket",
-   "board": "Select Board",
-   "title": "Select Board Agenda",
-   "date": "2026-12-02",
-   "start": "18:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
-   "town": "Richmond",
-   "board": "Board of Selectmen",
-   "title": "Board of Selectmen Meeting",
-   "date": "2026-12-02",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
+   "type": "removed",
+   "at": "2026-12-02T02:33:58-05:00",
    "town": "SBRSD",
    "board": "Finance Subcommittee",
    "title": "SBRSD Finance Subcommittee Meeting Agenda",
@@ -39,48 +12,336 @@
   },
   {
    "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
-   "town": "Egremont",
-   "board": "Board of Health",
-   "title": "Board of Health Regular Meeting with Executive Session (PDF)",
-   "date": "2026-12-03",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Finance Commission",
+   "title": "Finance Commission",
+   "date": "2026-12-02",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "SBRSD",
+   "board": "Finance Subcommittee",
+   "title": "Southern Berkshire Regional School District Finance Subcommittee Meeting (PDF)",
+   "date": "2026-12-02",
    "start": ""
   },
   {
    "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
-   "town": "Egremont",
-   "board": "Egremont Historical Commission",
-   "title": "Historical Commission Monthly Meeting (PDF)",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Berkshire Regional Planning Commission (BRPC) Executive Committee",
+   "title": "Berkshire Regional Planning Commission (BRPC) Executive Committee",
    "date": "2026-12-03",
-   "start": ""
+   "start": "16:00"
   },
   {
    "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "BERKSHIRE HILLS REGIONAL SCHOOL DISTRICT School Committee - Budget Planning Working Group Meeting",
+   "title": "BERKSHIRE HILLS REGIONAL SCHOOL DISTRICT School Committee - Budget Planning Working Group Meeting",
+   "date": "2026-12-03",
+   "start": "16:45"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Berkshire Hills Regional School District School Committee",
+   "title": "Berkshire Hills Regional School District School Committee",
+   "date": "2026-12-03",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
    "town": "New Marlborough",
-   "board": "Capital Planning Committee",
-   "title": "Capital Planning Committee Meeting Agenda",
+   "board": "Cable Advisory and Broadband Committee",
+   "title": "Cable Advisory Broadband Committee Meeting Agenda",
    "date": "2026-12-03",
    "start": ""
   },
   {
    "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
-   "town": "Egremont",
-   "board": "Cemetery Commission",
-   "title": "Cemetery Commission Monthly Meeting (PDF)",
-   "date": "2026-12-04",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2026-12-05",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Select Board",
+   "title": "Winter Lights",
+   "date": "2026-12-05",
+   "start": "17:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Select Board",
+   "title": "Town Hall Closed for a Private Event",
+   "date": "2026-12-06",
+   "start": "16:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Monterey",
+   "board": "Council Aging",
+   "title": "Council on Aging Meeting 12/07/26",
+   "date": "2026-12-07",
+   "start": "10:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Selectboard meeting",
+   "title": "Selectboard meeting",
+   "date": "2026-12-07",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Richmond",
+   "board": "Library Trustees",
+   "title": "Library Trustees Meeting",
+   "date": "2026-12-07",
    "start": ""
   },
   {
    "type": "added",
-   "at": "2026-11-30T18:07:25-05:00",
-   "town": "Sandisfield",
-   "board": "Yanner Park Committee",
-   "title": "Yanner Park Committee meeting",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
    "date": "2026-12-08",
-   "start": "19:00"
+   "start": "07:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Southern Berkshire Regional Emergency Planning Committee",
+   "title": "Southern Berkshire Regional Emergency Planning Committee",
+   "date": "2026-12-08",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Tyringham",
+   "board": "Southern Berkshire Regional Emergency Planning Committee Meeting",
+   "title": "Southern Berkshire Regional Emergency Planning Committee Meeting",
+   "date": "2026-12-08",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Sandisfield",
+   "board": "Board Assessors",
+   "title": "Board of Assessors Meeting",
+   "date": "2026-12-08",
+   "start": "10:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Becket",
+   "board": "Zoning Board of Appeals",
+   "title": "Zoning Board of Appeals Agenda",
+   "date": "2026-12-08",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Great Barrington Cultural Council",
+   "title": "Great Barrington Cultural Council",
+   "date": "2026-12-08",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "New Marlborough",
+   "board": "Southern Berkshire Regional Emergency Planning Committee",
+   "title": "Southern Berkshire Regional Emergency Planning Committee Meeting Agenda",
+   "date": "2026-12-08",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Planning Board",
+   "title": "Planning Board Meeting",
+   "date": "2026-12-09",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Becket",
+   "board": "Board of Health",
+   "title": "Joint Working Meeting Agenda",
+   "date": "2026-12-10",
+   "start": "13:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2026-12-12",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Community Cafe",
+   "title": "Community Cafe",
+   "date": "2026-12-12",
+   "start": "10:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "BERKSHIRE HILLS REGIONAL SCHOOL DISTRICT - MONUMENT MOUNTAIN REGIONAL HIGH SCHOOL BUILDING COMMITTEE (SBC) FINANCE SUBCOMMITTEE MEETING",
+   "title": "BERKSHIRE HILLS REGIONAL SCHOOL DISTRICT - MONUMENT MOUNTAIN REGIONAL HIGH SCHOOL BUILDING COMMITTEE (SBC) FINANCE SUBCOMMITTEE MEETING",
+   "date": "2026-12-14",
+   "start": "12:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Select Board",
+   "title": "Select Board Meeting",
+   "date": "2026-12-14",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2026-12-15",
+   "start": "07:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Great Barrington Housing Authority Public Hearing Proposed Annual Plan for Fiscal Year2028",
+   "title": "Great Barrington Housing Authority Public Hearing Proposed Annual Plan for Fiscal Year2028",
+   "date": "2026-12-16",
+   "start": "13:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Conservation Commission",
+   "title": "Conservation Commission Meeting",
+   "date": "2026-12-16",
+   "start": "17:30"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Berkshire Hills Regional School District Building Committee Meeting",
+   "title": "Berkshire Hills Regional School District Building Committee Meeting",
+   "date": "2026-12-16",
+   "start": "17:30"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Historic District Commission",
+   "title": "Historic District Commission",
+   "date": "2026-12-17",
+   "start": "17:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2026-12-19",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Great Barrington",
+   "board": "Selectboard meeting",
+   "title": "Selectboard meeting",
+   "date": "2026-12-21",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2026-12-22",
+   "start": "07:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2026-12-26",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Select Board",
+   "title": "Select Board Meeting",
+   "date": "2026-12-28",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2026-12-29",
+   "start": "07:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-02T02:33:58-05:00",
+   "town": "Otis",
+   "board": "Compactor Stickers Due",
+   "title": "Compactor Stickers Due",
+   "date": "2027-04-01",
+   "start": "00:00"
   }
  ]
 }
