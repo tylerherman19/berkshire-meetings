@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:04:41-05:00",
+ "updated": "2026-12-02T10:34:09-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2724,83 +2724,6 @@
    "date_only": true,
    "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=87006405",
    "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Great Barrington",
-   "category": "Meeting notices",
-   "topic": null,
-   "headline": "Special Town Meeting Called for October 19, 2026",
-   "summary": "The Great Barrington Selectboard has called a Special Town Meeting for Monday, October 19, 2026, at 6:00 PM at Monument Mountain Regional High School. As part of the Special Town Meeting process, the Town has established the following schedule for citizen petitions\u2026",
-   "posted": "2026-09-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/213",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Great Barrington",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "Board of Assessors Vacancy Announcement",
-   "summary": "The Town of Great Barrington is seeking a community-minded resident to serve on the Board of Assessors . The Board of Assessors plays an important role in ensuring that property assessments are fair, accurate, and equitable for all taxpayers. Working closely with the Director of\u2026",
-   "posted": "2026-09-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/212",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "Notice: Town Hall Roof Repair happening now through Early October",
-   "summary": "This message is to let you know that the town hall roof is being repaired and this could affect parking and where you enter town hall. We will be open for business as usual, however, pay attention to signs and cones for changes in parking and building entrances. Construction is expected to last into early October\u2026",
-   "posted": "2026-09-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R100.php",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "General",
-   "topic": null,
-   "headline": "Unified Basketball at MMRHS",
-   "summary": "You're Invited to Join Monument Mountain Unified Basketball! \ud83c\udfc0Come be a part of an amazing team experience! Monument Mountain Regional High School is launching its upcoming Unified Basketball seaso...",
-   "posted": "2026-09-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=86815433",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "General",
-   "topic": null,
-   "headline": "A Note from Nurse Becki",
-   "summary": "Dear parent/guardian: We would like to inform you of the policies that have been put in place to ensure the health and safety of children needing medication during the school day. Our school distri...",
-   "posted": "2026-09-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=86797455",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "Meeting notices",
-   "topic": null,
-   "headline": "REMINDER: PTO Meeting Tomorrow Morning",
-   "summary": null,
-   "posted": "2026-09-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=86785187",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "General",
-   "topic": null,
-   "headline": "The Athletics Week Ahead",
-   "summary": "2 Home Openers On Tuesday! Girls Varsity Soccer (4:30) vs. LenoxJV/V Volleyball (4:00/5:30) vs. DruryScroll down for the complete athletics schedule for Sep. 3-10 Thurs. Sep. 3 Boys varsity soccer ...",
-   "posted": "2026-09-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=86784154",
-   "first_seen": "2026-09-14T15:25:03-04:00"
   }
  ],
  "towns": {
@@ -2812,9 +2735,9 @@
   "Sandisfield": 24,
   "Monterey": 12,
   "Egremont": 54,
-  "Great Barrington": 50,
-  "BHRSD": 20,
-  "Otis": 19
+  "Great Barrington": 48,
+  "BHRSD": 16,
+  "Otis": 18
  },
  "sources": [
   {
@@ -2822,29 +2745,29 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 31,
-   "items": 50,
-   "checked_at": "2026-12-01T14:04:41-05:00",
+   "scraped": 24,
+   "items": 48,
+   "checked_at": "2026-12-02T10:34:09-05:00",
    "error": null
   },
   {
    "town": "Sheffield",
    "name": "Sheffield Town News",
    "url": "https://www.sheffieldma.gov/news",
-   "ok": false,
-   "scraped": 0,
+   "ok": true,
+   "scraped": 11,
    "items": 9,
-   "checked_at": "2026-12-01T14:04:41-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
+   "checked_at": "2026-12-02T10:34:09-05:00",
+   "error": null
   },
   {
    "town": "Egremont",
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 4,
+   "scraped": 3,
    "items": 54,
-   "checked_at": "2026-12-01T14:04:41-05:00",
+   "checked_at": "2026-12-02T10:34:09-05:00",
    "error": null
   },
   {
@@ -2854,28 +2777,28 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-01T14:04:41-05:00",
+   "checked_at": "2026-12-02T10:34:09-05:00",
    "error": null
   },
   {
    "town": "Monterey",
    "name": "Monterey Town News",
    "url": "https://www.montereyma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
+   "ok": true,
+   "scraped": 16,
    "items": 12,
-   "checked_at": "2026-12-01T14:04:41-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
+   "checked_at": "2026-12-02T10:34:09-05:00",
+   "error": null
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
+   "ok": true,
+   "scraped": 20,
    "items": 24,
-   "checked_at": "2026-12-01T14:04:41-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
+   "checked_at": "2026-12-02T10:34:09-05:00",
+   "error": null
   },
   {
    "town": "Otis",
@@ -2883,8 +2806,8 @@
    "url": "https://townofotisma.com/newslist.php",
    "ok": true,
    "scraped": 5,
-   "items": 19,
-   "checked_at": "2026-12-01T14:04:41-05:00",
+   "items": 18,
+   "checked_at": "2026-12-02T10:34:09-05:00",
    "error": null
   },
   {
@@ -2894,18 +2817,18 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-01T14:04:41-05:00",
+   "checked_at": "2026-12-02T10:34:09-05:00",
    "error": null
   },
   {
    "town": "Becket",
    "name": "Becket News & Announcements",
    "url": "https://www.townofbecket.org/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 35,
-   "checked_at": "2026-12-01T14:04:41-05:00",
-   "error": null
+   "checked_at": "2026-12-02T10:34:09-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
    "town": "Alford",
@@ -2914,7 +2837,7 @@
    "ok": true,
    "scraped": 4,
    "items": 7,
-   "checked_at": "2026-12-01T14:04:41-05:00",
+   "checked_at": "2026-12-02T10:34:09-05:00",
    "error": null
   },
   {
@@ -2923,8 +2846,8 @@
    "url": "https://www.bhrsd.org/",
    "ok": true,
    "scraped": 8,
-   "items": 20,
-   "checked_at": "2026-12-01T14:04:41-05:00",
+   "items": 16,
+   "checked_at": "2026-12-02T10:34:09-05:00",
    "error": null
   }
  ]
