@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:34:09-05:00",
+ "updated": "2026-12-03T13:01:50-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -10,8 +10,30 @@
  "items": [
   {
    "town": "Alford",
+   "category": "General",
+   "topic": null,
+   "headline": "Construction Update 12/3/2026",
+   "summary": "The Town Office ADA Improvement Project is in the final stages, with the installation of pavers on the pathways. It is very important to stay off the pavers while they are being installed. If they are walked on before they are grouted, and the grout has fully cured, the contractor has to rework those sections. We are\u2026",
+   "posted": "2026-12-03T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofalford.org/m/newsflash/Home/Detail/26",
+   "first_seen": "2026-12-03T13:01:50-05:00"
+  },
+  {
+   "town": "Egremont",
+   "category": "General",
+   "topic": "Select Board",
+   "headline": "2026 Rural Policy Plan: What It Means for Egremont",
+   "summary": "The Massachusetts Rural Policy Advisory Commission has released its 2026 Rural Policy Plan, outlining recommendations to strengthen the Commonwealth's rural communities, including Egremont. The plan addresses issues that directly affect our residents, from housing affordability, property taxes, and rural school\u2026",
+   "posted": "2026-12-02T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/835",
+   "first_seen": "2026-12-03T13:01:50-05:00"
+  },
+  {
+   "town": "Alford",
    "category": "Public notices",
-   "topic": "Council on Aging",
+   "topic": null,
    "headline": "Finance Committee Opening",
    "summary": "There is a vacancy on the Finance Committee. If you are interested in filling the vacancy until the Annual Town Election in May of 2027, please send a letter of interest to the Select Board by December 17, 2026. This position is open to any registered voter in the Town of Alford. Please email your letter to\u2026",
    "posted": "2026-11-30T00:00:00-05:00",
@@ -198,7 +220,7 @@
   {
    "town": "Alford",
    "category": "General",
-   "topic": "Council on Aging",
+   "topic": null,
    "headline": "Winter Lights",
    "summary": "/DocumentCenter/View/961",
    "posted": "2026-11-18T00:00:00-05:00",
@@ -2680,63 +2702,19 @@
    "date_only": true,
    "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/780",
    "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Great Barrington",
-   "category": "General",
-   "topic": null,
-   "headline": "New faces are invited to consider becoming Transportation Operators",
-   "summary": "Sometimes the right career is one you simply haven\u2019t considered yet and as the Town of Great Barrington continues recruiting Transportation Operators for the South County Connector, we are encouraging people from across our community to take another\u2026",
-   "posted": "2026-09-04T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/215",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "General",
-   "topic": null,
-   "headline": "Muddy Brook Elementary News Letter!",
-   "summary": "\ud83d\udce7 Attendance Reminder for Families; Dear Muddy Brook Families,Just a friendly reminder that if your student will be absent or late, please make sure to notify us with your child's first and last na...",
-   "posted": "2026-09-04T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=87018821",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "General",
-   "topic": null,
-   "headline": "Week at a Glance September 4, 2026",
-   "summary": "Du Bois News Week at a Glance September 4, 2026 Principal's Message Subject: Welcome Back! Join Us in Building Community with the Du Bois PTO \ud83c\udf89 Dear Du Bois Families, Welcome to the new school year...",
-   "posted": "2026-09-04T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=86962968",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "General",
-   "topic": null,
-   "headline": "9/4/2026 Family Newsletter",
-   "summary": "Family Newsletter Note from the Principal Dear Families, What a wonderful week! We\u2019ve had many first-time experiences, along with many familiar routines that bring us comfort and remind us of our s...",
-   "posted": "2026-09-04T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=87006405",
-   "first_seen": "2026-09-14T15:25:03-04:00"
   }
  ],
  "towns": {
-  "Alford": 7,
+  "Alford": 8,
+  "Egremont": 55,
   "New Marlborough": 18,
   "Tyringham": 6,
   "Becket": 35,
   "Sheffield": 9,
   "Sandisfield": 24,
   "Monterey": 12,
-  "Egremont": 54,
-  "Great Barrington": 48,
-  "BHRSD": 16,
+  "Great Barrington": 47,
+  "BHRSD": 13,
   "Otis": 18
  },
  "sources": [
@@ -2746,28 +2724,28 @@
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
    "scraped": 24,
-   "items": 48,
-   "checked_at": "2026-12-02T10:34:09-05:00",
+   "items": 47,
+   "checked_at": "2026-12-03T13:01:50-05:00",
    "error": null
   },
   {
    "town": "Sheffield",
    "name": "Sheffield Town News",
    "url": "https://www.sheffieldma.gov/news",
-   "ok": true,
-   "scraped": 11,
+   "ok": false,
+   "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-02T10:34:09-05:00",
-   "error": null
+   "checked_at": "2026-12-03T13:01:50-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
    "town": "Egremont",
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 3,
-   "items": 54,
-   "checked_at": "2026-12-02T10:34:09-05:00",
+   "scraped": 4,
+   "items": 55,
+   "checked_at": "2026-12-03T13:01:50-05:00",
    "error": null
   },
   {
@@ -2777,28 +2755,28 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-02T10:34:09-05:00",
+   "checked_at": "2026-12-03T13:01:50-05:00",
    "error": null
   },
   {
    "town": "Monterey",
    "name": "Monterey Town News",
    "url": "https://www.montereyma.gov/node/1/news",
-   "ok": true,
-   "scraped": 16,
+   "ok": false,
+   "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-02T10:34:09-05:00",
-   "error": null
+   "checked_at": "2026-12-03T13:01:50-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 24,
-   "checked_at": "2026-12-02T10:34:09-05:00",
-   "error": null
+   "checked_at": "2026-12-03T13:01:50-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
    "town": "Otis",
@@ -2807,7 +2785,7 @@
    "ok": true,
    "scraped": 5,
    "items": 18,
-   "checked_at": "2026-12-02T10:34:09-05:00",
+   "checked_at": "2026-12-03T13:01:50-05:00",
    "error": null
   },
   {
@@ -2817,7 +2795,7 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-02T10:34:09-05:00",
+   "checked_at": "2026-12-03T13:01:50-05:00",
    "error": null
   },
   {
@@ -2827,7 +2805,7 @@
    "ok": false,
    "scraped": 0,
    "items": 35,
-   "checked_at": "2026-12-02T10:34:09-05:00",
+   "checked_at": "2026-12-03T13:01:50-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2835,9 +2813,9 @@
    "name": "Alford News Flash",
    "url": "https://www.townofalford.org/m/newsflash?cat=1,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
    "ok": true,
-   "scraped": 4,
-   "items": 7,
-   "checked_at": "2026-12-02T10:34:09-05:00",
+   "scraped": 5,
+   "items": 8,
+   "checked_at": "2026-12-03T13:01:50-05:00",
    "error": null
   },
   {
@@ -2846,8 +2824,8 @@
    "url": "https://www.bhrsd.org/",
    "ok": true,
    "scraped": 8,
-   "items": 16,
-   "checked_at": "2026-12-02T10:34:09-05:00",
+   "items": 13,
+   "checked_at": "2026-12-03T13:01:50-05:00",
    "error": null
   }
  ]
