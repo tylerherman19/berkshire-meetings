@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:01:50-05:00",
+ "updated": "2026-12-04T13:57:09-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "General",
+   "topic": null,
+   "headline": "Housatonic Water Works Issues Emergency Water Conservation Request",
+   "summary": "The Town of Great Barrington is sharing an urgent water conservation request from Housatonic Water Works (HWW) as the company addresses an ongoing water supply emergency affecting its system. HWW is asking all customers in Great Barrington, Stockbridge, and West Stockbridge to limit water consumption to essential\u2026",
+   "posted": "2026-12-03T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/265",
+   "first_seen": "2026-12-04T13:57:09-05:00"
+  },
   {
    "town": "Alford",
    "category": "General",
@@ -2647,73 +2658,18 @@
    "date_only": true,
    "url": "https://www.townofalford.org/DocumentCenter/View/896/FY-2027-pending-preliminary-values-for-Real-Estate-and-Personal-Property",
    "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": null,
-   "headline": "Greylock First Massachusetts Partner to Offer MassHousing ADU Loans",
-   "summary": "Greylock Federal Credit Union is the first financial institution in Massachusetts to partner with MassHousing to offer financing for Accessory Dwelling Unit (ADU) construction. The program gives Berkshire County homeowners another financing option for creating an attached, detached, or interior ADU.Greylock can help\u2026",
-   "posted": "2026-09-05T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/783",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Planning Board",
-   "headline": "Buying the Lot Next Door? Its Housing Potential May Be Protected",
-   "summary": "A change to Massachusetts zoning law gives owners of certain older, undersized lots broader protection when they purchase an adjoining property. Section 46 of Chapter 137 of the Acts of 2026 amended Chapter 40A, \u00a76 to broaden anti-merger protection. For example, an Egremont resident might own a house on an older\u2026",
-   "posted": "2026-09-05T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/782",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Board of Health",
-   "headline": "Flu and COVID Vaccination Clinic September 30",
-   "summary": "The Egremont Board of Health, in partnership with the Berkshire Public Health Alliance, will hold a Flu and COVID vaccination clinic on:Wednesday, September 303:30\u20136:30 PMEgremont Town Hall 171 Egremont Plain Road (Route 71)Senior-dose and regular flu vaccines, as well as COVID vaccinations, will be\u2026",
-   "posted": "2026-09-05T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/779",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Planning Board",
-   "headline": "New Guidance Makes Planning Board Site Plan Review Easier to Navigate",
-   "summary": "The Egremont Planning Board has added new resources to help property owners, applicants, developers, and design professionals understand and prepare for Site Plan Review . The Planning Board webpage now provides: A plain-language explanation of the Site Plan Review process. Guidance on the plans and supporting\u2026",
-   "posted": "2026-09-05T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/781",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Zoning Board of Appeals",
-   "headline": "Massachusetts Changes Variance Rules to Support New Housing",
-   "summary": "A recent change in Massachusetts zoning law may give property owners more opportunities to create housing where strict application of local zoning requirements previously posed an obstacle. Effective July 9, 2026 , Massachusetts substantially revised the standards that local Zoning Boards of Appeals use when\u2026",
-   "posted": "2026-09-05T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/780",
-   "first_seen": "2026-09-14T15:25:03-04:00"
   }
  ],
  "towns": {
+  "Great Barrington": 48,
   "Alford": 8,
-  "Egremont": 55,
+  "Egremont": 50,
   "New Marlborough": 18,
   "Tyringham": 6,
   "Becket": 35,
   "Sheffield": 9,
   "Sandisfield": 24,
   "Monterey": 12,
-  "Great Barrington": 47,
   "BHRSD": 13,
   "Otis": 18
  },
@@ -2723,9 +2679,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 24,
-   "items": 47,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "scraped": 25,
+   "items": 48,
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": null
   },
   {
@@ -2735,7 +2691,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2744,8 +2700,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 4,
-   "items": 55,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "items": 50,
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": null
   },
   {
@@ -2755,7 +2711,7 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": null
   },
   {
@@ -2765,7 +2721,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2775,7 +2731,7 @@
    "ok": false,
    "scraped": 0,
    "items": 24,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2785,7 +2741,7 @@
    "ok": true,
    "scraped": 5,
    "items": 18,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": null
   },
   {
@@ -2795,7 +2751,7 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": null
   },
   {
@@ -2805,7 +2761,7 @@
    "ok": false,
    "scraped": 0,
    "items": 35,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2815,7 +2771,7 @@
    "ok": true,
    "scraped": 5,
    "items": 8,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": null
   },
   {
@@ -2825,7 +2781,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-03T13:01:50-05:00",
+   "checked_at": "2026-12-04T13:57:09-05:00",
    "error": null
   }
  ]
