@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:43:21-05:00",
+ "updated": "2026-12-05T14:12:11-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -12,12 +12,56 @@
    "town": "Great Barrington",
    "category": "Public notices",
    "topic": null,
+   "headline": "TOWN PROVIDES HOUSATONIC WATER WORKS UPDATE",
+   "summary": "Public Notice FOR IMMEDIATE RELEASE Great Barrington, MA (December 5, 2026) Town Provides Housatonic Water Works Update The Town of Great Barrington continues to make progress toward addressing both the immediate needs and long-term sustainability of the Housatonic Water Works (HWW) water system. As part of these\u2026",
+   "posted": "2026-12-05T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/267",
+   "first_seen": "2026-12-05T14:12:11-05:00"
+  },
+  {
+   "town": "Becket",
+   "category": "General",
+   "topic": null,
+   "headline": "Grocery Shopping This Weekend? Please Remember the Becket Food Pantry \u2013 Donations Are Needed!",
+   "summary": "The Becket Food Pantry picked up our donated supplies today and expressed heartfelt appreciation for the community's generosity. They also",
+   "posted": "2026-12-04T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofbecket.org/home/news/grocery-shopping-weekend-please-remember-becket-food-pantry-%E2%80%93-donations-are-needed",
+   "first_seen": "2026-12-05T14:12:11-05:00"
+  },
+  {
+   "town": "Becket",
+   "category": "General",
+   "topic": null,
+   "headline": "Free Pet Food Giveaway at Becket Town Hall \u2013 Saturday, December 12, 8\u201310 a.m.",
+   "summary": null,
+   "posted": "2026-12-04T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofbecket.org/home/news/free-pet-food-giveaway-becket-town-hall-%E2%80%93-saturday-december-12-8%E2%80%9310-am",
+   "first_seen": "2026-12-05T14:12:11-05:00"
+  },
+  {
+   "town": "Great Barrington",
+   "category": "Public notices",
+   "topic": null,
    "headline": "Fire Department Leadership Update",
    "summary": "Public Notice FOR IMMEDIATE RELEASE Great Barrington, MA (December 4, 2026) Town Announces Fire Department Leadership Update Town Manager Liz Hartsgrove announced today that Scott Turner has been terminated from his position as Fire Chief for the Town of Great Barrington, effective December 4, 2026. The decision\u2026",
    "posted": "2026-12-04T00:00:00-05:00",
    "date_only": true,
    "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/266",
    "first_seen": "2026-12-04T20:43:21-05:00"
+  },
+  {
+   "town": "Becket",
+   "category": "General",
+   "topic": null,
+   "headline": "Save the Date: Wahconah Regional High School Band to Perform a Holiday Concert in the Becket Town Hall Community Room on December 17 at 10:30 a.m.",
+   "summary": null,
+   "posted": "2026-12-03T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofbecket.org/home/news/save-date-wahconah-regional-high-school-band-perform-holiday-concert-becket-town-hall",
+   "first_seen": "2026-12-05T14:12:11-05:00"
   },
   {
    "town": "Great Barrington",
@@ -2672,12 +2716,12 @@
   }
  ],
  "towns": {
-  "Great Barrington": 49,
+  "Great Barrington": 50,
+  "Becket": 38,
   "Alford": 8,
   "Egremont": 50,
   "New Marlborough": 18,
   "Tyringham": 6,
-  "Becket": 35,
   "Sheffield": 9,
   "Sandisfield": 24,
   "Monterey": 12,
@@ -2690,29 +2734,29 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 26,
-   "items": 49,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "scraped": 27,
+   "items": 50,
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": null
   },
   {
    "town": "Sheffield",
    "name": "Sheffield Town News",
    "url": "https://www.sheffieldma.gov/news",
-   "ok": false,
-   "scraped": 0,
+   "ok": true,
+   "scraped": 11,
    "items": 9,
-   "checked_at": "2026-12-04T20:43:21-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
+   "checked_at": "2026-12-05T14:12:11-05:00",
+   "error": null
   },
   {
    "town": "Egremont",
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 4,
+   "scraped": 3,
    "items": 50,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": null
   },
   {
@@ -2722,7 +2766,7 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": null
   },
   {
@@ -2732,7 +2776,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2742,7 +2786,7 @@
    "ok": false,
    "scraped": 0,
    "items": 24,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2752,7 +2796,7 @@
    "ok": true,
    "scraped": 5,
    "items": 18,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": null
   },
   {
@@ -2762,18 +2806,18 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": null
   },
   {
    "town": "Becket",
    "name": "Becket News & Announcements",
    "url": "https://www.townofbecket.org/node/1/news",
-   "ok": false,
-   "scraped": 0,
-   "items": 35,
-   "checked_at": "2026-12-04T20:43:21-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
+   "ok": true,
+   "scraped": 20,
+   "items": 38,
+   "checked_at": "2026-12-05T14:12:11-05:00",
+   "error": null
   },
   {
    "town": "Alford",
@@ -2782,7 +2826,7 @@
    "ok": true,
    "scraped": 5,
    "items": 8,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": null
   },
   {
@@ -2792,7 +2836,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-04T20:43:21-05:00",
+   "checked_at": "2026-12-05T14:12:11-05:00",
    "error": null
   }
  ]
