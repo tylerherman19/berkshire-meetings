@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:57:09-05:00",
+ "updated": "2026-12-04T20:43:21-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "Public notices",
+   "topic": null,
+   "headline": "Fire Department Leadership Update",
+   "summary": "Public Notice FOR IMMEDIATE RELEASE Great Barrington, MA (December 4, 2026) Town Announces Fire Department Leadership Update Town Manager Liz Hartsgrove announced today that Scott Turner has been terminated from his position as Fire Chief for the Town of Great Barrington, effective December 4, 2026. The decision\u2026",
+   "posted": "2026-12-04T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/266",
+   "first_seen": "2026-12-04T20:43:21-05:00"
+  },
   {
    "town": "Great Barrington",
    "category": "General",
@@ -2661,7 +2672,7 @@
   }
  ],
  "towns": {
-  "Great Barrington": 48,
+  "Great Barrington": 49,
   "Alford": 8,
   "Egremont": 50,
   "New Marlborough": 18,
@@ -2679,9 +2690,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 25,
-   "items": 48,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "scraped": 26,
+   "items": 49,
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": null
   },
   {
@@ -2691,7 +2702,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2701,7 +2712,7 @@
    "ok": true,
    "scraped": 4,
    "items": 50,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": null
   },
   {
@@ -2711,7 +2722,7 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": null
   },
   {
@@ -2721,7 +2732,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2731,7 +2742,7 @@
    "ok": false,
    "scraped": 0,
    "items": 24,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2741,7 +2752,7 @@
    "ok": true,
    "scraped": 5,
    "items": 18,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": null
   },
   {
@@ -2751,7 +2762,7 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": null
   },
   {
@@ -2761,7 +2772,7 @@
    "ok": false,
    "scraped": 0,
    "items": 35,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2771,7 +2782,7 @@
    "ok": true,
    "scraped": 5,
    "items": 8,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": null
   },
   {
@@ -2781,7 +2792,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-04T13:57:09-05:00",
+   "checked_at": "2026-12-04T20:43:21-05:00",
    "error": null
   }
  ]
