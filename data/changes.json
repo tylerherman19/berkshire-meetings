@@ -1,140 +1,53 @@
 {
- "updated": "2026-12-04T13:44:23-05:00",
+ "updated": "2026-12-05T13:38:04-05:00",
  "changes": [
   {
-   "type": "removed",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Great Barrington",
-   "board": "Selectboard meeting",
-   "title": "Selectboard meeting",
+   "type": "added",
+   "at": "2026-12-05T13:38:04-05:00",
+   "town": "Sandisfield",
+   "board": "Joint BOA and SB meeting- Classification Hearing",
+   "title": "Joint BOA and SB meeting- Classification Hearing",
    "date": "2026-12-07",
    "start": "18:00"
   },
   {
-   "type": "removed",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "New Marlborough",
-   "board": "Select Board",
-   "title": "Select Board Meeting Agenda",
-   "date": "2026-12-14",
+   "type": "added",
+   "at": "2026-12-05T13:38:04-05:00",
+   "town": "Sandisfield",
+   "board": "Select Board Meeting",
+   "title": "Select Board Meeting",
+   "date": "2026-12-07",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-05T13:38:04-05:00",
+   "town": "Sheffield",
+   "board": "Open Space and Recreation Plan Committee",
+   "title": "Open Space and Recreation Plan Committee Agenda 12/8/26",
+   "date": "2026-12-08",
    "start": ""
   },
   {
    "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Great Barrington",
-   "board": "Historical Commission",
-   "title": "Historical Commission",
-   "date": "2026-12-07",
-   "start": "17:00"
+   "at": "2026-12-05T13:38:04-05:00",
+   "town": "BHRSD",
+   "board": "School Committee",
+   "title": "School Committee Meeting",
+   "date": "2027-06-03",
+   "start": ""
   },
   {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
+   "type": "changed",
+   "at": "2026-12-05T13:38:04-05:00",
+   "fields": [
+    "location"
+   ],
    "town": "Great Barrington",
    "board": "Selectboard and as Great Barrington Sewer Commissioners meeting",
    "title": "Selectboard and as Great Barrington Sewer Commissioners meeting",
    "date": "2026-12-07",
    "start": "17:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "New Marlborough",
-   "board": "Select Board",
-   "title": "Select Board Meeting Agenda",
-   "date": "2026-12-07",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "SBRSD",
-   "board": "School Committee",
-   "title": "Southern Berkshire Regional School District Special School Committee Meeting (PDF)",
-   "date": "2026-12-07",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Egremont",
-   "board": "Select Board",
-   "title": "Select Board Regular Meeting (PDF)",
-   "date": "2026-12-08",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Egremont",
-   "board": "Short Term Rental Committee",
-   "title": "Short-Term Rental Committee Public Listening Session (PDF)",
-   "date": "2026-12-08",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Egremont",
-   "board": "Water Commission",
-   "title": "Water Commissioners Regular Meeting (PDF)",
-   "date": "2026-12-08",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "New Marlborough",
-   "board": "Board of Health",
-   "title": "Board of Health Meeting Agenda",
-   "date": "2026-12-08",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Great Barrington",
-   "board": "Board of Library Trustees",
-   "title": "Board of Library Trustees",
-   "date": "2026-12-09",
-   "start": "17:30"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Egremont",
-   "board": "Planning Board",
-   "title": "Planning Board Regular Meeting (PDF)",
-   "date": "2026-12-09",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Egremont",
-   "board": "Agricultural Commission",
-   "title": "Agricultural Commission Regular Meeting (PDF)",
-   "date": "2026-12-10",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "New Marlborough",
-   "board": "Select Board",
-   "title": "Notice of Public Shade Tree Removal Hearing 12/14/26",
-   "date": "2026-12-14",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-04T13:44:23-05:00",
-   "town": "Great Barrington",
-   "board": "Great Barrington Fire District Prudential Committee",
-   "title": "Great Barrington Fire District Prudential Committee",
-   "date": "2026-12-15",
-   "start": "16:30"
   }
  ]
 }
