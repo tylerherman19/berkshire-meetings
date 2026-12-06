@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:37:13-05:00",
+ "updated": "2026-12-06T14:12:30-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,28 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Egremont",
+   "category": "General",
+   "topic": null,
+   "headline": "Deck the Halls with Local History!",
+   "summary": "\u2019Tis the season for holiday cheer, And tales of Egremont from yesteryear. With winter lights and drinks served hot, Discover local history you may have forgot! The Egremont Historical Commission invites residents, friends, and neighbors to its Holiday Open House on Sunday, December 13, 2026, from 2 to 5 PM. Take a\u2026",
+   "posted": "2026-12-06T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/836",
+   "first_seen": "2026-12-06T14:12:30-05:00"
+  },
+  {
+   "town": "Egremont",
+   "category": "Public notices",
+   "topic": null,
+   "headline": "Smaller-Lot Housing: Egremont Among Eight Berkshire Communities Voting Yes on Question 7",
+   "summary": "Although Massachusetts voters narrowly rejected Ballot Question 7 in the November 3, 2026, state election, Governor Maura Healey has backed advancing the proposed housing policy through standalone legislation. Question 7 sought to increase housing opportunities by allowing single-family homes by right on lots as small\u2026",
+   "posted": "2026-12-06T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/837",
+   "first_seen": "2026-12-06T14:12:30-05:00"
+  },
   {
    "town": "Great Barrington",
    "category": "Public notices",
@@ -2716,10 +2738,10 @@
   }
  ],
  "towns": {
+  "Egremont": 52,
   "Great Barrington": 50,
   "Becket": 38,
   "Alford": 8,
-  "Egremont": 50,
   "New Marlborough": 18,
   "Tyringham": 6,
   "Sheffield": 9,
@@ -2734,9 +2756,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 27,
+   "scraped": 25,
    "items": 50,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": null
   },
   {
@@ -2746,7 +2768,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2755,8 +2777,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 3,
-   "items": 50,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "items": 52,
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": null
   },
   {
@@ -2766,7 +2788,7 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": null
   },
   {
@@ -2776,7 +2798,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2786,7 +2808,7 @@
    "ok": false,
    "scraped": 0,
    "items": 24,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2796,7 +2818,7 @@
    "ok": true,
    "scraped": 5,
    "items": 18,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": null
   },
   {
@@ -2806,7 +2828,7 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": null
   },
   {
@@ -2816,7 +2838,7 @@
    "ok": false,
    "scraped": 0,
    "items": 38,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2826,7 +2848,7 @@
    "ok": true,
    "scraped": 5,
    "items": 8,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": null
   },
   {
@@ -2836,7 +2858,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-05T20:37:13-05:00",
+   "checked_at": "2026-12-06T14:12:30-05:00",
    "error": null
   }
  ]
