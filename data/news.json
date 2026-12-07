@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:49:51-05:00",
+ "updated": "2026-12-07T06:23:05-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2691,61 +2691,17 @@
    "date_only": true,
    "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=86692986",
    "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Great Barrington",
-   "category": "General",
-   "topic": null,
-   "headline": "Household Hazardous Waste Day has been scheduled for Saturday, October 24, 2026",
-   "summary": "GB Residents Invited to Regional Household Hazardous Waste Collection Great Barrington and Housatonic residents/property owners are reminded that the regional Household Hazardous Waste Collection Day will be held on Saturday, October 24, 2026, from 9:00 a.m. to 1:00 p.m. at the Lee Water Treatment Plant, 379 Pleasant\u2026",
-   "posted": "2026-09-08T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/216",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Sandisfield",
-   "category": "General",
-   "topic": null,
-   "headline": "Town Hall Closed 9/11/26-9/18/26",
-   "summary": "Please be advised that Town Hall will be closed from Friday, September 11, 2026, through Friday, September 18, 2026, due to parking lot",
-   "posted": "2026-09-08T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.sandisfieldma.gov/home/news/town-hall-closed-91126-91826",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Becket",
-   "category": "General",
-   "topic": null,
-   "headline": "North Becket Cemetery will be CLOSED on Thursday, 10 September 2026 due to tree work along the front / entry driveway. We apologize for any inconvenience.",
-   "summary": null,
-   "posted": "2026-09-08T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofbecket.org/home/news/north-becket-cemetery-will-be-closed-thursday-10-september-2026-due-tree-work-along-front",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Alford",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "FY2027 Pending Preliminary Values",
-   "summary": "Attached are the pending \"Preliminary Values\" for FY 2027 Real Estate and Personal Property.",
-   "posted": "2026-09-08T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofalford.org/DocumentCenter/View/896/FY-2027-pending-preliminary-values-for-Real-Estate-and-Personal-Property",
-   "first_seen": "2026-09-14T15:25:03-04:00"
   }
  ],
  "towns": {
   "Egremont": 52,
-  "Great Barrington": 50,
-  "Becket": 38,
-  "Alford": 8,
+  "Great Barrington": 49,
+  "Becket": 37,
+  "Alford": 7,
   "New Marlborough": 18,
   "Tyringham": 6,
   "Sheffield": 9,
-  "Sandisfield": 24,
+  "Sandisfield": 23,
   "Monterey": 12,
   "BHRSD": 13,
   "Otis": 18
@@ -2757,8 +2713,8 @@
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
    "scraped": 25,
-   "items": 50,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "items": 49,
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": null
   },
   {
@@ -2768,7 +2724,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2778,7 +2734,7 @@
    "ok": true,
    "scraped": 3,
    "items": 52,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": null
   },
   {
@@ -2788,7 +2744,7 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": null
   },
   {
@@ -2798,18 +2754,18 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
-   "items": 24,
-   "checked_at": "2026-12-06T20:49:51-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
+   "ok": true,
+   "scraped": 20,
+   "items": 23,
+   "checked_at": "2026-12-07T06:23:05-05:00",
+   "error": null
   },
   {
    "town": "Otis",
@@ -2818,7 +2774,7 @@
    "ok": true,
    "scraped": 5,
    "items": 18,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": null
   },
   {
@@ -2828,7 +2784,7 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": null
   },
   {
@@ -2837,8 +2793,8 @@
    "url": "https://www.townofbecket.org/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 38,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "items": 37,
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2847,8 +2803,8 @@
    "url": "https://www.townofalford.org/m/newsflash?cat=1,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
    "ok": true,
    "scraped": 5,
-   "items": 8,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "items": 7,
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": null
   },
   {
@@ -2858,7 +2814,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-06T20:49:51-05:00",
+   "checked_at": "2026-12-07T06:23:05-05:00",
    "error": null
   }
  ]
