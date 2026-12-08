@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:23:05-05:00",
+ "updated": "2026-12-07T20:50:21-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2714,7 +2714,7 @@
    "ok": true,
    "scraped": 25,
    "items": 49,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": null
   },
   {
@@ -2724,7 +2724,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2734,7 +2734,7 @@
    "ok": true,
    "scraped": 3,
    "items": 52,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": null
   },
   {
@@ -2744,7 +2744,7 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": null
   },
   {
@@ -2754,27 +2754,27 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 23,
-   "checked_at": "2026-12-07T06:23:05-05:00",
-   "error": null
+   "checked_at": "2026-12-07T20:50:21-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
    "town": "Otis",
    "name": "Otis Town News",
    "url": "https://townofotisma.com/newslist.php",
    "ok": true,
-   "scraped": 5,
+   "scraped": 4,
    "items": 18,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": null
   },
   {
@@ -2784,7 +2784,7 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": null
   },
   {
@@ -2794,7 +2794,7 @@
    "ok": false,
    "scraped": 0,
    "items": 37,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2804,7 +2804,7 @@
    "ok": true,
    "scraped": 5,
    "items": 7,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": null
   },
   {
@@ -2814,7 +2814,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-07T06:23:05-05:00",
+   "checked_at": "2026-12-07T20:50:21-05:00",
    "error": null
   }
  ]
