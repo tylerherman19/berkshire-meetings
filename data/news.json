@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:50:21-05:00",
+ "updated": "2026-12-08T08:04:22-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "General",
+   "topic": null,
+   "headline": "TOWN REACHES AGREEMENT WITH HOUSATONIC WATER WORKS, ESTABLISHING PATH TOWARDS MUNICIPAL OWNERSHIP",
+   "summary": "Media Release FOR IMMEDIATE RELEASE Great Barrington, MA (December 7, 2026) Town Reaches Agreement with Housatonic Water Works, Establishing Path Towards Municipal Ownership The Town of Great Barrington announces a significant milestone in its efforts to secure a reliable and sustainable future for the Housatonic\u2026",
+   "posted": "2026-12-07T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/268",
+   "first_seen": "2026-12-08T08:04:22-05:00"
+  },
   {
    "town": "Egremont",
    "category": "General",
@@ -2559,152 +2570,20 @@
    "date_only": true,
    "url": "https://www.townofbecket.org/home/news/save-date-shine-medicare-information-session-%E2%80%94-wednesday-oct-28-1030%E2%80%931130-am",
    "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Board of Health",
-   "headline": "Household Hazardous Waste Day: Register Now for a Slot",
-   "summary": "Register to dispose of your household hazardous waste at the Lee Wastewater Treatment Plant on Saturday, October 24, 2026, from 9:00 AM to 1:00 PM . The Treatment Plant is at 379 Pleasant St. Click to register here (required) by selecting a time slot. Slots will go quickly, and only one slot per vehicle driving\u2026",
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/784",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Sandisfield",
-   "category": "Meeting notices",
-   "topic": null,
-   "headline": "Special Permit Hearing",
-   "summary": "In accordance with the requirements of Massachusetts General Law Chapter 40A and the Sandisfield Zoning Bylaws, the Sandisfield Select",
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.sandisfieldma.gov/home/news/special-permit-hearing",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "We are hiring! Seasonal and FT Positions available",
-   "summary": "We are hiring! Seasonal Plow Driver Highway Operator/Laborer Posting Job Application Job Description Benefit Summary",
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R79.php",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "Committee Vacancies",
-   "summary": null,
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R99.php",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "FINANCE COMMITTEE VACANCY",
-   "summary": "The Otis Finance Committee has a vacancy and is looking for a member. Please email townadmin@townofotisma.com if you are interested.",
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R102.php",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "General",
-   "topic": null,
-   "headline": "Household Hazardous Waste Day October 24 2026",
-   "summary": null,
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R103.php",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "State Election Information",
-   "summary": "for Otis The State Election is Tuesday, November 3, 2026. Polling Location, Otis Town Hall, 1 North Main Rd, Otis, MA 01253. Polling Hours 7:00 AM to 8:00 PM. State Election Warrant November 3, 2026 Information to Voters Booklet- 2026 Ballot Questions. There are 9 ballot questions for the\u2026",
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R104.php",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Tyringham",
-   "category": "General",
-   "topic": "Board of Health",
-   "headline": "Household Hazardous Waste Day (10.24.2026)",
-   "summary": null,
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.tyringham-ma.gov/m/newsflash/Home/Detail/37",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Becket",
-   "category": "General",
-   "topic": null,
-   "headline": "Household Hazardous Waste Day / D\u00eda Para Deshacerse De Los Residuos Peligrosos Del Hogar - 10/24/2026, 9am till 1pm",
-   "summary": null,
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofbecket.org/home/news/household-hazardous-waste-day-d%C3%ADa-para-deshacerse-de-los-residuos-peligrosos-del-hogar-0",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Becket",
-   "category": "General",
-   "topic": null,
-   "headline": "Household Hazardous Waste Day / D\u00eda Para Deshacerse De Los Residuos Peligrosos Del Hogar - 10/24/2026, 9am till 1pm",
-   "summary": null,
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofbecket.org/home/news/household-hazardous-waste-day-d%C3%ADa-para-deshacerse-de-los-residuos-peligrosos-del-hogar",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Alford",
-   "category": "General",
-   "topic": "BOH Updates",
-   "headline": "Household Hazardous Waste Day",
-   "summary": "has been scheduled for Saturday, October 24, 2026 Location: Lee Water Treatment Plant, 379 Pleasant St (Rt. 102), Lee, MA Time: 9:00 am to 1:00 pm Pre-registration is required. You can register by logging on Sign-up Genius website or by calling TriTown Health at (413) 243-5540 press 1\u2026",
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofalford.org/m/newsflash/Home/Detail/20",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "General",
-   "topic": null,
-   "headline": "BHRSD District Newsletter 09.09.2026",
-   "summary": "BHRSD News + Notes September 9, 2026 Dear BHRSD Community, Our School Committee members devote countless hours behind the scenes helping shape the future of Berkshire Hills Regional School District...",
-   "posted": "2026-09-09T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=86692986",
-   "first_seen": "2026-09-14T15:25:03-04:00"
   }
  ],
  "towns": {
-  "Egremont": 52,
-  "Great Barrington": 49,
-  "Becket": 37,
-  "Alford": 7,
+  "Great Barrington": 50,
+  "Egremont": 51,
+  "Becket": 35,
+  "Alford": 6,
   "New Marlborough": 18,
-  "Tyringham": 6,
+  "Tyringham": 5,
   "Sheffield": 9,
-  "Sandisfield": 23,
+  "Sandisfield": 22,
   "Monterey": 12,
-  "BHRSD": 13,
-  "Otis": 18
+  "BHRSD": 12,
+  "Otis": 13
  },
  "sources": [
   {
@@ -2712,9 +2591,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 25,
-   "items": 49,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "scraped": 26,
+   "items": 50,
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": null
   },
   {
@@ -2724,7 +2603,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2733,8 +2612,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 3,
-   "items": 52,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "items": 51,
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": null
   },
   {
@@ -2744,7 +2623,7 @@
    "ok": true,
    "scraped": 100,
    "items": 18,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": null
   },
   {
@@ -2754,7 +2633,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2763,8 +2642,8 @@
    "url": "https://www.sandisfieldma.gov/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 23,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "items": 22,
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2773,8 +2652,8 @@
    "url": "https://townofotisma.com/newslist.php",
    "ok": true,
    "scraped": 4,
-   "items": 18,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "items": 13,
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": null
   },
   {
@@ -2783,8 +2662,8 @@
    "url": "https://www.tyringham-ma.gov/m/newsflash?cat=1,7,17,19",
    "ok": false,
    "scraped": 0,
-   "items": 6,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "items": 5,
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": null
   },
   {
@@ -2793,8 +2672,8 @@
    "url": "https://www.townofbecket.org/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 37,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "items": 35,
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2802,9 +2681,9 @@
    "name": "Alford News Flash",
    "url": "https://www.townofalford.org/m/newsflash?cat=1,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
    "ok": true,
-   "scraped": 5,
-   "items": 7,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "scraped": 4,
+   "items": 6,
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": null
   },
   {
@@ -2813,8 +2692,8 @@
    "url": "https://www.bhrsd.org/",
    "ok": true,
    "scraped": 8,
-   "items": 13,
-   "checked_at": "2026-12-07T20:50:21-05:00",
+   "items": 12,
+   "checked_at": "2026-12-08T08:04:22-05:00",
    "error": null
   }
  ]
