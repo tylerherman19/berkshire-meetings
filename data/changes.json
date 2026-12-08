@@ -1,59 +1,17 @@
 {
- "updated": "2026-12-07T18:36:32-05:00",
+ "updated": "2026-12-08T16:46:03-05:00",
  "changes": [
   {
-   "type": "added",
-   "at": "2026-12-07T18:36:32-05:00",
-   "town": "Tyringham",
-   "board": "Schoolhouse Restoration Committee Meeting (ZOOM)",
-   "title": "Schoolhouse Restoration Committee Meeting (ZOOM)",
-   "date": "2026-12-07",
-   "start": "17:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-07T18:36:32-05:00",
-   "town": "Richmond",
-   "board": "Conservation Commission",
-   "title": "Conservation Commission Meeting",
-   "date": "2026-12-08",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-07T18:36:32-05:00",
-   "town": "Great Barrington",
-   "board": "Conservation Commission",
-   "title": "Conservation Commission",
-   "date": "2026-12-09",
-   "start": "18:30"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-07T18:36:32-05:00",
+   "type": "changed",
+   "at": "2026-12-08T16:46:03-05:00",
+   "fields": [
+    "location"
+   ],
    "town": "Great Barrington",
    "board": "Planning Board",
    "title": "Planning Board",
    "date": "2026-12-10",
    "start": "18:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-07T18:36:32-05:00",
-   "town": "Otis",
-   "board": "Nomination Papers and Caucus Ballot Deadline",
-   "title": "Nomination Papers and Caucus Ballot Deadline",
-   "date": "2027-04-06",
-   "start": "08:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-07T18:36:32-05:00",
-   "town": "Otis",
-   "board": "Citizen's Petition Deadline",
-   "title": "Citizen's Petition Deadline",
-   "date": "2027-04-06",
-   "start": "08:00"
   }
  ]
 }
