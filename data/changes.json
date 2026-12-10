@@ -1,17 +1,59 @@
 {
- "updated": "2026-12-08T16:46:03-05:00",
+ "updated": "2026-12-09T19:36:24-05:00",
  "changes": [
   {
-   "type": "changed",
-   "at": "2026-12-08T16:46:03-05:00",
-   "fields": [
-    "location"
-   ],
-   "town": "Great Barrington",
-   "board": "Planning Board",
-   "title": "Planning Board",
+   "type": "added",
+   "at": "2026-12-09T19:36:24-05:00",
+   "town": "Sandisfield",
+   "board": "Board Assessors",
+   "title": "Board of Assessors Meeting",
    "date": "2026-12-10",
+   "start": "13:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-09T19:36:24-05:00",
+   "town": "Richmond",
+   "board": "Recreation Committee",
+   "title": "Recreation Committee Meeting",
+   "date": "2026-12-14",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-12-09T19:36:24-05:00",
+   "town": "Sandisfield",
+   "board": "Open Space Recreation Plan Committee",
+   "title": "Open Space and Recreation Committee meeting",
+   "date": "2026-12-16",
    "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-09T19:36:24-05:00",
+   "town": "Sandisfield",
+   "board": "Home",
+   "title": "Planning Board Meeting",
+   "date": "2027-01-12",
+   "start": "18:30"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-09T19:36:24-05:00",
+   "town": "Sandisfield",
+   "board": "Home",
+   "title": "Planning Board Meeting",
+   "date": "2027-02-09",
+   "start": "18:30"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-09T19:36:24-05:00",
+   "town": "Sandisfield",
+   "board": "Home",
+   "title": "Planning Board Meeting",
+   "date": "2027-03-09",
+   "start": "18:30"
   }
  ]
 }
