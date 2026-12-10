@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:26:10-05:00",
+ "updated": "2026-12-10T11:44:39-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,39 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "Road closures",
+   "topic": null,
+   "headline": "PUBLIC UPDATE - BROOKSIDE ROAD BRIDGE PROJECT",
+   "summary": "Public Update FOR IMMEDIATE RELEASE Great Barrington, MA (December 10, 2026) Brookside Road Bridge Project The Town of Great Barrington continues to make meaningful progress toward restoring vehicular access across the Brookside Road Bridge through the installation of a temporary bridge, while MassDOT continues to\u2026",
+   "posted": "2026-12-10T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/272",
+   "first_seen": "2026-12-10T11:44:39-05:00"
+  },
+  {
+   "town": "Egremont",
+   "category": "Public notices",
+   "topic": "Assessors",
+   "headline": "FY2027 Property Tax Rate and Classification",
+   "summary": "At its December 8, 2026, meeting, the Select Board adopted the Board of Assessors' recommendation to maintain a single tax rate for all property classes. The estimated FY2027 tax rate is $6.91 per $1,000 of assessed valuation, up from $6.58 in FY2026, pending final approval by the Massachusetts Department of Revenue\u2026",
+   "posted": "2026-12-10T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/838",
+   "first_seen": "2026-12-10T11:44:39-05:00"
+  },
+  {
+   "town": "Otis",
+   "category": "General",
+   "topic": null,
+   "headline": "Holiday Closures",
+   "summary": "Town Offices will be closed Thursday Dec 24th. Individual offices may vary during the Holidays. You may want to call ahead if you need to stop in. 413-269-0100",
+   "posted": "2026-12-10T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://townofotisma.com/news_detail_T12_R119.php",
+   "first_seen": "2026-12-10T11:44:39-05:00"
+  },
   {
    "town": "Great Barrington",
    "category": "General",
@@ -2559,107 +2592,19 @@
    "date_only": true,
    "url": "https://www.townofbecket.org/home/news/reminder-please-join-us-special-town-meeting-saturday-september-19-200-pm-we-hope-see-you",
    "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Emergency Management",
-   "headline": "Strong El Ni\u00f1o Could Bring a Warmer, Wetter Winter",
-   "summary": "A strong El Ni\u00f1o is expected to influence weather patterns during the fall and winter 2026\u20132027. The National Oceanic and Atmospheric Administration reports a greater than 90% chance of a very strong El Ni\u00f1o and a 69% chance that it could exceed the strength of any El Ni\u00f1o recorded since 1950. For Egremont, this may\u2026",
-   "posted": "2026-09-11T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/788",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Green Committee",
-   "headline": "Your Clutter\u2019s Second Chance Is October 10",
-   "summary": "The Egremont Green Committee\u2019s materials collection event returns on Saturday, October 10, from 1:00 to 3:00 p.m. at the Egremont Town Hall parking lot . Bring books, textiles, small household goods, paper for free secure shredding, and appliances requiring Freon removal. Most collections are free; appliances cost $15\u2026",
-   "posted": "2026-09-11T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/787",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "School Committee",
-   "headline": "New Massachusetts Law Protects the Freedom to Read",
-   "summary": "Governor Healey recently signed a new state law establishing safeguards against arbitrary book bans in Massachusetts public and school libraries. The law does not prevent a library from removing outdated or inappropriate material. Instead, it requires challenges to be considered through a clear, transparent process\u2026",
-   "posted": "2026-09-11T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/786",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Parks",
-   "headline": "Small Dogs Big Thanks and One Growing Contribution",
-   "summary": "French Park\u2019s small dog play area has welcomed a new resident\u2014one that is expected to grow well beyond the size limit. Egremont resident and small-dog owner Steve Thode, owner of Green Toad Tree Health Services, generously donated his time to plant a young river birch. Steve also volunteered to water the tree\u2026",
-   "posted": "2026-09-11T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/785",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "New Marlborough",
-   "category": "Road closures",
-   "topic": null,
-   "headline": "Road Work Starting Saturday",
-   "summary": "Road maintenance will occur on various town roads beginning on Saturday, September 12th and continue into next week for up to three days. Please expect delays. Thank you for your patience.",
-   "posted": "2026-09-11T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.newmarlboroughma.gov/m/newsflash/Home/Detail/122",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "New Marlborough",
-   "category": "General",
-   "topic": null,
-   "headline": "Town Hall Renovation Project Newsletter 2",
-   "summary": "Please click Town Hall Renovation Project Newsletter 2 to read the latest update about the project.",
-   "posted": "2026-09-11T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.newmarlboroughma.gov/m/newsflash/Home/Detail/123",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Sandisfield",
-   "category": "Road closures",
-   "topic": null,
-   "headline": "Dodd Road Update and Timeline",
-   "summary": "The Town of Sandisfield is pleased to announce that work on the Dodd Road Culvert Project will begin Monday, September 21, 2026.The project",
-   "posted": "2026-09-11T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.sandisfieldma.gov/home/news/dodd-road-update-and-timeline",
-   "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Becket",
-   "category": "Meeting notices",
-   "topic": null,
-   "headline": "Save the Date: SHINE Medicare Information Session \u2014 Wednesday, Oct. 28, 10:30\u201311:30 AM",
-   "summary": "SHINE program (Serving the Health Information Needs of Everyone) is administered by local Elder Services organizations throughout the state",
-   "posted": "2026-09-11T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofbecket.org/home/news/save-date-shine-medicare-information-session-%E2%80%94-wednesday-oct-28-1030%E2%80%931130-am",
-   "first_seen": "2026-09-14T15:25:03-04:00"
   }
  ],
  "towns": {
-  "Great Barrington": 53,
+  "Great Barrington": 54,
+  "Egremont": 48,
+  "Otis": 16,
   "BHRSD": 14,
-  "Otis": 15,
-  "Egremont": 51,
-  "Becket": 35,
+  "Becket": 34,
   "Alford": 6,
-  "New Marlborough": 18,
+  "New Marlborough": 16,
   "Tyringham": 5,
   "Sheffield": 9,
-  "Sandisfield": 22,
+  "Sandisfield": 21,
   "Monterey": 12
  },
  "sources": [
@@ -2668,9 +2613,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 29,
-   "items": 53,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "scraped": 30,
+   "items": 54,
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": null
   },
   {
@@ -2680,7 +2625,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2688,9 +2633,9 @@
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 3,
-   "items": 51,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "scraped": 4,
+   "items": 48,
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": null
   },
   {
@@ -2699,8 +2644,8 @@
    "url": "https://www.newmarlboroughma.gov/m/newsflash?cat=1",
    "ok": true,
    "scraped": 100,
-   "items": 18,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "items": 16,
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": null
   },
   {
@@ -2710,27 +2655,27 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
-   "items": 22,
-   "checked_at": "2026-12-09T20:26:10-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
+   "ok": true,
+   "scraped": 20,
+   "items": 21,
+   "checked_at": "2026-12-10T11:44:39-05:00",
+   "error": null
   },
   {
    "town": "Otis",
    "name": "Otis Town News",
    "url": "https://townofotisma.com/newslist.php",
    "ok": true,
-   "scraped": 4,
-   "items": 15,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "scraped": 5,
+   "items": 16,
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": null
   },
   {
@@ -2740,7 +2685,7 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": null
   },
   {
@@ -2749,8 +2694,8 @@
    "url": "https://www.townofbecket.org/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 35,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "items": 34,
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2760,7 +2705,7 @@
    "ok": true,
    "scraped": 4,
    "items": 6,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": null
   },
   {
@@ -2770,7 +2715,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-09T20:26:10-05:00",
+   "checked_at": "2026-12-10T11:44:39-05:00",
    "error": null
   }
  ]
