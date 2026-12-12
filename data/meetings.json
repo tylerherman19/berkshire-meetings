@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:02:05-05:00",
+ "updated": "2026-12-11T22:01:56-05:00",
  "meetings": [
   {
    "town": "Otis",
@@ -130,6 +130,19 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
+  },
+  {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-06-17",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-151",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-151"
   },
   {
    "town": "New Marlborough",
@@ -327,6 +340,19 @@
    "source_url": "https://www.townofbecket.org/planning-board/agenda/planning-board-agenda-91"
   },
   {
+   "town": "Becket",
+   "board": "Historical Commission",
+   "title": "Historical Commission Minutes",
+   "date": "2026-06-24",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-89",
+   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-89"
+  },
+  {
    "town": "Richmond",
    "board": "Board of Assessors",
    "title": "Board of Assessors Meeting",
@@ -445,19 +471,6 @@
   },
   {
    "town": "Becket",
-   "board": "Municipal Buildings Advisory Committee",
-   "title": "Municipal Buildings Advisory Committee Agenda",
-   "date": "2026-06-30",
-   "start": "09:00",
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.townofbecket.org/municipal-buildings-advisory-committee/agenda/municipal-buildings-advisory-committee-agenda-9",
-   "minutes_url": null,
-   "source_url": "https://www.townofbecket.org/municipal-buildings-advisory-committee/agenda/municipal-buildings-advisory-committee-agenda-9"
-  },
-  {
-   "town": "Becket",
    "board": "Parks & Recreation Committee",
    "title": "Parks & Recreation Committee Agenda",
    "date": "2026-06-30",
@@ -468,6 +481,19 @@
    "agenda_url": "https://www.townofbecket.org/parks-recreation-committee/agenda/parks-recreation-committee-agenda-18",
    "minutes_url": "https://www.townofbecket.org/parks-recreation-committee/minutes/parks-recreation-committee-minutes-14",
    "source_url": "https://www.townofbecket.org/parks-recreation-committee/agenda/parks-recreation-committee-agenda-18"
+  },
+  {
+   "town": "Becket",
+   "board": "Municipal Buildings Advisory Committee",
+   "title": "Municipal Buildings Advisory Committee Agenda",
+   "date": "2026-06-30",
+   "start": "09:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/municipal-buildings-advisory-committee/agenda/municipal-buildings-advisory-committee-agenda-9",
+   "minutes_url": null,
+   "source_url": "https://www.townofbecket.org/municipal-buildings-advisory-committee/agenda/municipal-buildings-advisory-committee-agenda-9"
   },
   {
    "town": "Egremont",
@@ -796,19 +822,6 @@
   },
   {
    "town": "Becket",
-   "board": "Municipal Buildings Advisory Committee",
-   "title": "Municipal Buildings Advisory Committee Agenda",
-   "date": "2026-07-14",
-   "start": "09:00",
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.townofbecket.org/municipal-buildings-advisory-committee/agenda/municipal-buildings-advisory-committee-agenda-10",
-   "minutes_url": null,
-   "source_url": "https://www.townofbecket.org/municipal-buildings-advisory-committee/agenda/municipal-buildings-advisory-committee-agenda-10"
-  },
-  {
-   "town": "Becket",
    "board": "Parks & Recreation Committee",
    "title": "Parks & Recreation Committee Agenda",
    "date": "2026-07-14",
@@ -819,6 +832,19 @@
    "agenda_url": "https://www.townofbecket.org/parks-recreation-committee/agenda/parks-recreation-committee-agenda-tuesday-july-14",
    "minutes_url": "https://www.townofbecket.org/parks-recreation-committee/minutes/parks-recreation-committee-minutes-15",
    "source_url": "https://www.townofbecket.org/parks-recreation-committee/agenda/parks-recreation-committee-agenda-19"
+  },
+  {
+   "town": "Becket",
+   "board": "Municipal Buildings Advisory Committee",
+   "title": "Municipal Buildings Advisory Committee Agenda",
+   "date": "2026-07-14",
+   "start": "09:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/municipal-buildings-advisory-committee/agenda/municipal-buildings-advisory-committee-agenda-10",
+   "minutes_url": null,
+   "source_url": "https://www.townofbecket.org/municipal-buildings-advisory-committee/agenda/municipal-buildings-advisory-committee-agenda-10"
   },
   {
    "town": "Becket",
@@ -988,6 +1014,19 @@
    "agenda_url": null,
    "minutes_url": "https://townofotisma.com/Documents/Boards Commissions/Cultural Council/Minutes/2026/July 15 2026 Minutes.pdf?t=202608221552240",
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
+  },
+  {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-07-15",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-153",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-153"
   },
   {
    "town": "Becket",
@@ -1523,6 +1562,19 @@
    "source_url": "https://www.townofbecket.org/select-board/agenda/select-board-agenda-140"
   },
   {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-08-05",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-154",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-154"
+  },
+  {
    "town": "Egremont",
    "board": "Board of Health",
    "title": "Board of Health Regular Meeting (PDF)",
@@ -1573,6 +1625,19 @@
    "agenda_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-67",
    "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-90",
    "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-67"
+  },
+  {
+   "town": "Becket",
+   "board": "Historical Commission",
+   "title": "Historical Commission Minutes",
+   "date": "2026-08-11",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-90",
+   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-90"
   },
   {
    "town": "Egremont",
@@ -1783,6 +1848,19 @@
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
   },
   {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-08-17",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-155",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-155"
+  },
+  {
    "town": "New Marlborough",
    "board": "Select Board",
    "title": "Select Board Meeting Agenda",
@@ -1911,6 +1989,19 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
+  },
+  {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-08-19",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-157",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-156"
   },
   {
    "town": "Becket",
@@ -2186,6 +2277,19 @@
    "source_url": "https://www.townofbecket.org/select-board/agenda/select-board-working-meeting-agenda-9"
   },
   {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-08-28",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-158",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-158"
+  },
+  {
    "town": "Egremont",
    "board": "Select Board",
    "title": "Select Board Meeting (PDF)",
@@ -2369,19 +2473,6 @@
   },
   {
    "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Agenda",
-   "date": "2026-09-08",
-   "start": "15:00",
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-68",
-   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-91",
-   "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-68"
-  },
-  {
-   "town": "Becket",
    "board": "Finance Committee",
    "title": "Finance Committee Agenda",
    "date": "2026-09-08",
@@ -2392,6 +2483,19 @@
    "agenda_url": "https://www.townofbecket.org/finance-committee/agenda/finance-committee-agenda-75",
    "minutes_url": "https://www.townofbecket.org/finance-committee/minutes/finance-committee-minutes-123",
    "source_url": "https://www.townofbecket.org/finance-committee/agenda/finance-committee-agenda-75"
+  },
+  {
+   "town": "Becket",
+   "board": "Historical Commission",
+   "title": "Historical Commission Agenda",
+   "date": "2026-09-08",
+   "start": "15:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-68",
+   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-91",
+   "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-68"
   },
   {
    "town": "Becket",
@@ -2418,6 +2522,19 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
+  },
+  {
+   "town": "Becket",
+   "board": "Historical Commission",
+   "title": "Historical Commission Minutes",
+   "date": "2026-09-08",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-91",
+   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-91"
   },
   {
    "town": "Becket",
@@ -2509,6 +2626,19 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
+  },
+  {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-09-09",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-159",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-159"
   },
   {
    "town": "New Marlborough",
@@ -2795,6 +2925,19 @@
    "agenda_url": "https://www.townofbecket.org/select-board/agenda/select-board-agenda-revised-19",
    "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-boardmunicipal-light-plant-board-minutes",
    "source_url": "https://www.townofbecket.org/select-board/agenda/select-board-agenda-143"
+  },
+  {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board/Municipal Light Plant Board Minutes",
+   "date": "2026-09-23",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-boardmunicipal-light-plant-board-minutes",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-boardmunicipal-light-plant-board-minutes"
   },
   {
    "town": "New Marlborough",
@@ -3122,6 +3265,19 @@
    "source_url": "https://www.townofbecket.org/select-board/agenda/select-board-agenda-144"
   },
   {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-10-07",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-160",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-160"
+  },
+  {
    "town": "Egremont",
    "board": "Water Commission",
    "title": "Water Commission Regular Meeting (PDF)",
@@ -3250,6 +3406,19 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
+  },
+  {
+   "town": "Becket",
+   "board": "Historical Commission",
+   "title": "Historical Commission Minutes",
+   "date": "2026-10-13",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-92",
+   "source_url": "https://www.townofbecket.org/historical-commission/minutes/historical-commission-minutes-92"
   },
   {
    "town": "Egremont",
@@ -3512,6 +3681,19 @@
    "source_url": "https://www.townofbecket.org/select-board/agenda/select-board-agenda-145"
   },
   {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-10-21",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-161",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-161"
+  },
+  {
    "town": "Otis",
    "board": "Ballot Test",
    "title": "Ballot Test",
@@ -3715,7 +3897,7 @@
    "end": null,
    "all_day": false,
    "location": null,
-   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/10-29-2026_becket_cultural_council_agenda_zoom_link_included.pdf",
+   "agenda_url": "https://www.townofbecket.org/becket-cultural-council/agenda/cultural-council-agenda-revised-1",
    "minutes_url": null,
    "source_url": "https://www.townofbecket.org/becket-cultural-council/agenda/cultural-council-agenda-33"
   },
@@ -3835,6 +4017,19 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
+  },
+  {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-11-04",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-162",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-162"
   },
   {
    "town": "Richmond",
@@ -4007,19 +4202,6 @@
   },
   {
    "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Agenda",
-   "date": "2026-11-10",
-   "start": "15:00",
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/2026_nov_10_historical_commission_agenda.pdf",
-   "minutes_url": null,
-   "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-70"
-  },
-  {
-   "town": "Becket",
    "board": "Finance Committee",
    "title": "Finance Committee Agenda",
    "date": "2026-11-10",
@@ -4030,6 +4212,19 @@
    "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/finance_committee_agenda_-_november_10_2026_rev1-2.pdf",
    "minutes_url": null,
    "source_url": "https://www.townofbecket.org/finance-committee/agenda/finance-committee-agenda-76"
+  },
+  {
+   "town": "Becket",
+   "board": "Historical Commission",
+   "title": "Historical Commission Agenda",
+   "date": "2026-11-10",
+   "start": "15:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/2026_nov_10_historical_commission_agenda.pdf",
+   "minutes_url": null,
+   "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-70"
   },
   {
    "town": "Becket",
@@ -4341,7 +4536,7 @@
    "location": null,
    "agenda_url": "https://www.sheffieldma.gov/strategic-planning-committee/files/open-space-and-recreation-plan-committee-agenda-111426",
    "minutes_url": null,
-   "source_url": "https://www.sheffieldma.gov/node/28/agenda"
+   "source_url": "https://www.sheffieldma.gov/node/15/agenda"
   },
   {
    "town": "Becket",
@@ -4602,6 +4797,19 @@
    "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/2026.11.18_select_board_agenda.pdf",
    "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-163",
    "source_url": "https://www.townofbecket.org/select-board/agenda/select-board-agenda-147"
+  },
+  {
+   "town": "Becket",
+   "board": "Select Board",
+   "title": "Select Board Minutes",
+   "date": "2026-11-18",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": null,
+   "minutes_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-163",
+   "source_url": "https://www.townofbecket.org/select-board/minutes/select-board-minutes-163"
   },
   {
    "town": "Egremont",
@@ -5372,19 +5580,6 @@
   },
   {
    "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Agenda",
-   "date": "2026-12-08",
-   "start": "15:00",
-   "end": null,
-   "all_day": false,
-   "location": null,
-   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/2026_dec_8_historical_commission_agenda.pdf",
-   "minutes_url": null,
-   "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-71"
-  },
-  {
-   "town": "Becket",
    "board": "Finance Committee",
    "title": "Finance Committee Agenda",
    "date": "2026-12-08",
@@ -5395,6 +5590,19 @@
    "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/finance_committee_agenda_-_december_8_2026_002.pdf",
    "minutes_url": null,
    "source_url": "https://www.townofbecket.org/finance-committee/agenda/finance-committee-agenda-77"
+  },
+  {
+   "town": "Becket",
+   "board": "Historical Commission",
+   "title": "Historical Commission Agenda",
+   "date": "2026-12-08",
+   "start": "15:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/2026_dec_8_historical_commission_agenda.pdf",
+   "minutes_url": null,
+   "source_url": "https://www.townofbecket.org/historical-commission/agenda/historical-commission-agenda-71"
   },
   {
    "town": "Becket",
@@ -5524,7 +5732,7 @@
    "location": null,
    "agenda_url": "https://www.sheffieldma.gov/strategic-planning-committee/files/open-space-and-recreation-plan-committee-agenda-12826",
    "minutes_url": null,
-   "source_url": "https://www.sheffieldma.gov/node/28/agenda"
+   "source_url": "https://www.sheffieldma.gov/node/15/agenda"
   },
   {
    "town": "Becket",
@@ -5657,19 +5865,6 @@
    "source_url": "https://www.sandisfieldma.gov/board-assessors/events/45881"
   },
   {
-   "town": "Great Barrington",
-   "board": "Planning Board",
-   "title": "Planning Board",
-   "date": "2026-12-10",
-   "start": "18:00",
-   "end": null,
-   "all_day": false,
-   "location": "Town Hall, 334 Main Street, 2nd Floor Great Barrington, MA 01230 via Zoom: https://us02web.zoom.us/j/82949470990 To dial in by phone, dial +1 929 205 6099 Webinar ID: 829 4947 0990 MEETING MATERIALS (PDF) Planning Board 2026-12-10T18:00:00 Town Hall, 334 Main Street, 2nd Floor Great Barrington, MA 01230 via Zoom: https://us02web.zoom.us/j/82949470990 To dial in by phone, dial +1 929 205 6099 Webinar ID: 829 4947 0990 MEETING MATERIALS (PDF) Town Hall Great Barrington MA 01230",
-   "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Planning-Board-8/#_12102026-3054",
-   "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2066&month=12&year=2026&day=10&calType=0"
-  },
-  {
    "town": "Monterey",
    "board": "Planning Board Meeting Agenda 12/10/26",
    "title": "Planning Board Meeting Agenda 12/10/26",
@@ -5745,7 +5940,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=512&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=512&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Alford",
@@ -5758,7 +5953,7 @@
    "location": "@ Town Hall",
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=476&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=476&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Great Barrington",
@@ -5771,7 +5966,7 @@
    "location": "Remote meeting via Zoom at https://us02web.zoom.us/j/81551841995?pwd=FiRuiNLaap1jMTg4TvnErctZ9A4V0Y.1 Passcode:641051 Phone one-tap: +1-929-205-6099 BERKSHIRE HILLS REGIONAL SCHOOL DISTRICT - MONUMENT MOUNTAIN REGIONAL HIGH SCHOOL BUILDING COMMITTEE (SBC) FINANCE SUBCOMMITTEE MEETING 2026-12-14T12:00:00 Remote meeting via Zoom at https://us02web.zoom.us/j/81551841995?pwd=FiRuiNLaap1jMTg4TvnErctZ9A4V0Y.1 Passcode:641051 Phone one-tap: +1-929-205-6099 Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Berkshire-Hills-Regional-School-District-38/#_12142026-2668",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2038&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2038&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Great Barrington",
@@ -5784,7 +5979,7 @@
    "location": "Hybrid meeting located in person at SELECTBOARD\u2019S MEETING ROOM 334 MAIN STREET, GREAT BARRINGTON and via Zoom at https://us02web.zoom.us/j/82216212012 Webinar ID: 822 1621 2012; +1 929 205 6099 US (New York); Parks Commissioners Meeting 2026-12-14T17:15:00 Hybrid meeting located in person at SELECTBOARD\u2019S MEETING ROOM 334 MAIN STREET, GREAT BARRINGTON and via Zoom at https://us02web.zoom.us/j/82216212012 Webinar ID: 822 1621 2012; +1 929 205 6099 US (New York); Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Parks-and-Recreation-Commission-32/#_12142026-3318",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2071&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2071&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Alford",
@@ -5797,7 +5992,7 @@
    "location": "@ Town Hall",
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=372&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=372&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Sandisfield",
@@ -5853,6 +6048,19 @@
   },
   {
    "town": "Richmond",
+   "board": "Planning Board",
+   "title": "Planning Board Meeting",
+   "date": "2026-12-14",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.richmondma.org/2026_12_14_Planning_Board AGENDA.pdf?t=202612111042410",
+   "minutes_url": null,
+   "source_url": "https://www.richmondma.org/agendas_and_minutes/2026.php"
+  },
+  {
+   "town": "Richmond",
    "board": "Recreation Committee",
    "title": "Recreation Committee Meeting",
    "date": "2026-12-14",
@@ -5875,7 +6083,20 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=564&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=564&month=12&year=2026&day=11&calType=0"
+  },
+  {
+   "town": "Becket",
+   "board": "Board of Assessors",
+   "title": "Board of Assessors Agenda",
+   "date": "2026-12-15",
+   "start": "10:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/board-assessors/agenda/board-assessors-agenda-104",
+   "minutes_url": null,
+   "source_url": "https://www.townofbecket.org/board-assessors/agenda/board-assessors-agenda-104"
   },
   {
    "town": "Becket",
@@ -5891,6 +6112,32 @@
    "source_url": "https://www.townofbecket.org/parks-recreation-committee/agenda/parks-recreation-committee-agenda-22"
   },
   {
+   "town": "Tyringham",
+   "board": "Board of Health Meeting -Agenda (12.15.2026)",
+   "title": "Board of Health Meeting -Agenda (12.15.2026)",
+   "date": "2026-12-15",
+   "start": "16:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.tyringham-ma.gov/DocumentCenter/View/1769",
+   "minutes_url": null,
+   "source_url": "https://www.tyringham-ma.gov/Calendar.aspx?EID=488&month=12&year=2026&day=11&calType=0"
+  },
+  {
+   "town": "Tyringham",
+   "board": "Select Board Meeting -Agenda (12.15.2026)",
+   "title": "Select Board Meeting -Agenda (12.15.2026)",
+   "date": "2026-12-15",
+   "start": "16:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.tyringham-ma.gov/DocumentCenter/View/1768",
+   "minutes_url": null,
+   "source_url": "https://www.tyringham-ma.gov/Calendar.aspx?EID=487&month=12&year=2026&day=11&calType=0"
+  },
+  {
    "town": "Great Barrington",
    "board": "Great Barrington Fire District Prudential Committee",
    "title": "Great Barrington Fire District Prudential Committee",
@@ -5901,7 +6148,20 @@
    "location": "Fire District Office 17 East Street, Great Barrington, MA 01230 Great Barrington Fire District Prudential Committee 2026-12-15T16:30:00 Fire District Office 17 East Street, Great Barrington, MA 01230 Fire District Office Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Great-Barrington-Fire-District-Prudentia-39/#_12152026-3048",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2062&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2062&month=12&year=2026&day=11&calType=0"
+  },
+  {
+   "town": "Becket",
+   "board": "Energy Committee",
+   "title": "Energy Committee Agenda",
+   "date": "2026-12-15",
+   "start": "17:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/sites/g/files/vyhlif4146/f/agendas/energy_committee_agenda_december_15_2026.pdf",
+   "minutes_url": null,
+   "source_url": "https://www.townofbecket.org/energy-committee/agenda/energy-committee-agenda-80"
   },
   {
    "town": "Becket",
@@ -5927,7 +6187,7 @@
    "location": "Hybrid meeting located in person at Town Hall 334 Main Street, 2nd Floor Great Barrington and via Zoom at https://us02web.zoom.us/j/82754761003 To dial in by phone, dial +1 929 205 6099 Webinar ID: 827 5476 1003 Community Preservation Committee 2026-12-15T17:30:00 Hybrid meeting located in person at Town Hall 334 Main Street, 2nd Floor Great Barrington and via Zoom at https://us02web.zoom.us/j/82754761003 To dial in by phone, dial +1 929 205 6099 Webinar ID: 827 5476 1003 Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Community-Preservation-Committee-22/#_12152026-3312",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2069&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2069&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Becket",
@@ -5953,7 +6213,7 @@
    "location": "Remote meeting via Zoom at https://us02web.zoom.us/j/84678233103 Join via audio: +1 929 205 6099 Webinar ID: 846 7823 3103 Affordable Housing Trust Fund Meeting 2026-12-15T18:30:00 Remote meeting via Zoom at https://us02web.zoom.us/j/84678233103 Join via audio: +1 929 205 6099 Webinar ID: 846 7823 3103 Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Affordable-Housing-Trust-Fund-AHFT-16/#_12152026-3311",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2068&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2068&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Sandisfield",
@@ -5969,6 +6229,19 @@
    "source_url": "https://www.sandisfieldma.gov/conservation-commission/events/40751"
   },
   {
+   "town": "Richmond",
+   "board": "School Committee",
+   "title": "School Committee Meeting",
+   "date": "2026-12-15",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.richmondma.org/RCS Agenda 12.15.2026 virtual.pdf?t=202612111215460",
+   "minutes_url": null,
+   "source_url": "https://www.richmondma.org/agendas_and_minutes/2026.php"
+  },
+  {
    "town": "Great Barrington",
    "board": "Great Barrington Housing Authority Public Hearing Proposed Annual Plan for Fiscal Year2028",
    "title": "Great Barrington Housing Authority Public Hearing Proposed Annual Plan for Fiscal Year2028",
@@ -5979,7 +6252,7 @@
    "location": "Great Barrington Housing Authority 2 Bernard Gibbons Drive Great Barrington, MA 01230 Great Barrington Housing Authority Public Hearing Proposed Annual Plan for Fiscal Year2028 2026-12-16T13:00:00 Great Barrington Housing Authority 2 Bernard Gibbons Drive Great Barrington, MA 01230 Great Barrington Housing Authority Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Housing-Authority-15/#_12162026-2640",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2010&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2010&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Great Barrington",
@@ -5992,7 +6265,7 @@
    "location": "In person meeting located at Flag Rock Community Room \u2013 2 Bernard Gibbons Dr. Great Barrington Great Barrington Housing Authority 2026-12-16T14:00:00 In person meeting located at Flag Rock Community Room \u2013 2 Bernard Gibbons Dr. Great Barrington Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Housing-Authority-15/#_12162026-3310",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2067&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2067&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Monterey",
@@ -6021,6 +6294,19 @@
    "source_url": "https://www.montereyma.gov/local-cultural-council/events/46721"
   },
   {
+   "town": "Becket",
+   "board": "Bylaw Review Committee",
+   "title": "Bylaw Review Committee Agenda",
+   "date": "2026-12-16",
+   "start": "15:00",
+   "end": null,
+   "all_day": false,
+   "location": null,
+   "agenda_url": "https://www.townofbecket.org/bylaw-review-committee/agenda/bylaw-review-committee-agenda-36",
+   "minutes_url": null,
+   "source_url": "https://www.townofbecket.org/bylaw-review-committee/agenda/bylaw-review-committee-agenda-36"
+  },
+  {
    "town": "Great Barrington",
    "board": "Berkshire Regional Transit Authority - Advisory Board",
    "title": "Berkshire Regional Transit Authority - Advisory Board",
@@ -6031,7 +6317,7 @@
    "location": "Hybrid meeting located in person at Berkshire Regional Transit Authority Advisory Board 2nd Floor Board Room One Columbus Ave, Pittsfield and via Microsoft Teams at https://teams.microsoft.com/meet/2723358249580064?p=Oz5DAWuyl7ih6Xl4j9 Meeting ID: 272 335 824 958 006 4 Passcode: Mb2CB2Bh Berkshire Regional Transit Authority - Advisory Board 2026-12-16T16:00:00 Hybrid meeting located in person at Berkshire Regional Transit Authority Advisory Board 2nd Floor Board Room One Columbus Ave, Pittsfield and via Microsoft Teams at https://teams.microsoft.com/meet/2723358249580064?p=Oz5DAWuyl7ih6Xl4j9 Meeting ID: 272 335 824 958 006 4 Passcode: Mb2CB2Bh Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Berkshire-Regional-Transportation-Author-43/#_12162026-3313",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2070&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2070&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Alford",
@@ -6044,7 +6330,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=621&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=621&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Great Barrington",
@@ -6057,7 +6343,7 @@
    "location": "In-Person: District Office Prof. Dev. Room, 50 Main Street 2 nd Floor, Stockbridge, MA 01262 via Zoom: https://us02web.zoom.us/j/81824523980?pwd=8JNo9INzdqYeJRjbR3nStDhb9A7AwZ.1 Passcode:324430 Dial in : (646) 931 3860 Webinar ID: 818 2452 3980 Passcode: 324430 Berkshire Hills Regional School District Building Committee Meeting 2026-12-16T17:30:00 In-Person: District Office Prof. Dev. Room, 50 Main Street 2 nd Floor, Stockbridge, MA 01262 via Zoom: https://us02web.zoom.us/j/81824523980?pwd=8JNo9INzdqYeJRjbR3nStDhb9A7AwZ.1 Passcode:324430 Dial in : (646) 931 3860 Webinar ID: 818 2452 3980 Passcode: 324430 District Offices Stockbridge MA 01262",
    "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Berkshire-Hills-Regional-School-District-38/#_12162026-2771",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2050&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2050&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Sandisfield",
@@ -6083,7 +6369,20 @@
    "location": "Hybrid Meeting: Town Hall 334 Main Street, Great Barrington, MA 01230 via Zoom: https://us02web.zoom.us/j/84776235535 Dial in, audio only: +1 929 205 6099 Webinar ID: 847 7623 5535 Historic District Commission 2026-12-17T17:00:00 Hybrid Meeting: Town Hall 334 Main Street, Great Barrington, MA 01230 via Zoom: https://us02web.zoom.us/j/84776235535 Dial in, audio only: +1 929 205 6099 Webinar ID: 847 7623 5535 Town Hall Great Barrington MA 01230",
    "agenda_url": "https://www.townofgbma.gov/agendacenter",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=1259&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=1259&month=12&year=2026&day=11&calType=0"
+  },
+  {
+   "town": "Great Barrington",
+   "board": "Berkshire Hills Regional School District School Committee",
+   "title": "Berkshire Hills Regional School District School Committee",
+   "date": "2026-12-17",
+   "start": "18:00",
+   "end": null,
+   "all_day": false,
+   "location": "BHRSD District Office, 50 Main St, 2nd FL, Stockbridge, MA 01262 via Zoom: https://us02web.zoom.us/j/87114298271?pwd=NVVrUmpYYmFrTG9YTDV4dnJLb0kwdz09 Phone:+1 301 715 8592 Webinar ID: 871 1429 8271 Passcode: 770713 Berkshire Hills Regional School District School Committee 2026-12-17T18:00:00 BHRSD District Office, 50 Main St, 2nd FL, Stockbridge, MA 01262 via Zoom: https://us02web.zoom.us/j/87114298271?pwd=NVVrUmpYYmFrTG9YTDV4dnJLb0kwdz09 Phone:+1 301 715 8592 Webinar ID: 871 1429 8271 Passcode: 770713 BHRSD District Office Stockbridge, MA 01262",
+   "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Berkshire-Hills-Regional-School-District-38/#_12172026-3498",
+   "minutes_url": null,
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2073&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "BHRSD",
@@ -6109,7 +6408,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=513&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=513&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Great Barrington",
@@ -6122,7 +6421,7 @@
    "location": null,
    "agenda_url": "https://www.townofgbma.gov/agendacenter",
    "minutes_url": null,
-   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=1141&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=1141&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Alford",
@@ -6135,7 +6434,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=565&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=565&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Monterey",
@@ -6187,7 +6486,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=514&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=514&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Sandisfield",
@@ -6213,7 +6512,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=424&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=424&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Alford",
@@ -6226,7 +6525,7 @@
    "location": null,
    "agenda_url": null,
    "minutes_url": null,
-   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=566&month=12&year=2026&day=10&calType=0"
+   "source_url": "https://www.townofalford.org/Calendar.aspx?EID=566&month=12&year=2026&day=11&calType=0"
   },
   {
    "town": "Sandisfield",
@@ -6868,8 +7167,8 @@
  ],
  "towns": {
   "Otis": 56,
-  "Richmond": 66,
-  "Becket": 123,
+  "Richmond": 68,
+  "Becket": 142,
   "Egremont": 89,
   "New Marlborough": 75,
   "BHRSD": 19,
@@ -6877,38 +7176,38 @@
   "Sheffield": 3,
   "Monterey": 26,
   "Sandisfield": 40,
-  "Tyringham": 2,
-  "Great Barrington": 12,
-  "Alford": 10
+  "Tyringham": 4,
+  "Alford": 10,
+  "Great Barrington": 12
  },
  "sources": {
   "Sandisfield": {
-   "ok": true,
-   "checked_at": "2026-12-10T22:02:05-05:00",
+   "ok": false,
+   "checked_at": "2026-12-11T22:01:56-05:00",
    "last_success_at": "2026-12-10T22:02:05-05:00",
-   "error": null,
-   "retained": 0,
+   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/calendar/day/2026-12-11 (2 more requests failed)",
+   "retained": 40,
    "meetings": 40
   },
   "Monterey": {
    "ok": false,
-   "checked_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
    "last_success_at": "2026-12-03T07:16:54-05:00",
-   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/calendar/day/2026-12-15 (3 more requests failed)",
-   "retained": 20,
+   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/calendar/day/2026-12-11 (2 more requests failed)",
+   "retained": 26,
    "meetings": 26
   },
   "Great Barrington": {
    "ok": true,
-   "checked_at": "2026-12-10T22:02:05-05:00",
-   "last_success_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
+   "last_success_at": "2026-12-11T22:01:56-05:00",
    "error": null,
    "retained": 0,
    "meetings": 12
   },
   "Egremont": {
    "ok": false,
-   "checked_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
    "last_success_at": "2026-12-05T13:38:04-05:00",
    "error": "ValueError: Expected CivicPlus agenda tables were missing",
    "retained": 89,
@@ -6916,7 +7215,7 @@
   },
   "New Marlborough": {
    "ok": false,
-   "checked_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
    "last_success_at": "2026-12-05T13:38:04-05:00",
    "error": "ValueError: Expected CivicPlus agenda tables were missing",
    "retained": 75,
@@ -6924,56 +7223,56 @@
   },
   "Sheffield": {
    "ok": false,
-   "checked_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
    "last_success_at": "2026-11-30T18:07:25-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/minutes-and-agendas",
-   "retained": 3,
+   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/node/27/agenda (15 more requests failed)",
+   "retained": 1,
    "meetings": 3
   },
   "Alford": {
    "ok": true,
-   "checked_at": "2026-12-10T22:02:05-05:00",
-   "last_success_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
+   "last_success_at": "2026-12-11T22:01:56-05:00",
    "error": null,
    "retained": 0,
    "meetings": 10
   },
   "Otis": {
    "ok": true,
-   "checked_at": "2026-12-10T22:02:05-05:00",
-   "last_success_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
+   "last_success_at": "2026-12-11T22:01:56-05:00",
    "error": null,
    "retained": 0,
    "meetings": 56
   },
   "Tyringham": {
    "ok": false,
-   "checked_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
    "last_success_at": "2026-12-05T13:38:04-05:00",
    "error": "RuntimeError: Expected CivicPlus agenda tables were missing",
    "retained": 2,
-   "meetings": 2
+   "meetings": 4
   },
   "Becket": {
    "ok": false,
-   "checked_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
    "last_success_at": "2026-11-30T18:07:25-05:00",
-   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/45/agenda/2026 (1 more requests failed)",
-   "retained": 14,
-   "meetings": 123
+   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/37/minutes/2026 (17 more requests failed)",
+   "retained": 90,
+   "meetings": 142
   },
   "Richmond": {
    "ok": true,
-   "checked_at": "2026-12-10T22:02:05-05:00",
-   "last_success_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
+   "last_success_at": "2026-12-11T22:01:56-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 66
+   "meetings": 68
   },
   "BHRSD": {
    "ok": true,
-   "checked_at": "2026-12-10T22:02:05-05:00",
-   "last_success_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
+   "last_success_at": "2026-12-11T22:01:56-05:00",
    "error": null,
    "retained": 0,
    "note": "Berkshire Hills Regional School District",
@@ -6981,7 +7280,7 @@
   },
   "SBRSD": {
    "ok": false,
-   "checked_at": "2026-12-10T22:02:05-05:00",
+   "checked_at": "2026-12-11T22:01:56-05:00",
    "last_success_at": "2026-12-05T13:38:04-05:00",
    "error": "Incomplete member-town sources: Egremont, New Marlborough",
    "retained": 7,
