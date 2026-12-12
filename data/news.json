@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:13:10-05:00",
+ "updated": "2026-12-12T14:28:55-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2581,17 +2581,6 @@
    "date_only": true,
    "url": "https://townofotisma.com/news_detail_T12_R105.php",
    "first_seen": "2026-09-14T15:25:03-04:00"
-  },
-  {
-   "town": "Becket",
-   "category": "Meeting notices",
-   "topic": null,
-   "headline": "Reminder: Please join us for the Special Town Meeting on Saturday, September 19, at 2:00 PM. We hope to see you there!",
-   "summary": null,
-   "posted": "2026-09-13T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofbecket.org/home/news/reminder-please-join-us-special-town-meeting-saturday-september-19-200-pm-we-hope-see-you",
-   "first_seen": "2026-09-14T15:25:03-04:00"
   }
  ],
  "towns": {
@@ -2599,7 +2588,7 @@
   "Egremont": 48,
   "Otis": 16,
   "BHRSD": 14,
-  "Becket": 34,
+  "Becket": 33,
   "Alford": 6,
   "New Marlborough": 16,
   "Tyringham": 5,
@@ -2613,9 +2602,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 30,
+   "scraped": 29,
    "items": 54,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": null
   },
   {
@@ -2625,7 +2614,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2635,7 +2624,7 @@
    "ok": true,
    "scraped": 4,
    "items": 48,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": null
   },
   {
@@ -2645,7 +2634,7 @@
    "ok": true,
    "scraped": 100,
    "items": 16,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": null
   },
   {
@@ -2655,7 +2644,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2665,7 +2654,7 @@
    "ok": false,
    "scraped": 0,
    "items": 21,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2675,7 +2664,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": null
   },
   {
@@ -2685,7 +2674,7 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": null
   },
   {
@@ -2694,8 +2683,8 @@
    "url": "https://www.townofbecket.org/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 34,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "items": 33,
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2705,7 +2694,7 @@
    "ok": true,
    "scraped": 4,
    "items": 6,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": null
   },
   {
@@ -2715,7 +2704,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-11T22:13:10-05:00",
+   "checked_at": "2026-12-12T14:28:55-05:00",
    "error": null
   }
  ]
