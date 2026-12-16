@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:50:36-05:00",
+ "updated": "2026-12-16T14:52:46-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,28 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Otis",
+   "category": "Public notices",
+   "topic": null,
+   "headline": "Invitation to Bid",
+   "summary": "Bid # 27-03 REPLACEMENT OF CULVERT NO. O-05-003 RESERVOIR ROAD OVER FALL RIVER The Town of Otis will receive bids for Mass DOT approved applications for Replacement of Bridge No. O-05-003 Reservoir Road over Fall River until Monday, January 25, 2027 at 2:00 Bids will be publicly opened and read aloud at that time at\u2026",
+   "posted": "2026-12-16T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://townofotisma.com/news_detail_T12_R120.php",
+   "first_seen": "2026-12-16T14:52:46-05:00"
+  },
+  {
+   "town": "Great Barrington",
+   "category": "General",
+   "topic": null,
+   "headline": "TOWN REACHES MAJOR MILESTONE IN HOUSATONIC WATER WORKS ACQUISITION EFFORTS TRANSITION AGREEMENT OFFI\u2026",
+   "summary": "Media Release FOR IMMEDIATE RELEASE Great Barrington, MA (December 15, 2026) Town Reaches Major Milestone in Housatonic Water Works Acquisition Efforts Transition Agreement Officially Executed The Town of Great Barrington is pleased to announce that the Town and Housatonic Water Works Company (HWW) have officially\u2026",
+   "posted": "2026-12-15T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/273",
+   "first_seen": "2026-12-16T14:52:46-05:00"
+  },
   {
    "town": "Sheffield",
    "category": "General",
@@ -2493,38 +2515,16 @@
    "date_only": true,
    "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/790",
    "first_seen": "2026-09-18T13:28:37-04:00"
-  },
-  {
-   "town": "Becket",
-   "category": "Road closures",
-   "topic": null,
-   "headline": "Public Hearing \u2013 Quarry Road Bridge Replacement - Thursday, October 1, 2026 at 6:00 p.m.",
-   "summary": "Virtual Design Public Hearing (VDPH)609069 BECKET Bridge Replacement, B-03-045, Quarry Road Over Cushm",
-   "posted": "2026-09-17T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofbecket.org/home/news/public-hearing-%E2%80%93-quarry-road-bridge-replacement-thursday-october-1-2026-600-pm",
-   "first_seen": "2026-09-17T20:12:13-04:00"
-  },
-  {
-   "town": "Alford",
-   "category": "General",
-   "topic": null,
-   "headline": "Josh Billings Race Day",
-   "summary": "Please be aware the Josh Billings Race will take place on Sunday, September 20th the race begins at 8:30am in Great Barrington. Cyclists will be coming through town via Alford Road and continuing out East Road. Please plan accordingly for the safety of the riders.",
-   "posted": "2026-09-17T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofalford.org/m/newsflash/Home/Detail/21",
-   "first_seen": "2026-09-17T12:28:55-04:00"
   }
  ],
  "towns": {
+  "Otis": 16,
+  "Great Barrington": 53,
   "Sheffield": 10,
   "BHRSD": 14,
-  "Great Barrington": 52,
   "Egremont": 47,
-  "Otis": 15,
-  "Becket": 30,
-  "Alford": 6,
+  "Becket": 29,
+  "Alford": 5,
   "New Marlborough": 16,
   "Tyringham": 5,
   "Sandisfield": 21,
@@ -2536,20 +2536,20 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 27,
-   "items": 52,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "scraped": 28,
+   "items": 53,
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": null
   },
   {
    "town": "Sheffield",
    "name": "Sheffield Town News",
    "url": "https://www.sheffieldma.gov/news",
-   "ok": true,
-   "scraped": 12,
+   "ok": false,
+   "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-15T08:50:36-05:00",
-   "error": null
+   "checked_at": "2026-12-16T14:52:46-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
    "town": "Egremont",
@@ -2558,7 +2558,7 @@
    "ok": true,
    "scraped": 3,
    "items": 47,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": null
   },
   {
@@ -2568,7 +2568,7 @@
    "ok": true,
    "scraped": 100,
    "items": 16,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": null
   },
   {
@@ -2578,7 +2578,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2588,7 +2588,7 @@
    "ok": false,
    "scraped": 0,
    "items": 21,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2596,9 +2596,9 @@
    "name": "Otis Town News",
    "url": "https://townofotisma.com/newslist.php",
    "ok": true,
-   "scraped": 4,
-   "items": 15,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "scraped": 5,
+   "items": 16,
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": null
   },
   {
@@ -2608,7 +2608,7 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": null
   },
   {
@@ -2617,8 +2617,8 @@
    "url": "https://www.townofbecket.org/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 30,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "items": 29,
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2627,8 +2627,8 @@
    "url": "https://www.townofalford.org/m/newsflash?cat=1,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
    "ok": true,
    "scraped": 4,
-   "items": 6,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "items": 5,
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": null
   },
   {
@@ -2638,7 +2638,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-15T08:50:36-05:00",
+   "checked_at": "2026-12-16T14:52:46-05:00",
    "error": null
   }
  ]
