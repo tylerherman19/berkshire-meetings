@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-15T23:39:32-05:00",
+ "updated": "2026-12-16T14:46:53-05:00",
  "changes": [
   {
-   "type": "added",
-   "at": "2026-12-15T23:39:32-05:00",
-   "town": "Tyringham",
-   "board": "Conservation Commission Meeting (12.15.2026)",
-   "title": "Conservation Commission Meeting (12.15.2026)",
-   "date": "2026-12-15",
-   "start": "19:00"
+   "type": "removed",
+   "at": "2026-12-16T14:46:53-05:00",
+   "town": "Alford",
+   "board": "Select Board",
+   "title": "Select Board Meeting",
+   "date": "2026-12-28",
+   "start": "18:00"
   },
   {
    "type": "added",
-   "at": "2026-12-15T23:39:32-05:00",
-   "town": "Great Barrington",
-   "board": "Community Care Team",
-   "title": "Community Care Team",
-   "date": "2026-12-17",
-   "start": "17:00"
+   "at": "2026-12-16T14:46:53-05:00",
+   "town": "Alford",
+   "board": "Assessors",
+   "title": "Assessors Meeting",
+   "date": "2026-12-30",
+   "start": "09:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-16T14:46:53-05:00",
+   "town": "Alford",
+   "board": "Select Board",
+   "title": "Select Board Meeting",
+   "date": "2026-12-30",
+   "start": "16:00"
   }
  ]
 }
