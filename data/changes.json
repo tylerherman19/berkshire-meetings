@@ -1,77 +1,23 @@
 {
- "updated": "2026-12-15T02:20:38-05:00",
+ "updated": "2026-12-15T23:39:32-05:00",
  "changes": [
   {
-   "type": "removed",
-   "at": "2026-12-15T02:20:38-05:00",
-   "town": "Richmond",
-   "board": "School Committee",
-   "title": "School Committee Meeting",
+   "type": "added",
+   "at": "2026-12-15T23:39:32-05:00",
+   "town": "Tyringham",
+   "board": "Conservation Commission Meeting (12.15.2026)",
+   "title": "Conservation Commission Meeting (12.15.2026)",
    "date": "2026-12-15",
-   "start": ""
-  },
-  {
-   "type": "removed",
-   "at": "2026-12-15T02:20:38-05:00",
-   "town": "Alford",
-   "board": "Conservation Commission",
-   "title": "Conservation Commission Meeting",
-   "date": "2026-12-16",
-   "start": "17:30"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-15T02:20:38-05:00",
-   "town": "Richmond",
-   "board": "School Committee",
-   "title": "School Committee Meeting \u2013 School Committee Meeting (VIRTUAL)",
-   "date": "2026-12-15",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-15T02:20:38-05:00",
-   "town": "Great Barrington",
-   "board": "Board of Assessors with Executive Session",
-   "title": "Board of Assessors with Executive Session",
-   "date": "2026-12-16",
-   "start": "14:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-15T02:20:38-05:00",
-   "town": "Great Barrington",
-   "board": "Ramsdell Building Committee",
-   "title": "Ramsdell Building Committee",
-   "date": "2026-12-16",
-   "start": "16:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-15T02:20:38-05:00",
-   "town": "Great Barrington",
-   "board": "Downtown Great Barrington Cultural District Steering Committee Meeting",
-   "title": "Downtown Great Barrington Cultural District Steering Committee Meeting",
-   "date": "2026-12-17",
-   "start": "09:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-15T02:20:38-05:00",
-   "town": "Otis",
-   "board": "Cemetery",
-   "title": "Cemetery Meeting",
-   "date": "2026-12-17",
-   "start": "15:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-15T02:20:38-05:00",
-   "town": "Otis",
-   "board": "Town Caucus",
-   "title": "Town Caucus",
-   "date": "2027-04-13",
    "start": "19:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-15T23:39:32-05:00",
+   "town": "Great Barrington",
+   "board": "Community Care Team",
+   "title": "Community Care Team",
+   "date": "2026-12-17",
+   "start": "17:00"
   }
  ]
 }

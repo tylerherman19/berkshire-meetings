@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:20:38-05:00",
+ "updated": "2026-12-15T23:39:32-05:00",
  "meetings": [
   {
    "town": "New Marlborough",
@@ -3456,7 +3456,7 @@
    "all_day": false,
    "location": null,
    "agenda_url": "https://www.richmondma.org/RRC agenda 10.19.26 stamped.pdf?t=202610151457500",
-   "minutes_url": null,
+   "minutes_url": "https://www.richmondma.org/RRC_2026_10_19_minutes.pdf?t=202612150852140",
    "source_url": "https://www.richmondma.org/agendas_and_minutes/2026.php"
   },
   {
@@ -4587,7 +4587,7 @@
    "all_day": false,
    "location": null,
    "agenda_url": "https://www.richmondma.org/RRC agenda 11.17.26 STAMPED.pdf?t=202611101537210",
-   "minutes_url": null,
+   "minutes_url": "https://www.richmondma.org/RRC_2026_11_17_minutes.pdf?t=202612150852380",
    "source_url": "https://www.richmondma.org/agendas_and_minutes/2026.php"
   },
   {
@@ -6008,6 +6008,19 @@
    "source_url": "https://www.sandisfieldma.gov/conservation-commission/events/40751"
   },
   {
+   "town": "Tyringham",
+   "board": "Conservation Commission Meeting (12.15.2026)",
+   "title": "Conservation Commission Meeting (12.15.2026)",
+   "date": "2026-12-15",
+   "start": "19:00",
+   "end": null,
+   "all_day": false,
+   "location": "ZOOM Meeting Only",
+   "agenda_url": "https://www.tyringham-ma.gov/agendacenter",
+   "minutes_url": null,
+   "source_url": "https://www.tyringham-ma.gov/Calendar.aspx?EID=489&month=12&year=2026&day=15&calType=0"
+  },
+  {
    "town": "Richmond",
    "board": "School Committee",
    "title": "School Committee Meeting \u2013 School Committee Meeting (VIRTUAL)",
@@ -6175,6 +6188,19 @@
    "agenda_url": null,
    "minutes_url": null,
    "source_url": "https://townofotisma.com/transparency/agendas_minutes.php"
+  },
+  {
+   "town": "Great Barrington",
+   "board": "Community Care Team",
+   "title": "Community Care Team",
+   "date": "2026-12-17",
+   "start": "17:00",
+   "end": null,
+   "all_day": false,
+   "location": "In person at 965 Main Street, Suite 2, Great Barrington and via Zoom at https://us02web.zoom.us/j/82721186542 Dial-in: (929) 205 6099 Webinar ID: 827 2118 6542 Community Care Team 2026-12-17T17:00:00 In person at 965 Main Street, Suite 2, Great Barrington and via Zoom at https://us02web.zoom.us/j/82721186542 Dial-in: (929) 205 6099 Webinar ID: 827 2118 6542 Great Barrington MA 01230",
+   "agenda_url": "https://www.townofgbma.gov/AgendaCenter/Community-Care-Team-56/#_12172026-3509",
+   "minutes_url": null,
+   "source_url": "https://www.townofgbma.gov/Calendar.aspx?EID=2077&month=12&year=2026&day=15&calType=0"
   },
   {
    "town": "Great Barrington",
@@ -7007,14 +7033,14 @@
   "Sheffield": 3,
   "Monterey": 26,
   "Sandisfield": 40,
-  "Tyringham": 4,
+  "Tyringham": 5,
   "Alford": 6,
-  "Great Barrington": 13
+  "Great Barrington": 14
  },
  "sources": {
   "Sandisfield": {
    "ok": false,
-   "checked_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
    "last_success_at": "2026-12-10T22:02:05-05:00",
    "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/calendar/day/2026-12-15 (2 more requests failed)",
    "retained": 40,
@@ -7022,7 +7048,7 @@
   },
   "Monterey": {
    "ok": false,
-   "checked_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
    "last_success_at": "2026-12-03T07:16:54-05:00",
    "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/calendar/day/2026-12-15 (2 more requests failed)",
    "retained": 26,
@@ -7030,15 +7056,15 @@
   },
   "Great Barrington": {
    "ok": true,
-   "checked_at": "2026-12-15T02:20:38-05:00",
-   "last_success_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
+   "last_success_at": "2026-12-15T23:39:32-05:00",
    "error": null,
    "retained": 0,
-   "meetings": 13
+   "meetings": 14
   },
   "Egremont": {
    "ok": false,
-   "checked_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
    "last_success_at": "2026-12-05T13:38:04-05:00",
    "error": "ValueError: Expected CivicPlus agenda tables were missing",
    "retained": 88,
@@ -7046,7 +7072,7 @@
   },
   "New Marlborough": {
    "ok": false,
-   "checked_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
    "last_success_at": "2026-12-05T13:38:04-05:00",
    "error": "ValueError: Expected CivicPlus agenda tables were missing",
    "retained": 74,
@@ -7054,39 +7080,39 @@
   },
   "Sheffield": {
    "ok": false,
-   "checked_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
    "last_success_at": "2026-11-30T18:07:25-05:00",
-   "error": "RuntimeError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/community-preservation-committee/files/community-preservation-plan-2026-2027 (17 more requests failed)",
-   "retained": 2,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/minutes-and-agendas",
+   "retained": 3,
    "meetings": 3
   },
   "Alford": {
    "ok": true,
-   "checked_at": "2026-12-15T02:20:38-05:00",
-   "last_success_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
+   "last_success_at": "2026-12-15T23:39:32-05:00",
    "error": null,
    "retained": 0,
    "meetings": 6
   },
   "Otis": {
    "ok": true,
-   "checked_at": "2026-12-15T02:20:38-05:00",
-   "last_success_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
+   "last_success_at": "2026-12-15T23:39:32-05:00",
    "error": null,
    "retained": 0,
    "meetings": 56
   },
   "Tyringham": {
    "ok": false,
-   "checked_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
    "last_success_at": "2026-12-05T13:38:04-05:00",
    "error": "RuntimeError: Expected CivicPlus agenda tables were missing",
    "retained": 2,
-   "meetings": 4
+   "meetings": 5
   },
   "Becket": {
    "ok": false,
-   "checked_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
    "last_success_at": "2026-11-30T18:07:25-05:00",
    "error": "RuntimeError: board index fetch failed: 403 Client Error: Forbidden for url: https://www.townofbecket.org/minutes-and-agendas",
    "retained": 136,
@@ -7094,16 +7120,16 @@
   },
   "Richmond": {
    "ok": true,
-   "checked_at": "2026-12-15T02:20:38-05:00",
-   "last_success_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
+   "last_success_at": "2026-12-15T23:39:32-05:00",
    "error": null,
    "retained": 0,
    "meetings": 66
   },
   "BHRSD": {
    "ok": true,
-   "checked_at": "2026-12-15T02:20:38-05:00",
-   "last_success_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
+   "last_success_at": "2026-12-15T23:39:32-05:00",
    "error": null,
    "retained": 0,
    "note": "Berkshire Hills Regional School District",
@@ -7111,7 +7137,7 @@
   },
   "SBRSD": {
    "ok": false,
-   "checked_at": "2026-12-15T02:20:38-05:00",
+   "checked_at": "2026-12-15T23:39:32-05:00",
    "last_success_at": "2026-12-05T13:38:04-05:00",
    "error": "Incomplete member-town sources: Egremont, New Marlborough",
    "retained": 7,
