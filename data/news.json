@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:52:46-05:00",
+ "updated": "2026-12-16T20:22:54-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Becket",
+   "category": "General",
+   "topic": null,
+   "headline": "Tomorrow \u2013 Enjoy the Sounds of the Season! Wahconah Regional High School Band Holiday Concert on December 17 at 10:30 a.m. in the Becket Town Hall Community Room",
+   "summary": null,
+   "posted": "2026-12-16T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofbecket.org/home/news/tomorrow-%E2%80%93-enjoy-sounds-season-wahconah-regional-high-school-band-holiday-concert-december",
+   "first_seen": "2026-12-16T20:22:54-05:00"
+  },
   {
    "town": "Otis",
    "category": "Public notices",
@@ -31,6 +42,17 @@
    "first_seen": "2026-12-16T14:52:46-05:00"
   },
   {
+   "town": "Sandisfield",
+   "category": "Public notices",
+   "topic": null,
+   "headline": "Special Town Election Calendar",
+   "summary": "Special Town Election Date: Tuesday, January 12, 2027 Time: 1:00pm-7:00pmLocation: Old Town Hall",
+   "posted": "2026-12-14T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.sandisfieldma.gov/home/news/special-town-election-calendar",
+   "first_seen": "2026-12-16T20:22:54-05:00"
+  },
+  {
    "town": "Sheffield",
    "category": "General",
    "topic": null,
@@ -51,6 +73,17 @@
    "date_only": true,
    "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=99329391",
    "first_seen": "2026-12-14T12:13:16-05:00"
+  },
+  {
+   "town": "Becket",
+   "category": "Meeting notices",
+   "topic": null,
+   "headline": "The Gathering \u2013 Men\u2019s Group will hold its second meeting on Thursday, December 17, 2026, from 7:00\u20139:00 p.m. in the Becket Town Hall Community Room. All are welcome!",
+   "summary": "I invite you to join us for our meeting on Thursday, December 17th, 7:00 \u2013 9:00 p.m. in the Becket Town Hall Community Room. Enter through",
+   "posted": "2026-12-10T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofbecket.org/home/news/gathering-%E2%80%93-men%E2%80%99s-group-will-hold-its-second-meeting-thursday-december-17-2026-700%E2%80%93900-pm",
+   "first_seen": "2026-12-16T20:22:54-05:00"
   },
   {
    "town": "Great Barrington",
@@ -161,6 +194,17 @@
    "date_only": true,
    "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/268",
    "first_seen": "2026-12-08T08:04:22-05:00"
+  },
+  {
+   "town": "Becket",
+   "category": "General",
+   "topic": null,
+   "headline": "Reminder: Wahconah Regional High School Band to Perform a Holiday Concert in the Becket Town Hall Community Room on December 17 at 10:30 a.m.",
+   "summary": null,
+   "posted": "2026-12-06T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofbecket.org/home/news/reminder-wahconah-regional-high-school-band-perform-holiday-concert-becket-town-hall",
+   "first_seen": "2026-12-16T20:22:54-05:00"
   },
   {
    "town": "Egremont",
@@ -2518,16 +2562,16 @@
   }
  ],
  "towns": {
+  "Becket": 32,
   "Otis": 16,
   "Great Barrington": 53,
+  "Sandisfield": 22,
   "Sheffield": 10,
   "BHRSD": 14,
   "Egremont": 47,
-  "Becket": 29,
   "Alford": 5,
   "New Marlborough": 16,
   "Tyringham": 5,
-  "Sandisfield": 21,
   "Monterey": 12
  },
  "sources": [
@@ -2538,7 +2582,7 @@
    "ok": true,
    "scraped": 28,
    "items": 53,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": null
   },
   {
@@ -2548,7 +2592,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2558,7 +2602,7 @@
    "ok": true,
    "scraped": 3,
    "items": 47,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": null
   },
   {
@@ -2568,7 +2612,7 @@
    "ok": true,
    "scraped": 100,
    "items": 16,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": null
   },
   {
@@ -2578,18 +2622,18 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
-   "items": 21,
-   "checked_at": "2026-12-16T14:52:46-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
+   "ok": true,
+   "scraped": 20,
+   "items": 22,
+   "checked_at": "2026-12-16T20:22:54-05:00",
+   "error": null
   },
   {
    "town": "Otis",
@@ -2598,7 +2642,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": null
   },
   {
@@ -2608,18 +2652,18 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": null
   },
   {
    "town": "Becket",
    "name": "Becket News & Announcements",
    "url": "https://www.townofbecket.org/node/1/news",
-   "ok": false,
-   "scraped": 0,
-   "items": 29,
-   "checked_at": "2026-12-16T14:52:46-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
+   "ok": true,
+   "scraped": 20,
+   "items": 32,
+   "checked_at": "2026-12-16T20:22:54-05:00",
+   "error": null
   },
   {
    "town": "Alford",
@@ -2628,7 +2672,7 @@
    "ok": true,
    "scraped": 4,
    "items": 5,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": null
   },
   {
@@ -2638,7 +2682,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-16T14:52:46-05:00",
+   "checked_at": "2026-12-16T20:22:54-05:00",
    "error": null
   }
  ]
