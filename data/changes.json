@@ -1,32 +1,26 @@
 {
- "updated": "2026-12-17T11:17:24-05:00",
+ "updated": "2026-12-18T11:03:30-05:00",
  "changes": [
   {
-   "type": "added",
-   "at": "2026-12-17T11:17:24-05:00",
+   "type": "changed",
+   "at": "2026-12-18T11:03:30-05:00",
+   "fields": [
+    "time"
+   ],
    "town": "Great Barrington",
-   "board": "Housing Authority",
-   "title": "Housing Authority",
+   "board": "Selectboard meeting",
+   "title": "Selectboard meeting",
    "date": "2026-12-21",
-   "start": "11:30"
+   "start": "17:00"
   },
   {
    "type": "added",
-   "at": "2026-12-17T11:17:24-05:00",
-   "town": "Monterey",
-   "board": "Board of Health Meeting",
-   "title": "Board of Health Meeting",
-   "date": "2026-12-21",
-   "start": "14:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-17T11:17:24-05:00",
-   "town": "Becket",
-   "board": "Historical Commission",
-   "title": "Historical Commission Agenda",
+   "at": "2026-12-18T11:03:30-05:00",
+   "town": "Great Barrington",
+   "board": "Design Advisory Committee",
+   "title": "Design Advisory Committee",
    "date": "2026-12-22",
-   "start": "09:00"
+   "start": "17:00"
   }
  ]
 }
