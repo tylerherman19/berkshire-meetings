@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:24:50-05:00",
+ "updated": "2026-12-18T11:09:49-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "General",
+   "topic": null,
+   "headline": "TOWN AND GREAT BARRINGTON FIRE DISTRICT EXECUTE THIRD-PARTY OPERATOR AGREEMENT",
+   "summary": "The Town of Great Barrington is pleased to announce that the Town and the Great Barrington Fire District (GBFD) have officially executed a Water System Operations and Service Agreement, establishing the District as the third-party operator of the Housatonic Water Works (HWW) water system during the transition period\u2026",
+   "posted": "2026-12-17T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/274",
+   "first_seen": "2026-12-18T11:09:49-05:00"
+  },
   {
    "town": "New Marlborough",
    "category": "Public notices",
@@ -2515,50 +2526,17 @@
    "date_only": true,
    "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/794",
    "first_seen": "2026-09-20T12:28:43-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": null,
-   "headline": "Thinking About an ADU? Free Workshop Explores the Possibilities",
-   "summary": "Greylock Federal Credit Union is offering ADU 101: Building Possibilities, a free educational workshop for homeowners, community partners, and anyone interested in learning more about accessory dwelling units (ADUs).The workshop will be held September 24, 2026, at 5:30 p.m. Participants may attend in person at\u2026",
-   "posted": "2026-09-19T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/793",
-   "first_seen": "2026-09-19T15:28:38-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "Public notices",
-   "topic": "Town Clerk",
-   "headline": "Keeper of Egremont\u2019s Recorded History",
-   "summary": "Step into the Egremont Town Clerk\u2019s office and you\u2019ll find more than forms, licenses, and election materials. You\u2019ll also find nearly two centuries of Egremont history.Town Clerk Juliette Haas recently shared a look at some of the remarkable records kept in her office. Egremont\u2019s vital records \u2014 births, marriages, and\u2026",
-   "posted": "2026-09-19T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/792",
-   "first_seen": "2026-09-19T14:29:01-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Emergency Management",
-   "headline": "Southern Berkshire Ambulance Seeks Support for Two Replacement Ambulances",
-   "summary": "Southern Berkshire Ambulance Squad (SBAS) is raising funds to replace two ambulances, with a goal of $1 million. The organization reports it responded to more than 3,000 calls in 2025. SBAS is a nonprofit provider of paramedic-level emergency medical services for Egremont and several other South Berkshire communities\u2026",
-   "posted": "2026-09-19T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/791",
-   "first_seen": "2026-09-19T11:28:40-04:00"
   }
  ],
  "towns": {
+  "Great Barrington": 54,
   "New Marlborough": 17,
   "Becket": 31,
   "Otis": 16,
-  "Great Barrington": 53,
   "Sandisfield": 22,
   "Sheffield": 10,
   "BHRSD": 14,
-  "Egremont": 46,
+  "Egremont": 43,
   "Alford": 5,
   "Tyringham": 5,
   "Monterey": 12
@@ -2569,9 +2547,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 28,
-   "items": 53,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "scraped": 29,
+   "items": 54,
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": null
   },
   {
@@ -2581,7 +2559,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2590,8 +2568,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 3,
-   "items": 46,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "items": 43,
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": null
   },
   {
@@ -2601,7 +2579,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": null
   },
   {
@@ -2611,7 +2589,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2621,7 +2599,7 @@
    "ok": false,
    "scraped": 0,
    "items": 22,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2631,7 +2609,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": null
   },
   {
@@ -2641,27 +2619,27 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": null
   },
   {
    "town": "Becket",
    "name": "Becket News & Announcements",
    "url": "https://www.townofbecket.org/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 31,
-   "checked_at": "2026-12-17T20:24:50-05:00",
-   "error": null
+   "checked_at": "2026-12-18T11:09:49-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
    "town": "Alford",
    "name": "Alford News Flash",
    "url": "https://www.townofalford.org/m/newsflash?cat=1,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
    "ok": true,
-   "scraped": 4,
+   "scraped": 3,
    "items": 5,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": null
   },
   {
@@ -2671,7 +2649,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-17T20:24:50-05:00",
+   "checked_at": "2026-12-18T11:09:49-05:00",
    "error": null
   }
  ]
