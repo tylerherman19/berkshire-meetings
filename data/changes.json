@@ -1,25 +1,106 @@
 {
- "updated": "2026-12-18T11:03:30-05:00",
+ "updated": "2026-12-19T10:21:58-05:00",
  "changes": [
   {
+   "type": "removed",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Monterey",
+   "board": "Board of Health Meeting",
+   "title": "Board of Health Meeting",
+   "date": "2026-12-21",
+   "start": "14:00"
+  },
+  {
+   "type": "removed",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Monterey",
+   "board": "Parks Commission Meeting",
+   "title": "Parks Commission Meeting",
+   "date": "2027-01-04",
+   "start": "13:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Monterey",
+   "board": "Health Department",
+   "title": "Board of Health Meeting",
+   "date": "2026-12-21",
+   "start": "14:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Great Barrington",
+   "board": "Selectboard Meeting with Executive Session",
+   "title": "Selectboard Meeting with Executive Session",
+   "date": "2026-12-22",
+   "start": "17:30"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Monterey",
+   "board": "Housing Committee",
+   "title": "Housing Committee Meeting -- CANCELED",
+   "date": "2026-12-23",
+   "start": "19:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Monterey",
+   "board": "Conservation Commission",
+   "title": "Conservation Commission Monthly Hearing",
+   "date": "2027-01-21",
+   "start": "17:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Monterey",
+   "board": "Conservation Commission",
+   "title": "Conservation Commission Monthly Hearing",
+   "date": "2027-02-18",
+   "start": "17:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Monterey",
+   "board": "Conservation Commission",
+   "title": "Conservation Commission Monthly Hearing",
+   "date": "2027-03-18",
+   "start": "17:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "Monterey",
+   "board": "Conservation Commission",
+   "title": "Conservation Commission Monthly Hearing",
+   "date": "2027-04-15",
+   "start": "17:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-19T10:21:58-05:00",
+   "town": "BHRSD",
+   "board": "School Committee",
+   "title": "School Committee Meeting",
+   "date": "2027-06-17",
+   "start": ""
+  },
+  {
    "type": "changed",
-   "at": "2026-12-18T11:03:30-05:00",
+   "at": "2026-12-19T10:21:58-05:00",
    "fields": [
-    "time"
+    "location"
    ],
    "town": "Great Barrington",
    "board": "Selectboard meeting",
    "title": "Selectboard meeting",
    "date": "2026-12-21",
-   "start": "17:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-18T11:03:30-05:00",
-   "town": "Great Barrington",
-   "board": "Design Advisory Committee",
-   "title": "Design Advisory Committee",
-   "date": "2026-12-22",
    "start": "17:00"
   }
  ]
