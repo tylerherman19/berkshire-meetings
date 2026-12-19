@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:22:29-05:00",
+ "updated": "2026-12-19T10:26:30-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2559,21 +2559,10 @@
    "date_only": true,
    "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/219",
    "first_seen": "2026-09-21T12:25:05-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": null,
-   "headline": "New Boston Fed Report Takes a Closer Look at Family Wealth in Massachusetts",
-   "summary": "How financially secure are Massachusetts families\u2014not just by income, but by what they own, what they owe, and what they have available when an unexpected expense occurs? A new Federal Reserve Bank of Boston report, Family Wealth in Massachusetts , provides an unusually detailed look at that question. Based on the\u2026",
-   "posted": "2026-09-20T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/794",
-   "first_seen": "2026-09-20T12:28:43-04:00"
   }
  ],
  "towns": {
-  "Egremont": 45,
+  "Egremont": 44,
   "Sandisfield": 23,
   "Becket": 32,
   "Great Barrington": 54,
@@ -2591,9 +2580,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 29,
+   "scraped": 28,
    "items": 54,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": null
   },
   {
@@ -2603,7 +2592,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2612,8 +2601,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 5,
-   "items": 45,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "items": 44,
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": null
   },
   {
@@ -2623,7 +2612,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": null
   },
   {
@@ -2633,7 +2622,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2643,7 +2632,7 @@
    "ok": false,
    "scraped": 0,
    "items": 23,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2653,7 +2642,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": null
   },
   {
@@ -2663,7 +2652,7 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": null
   },
   {
@@ -2673,7 +2662,7 @@
    "ok": false,
    "scraped": 0,
    "items": 32,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2681,9 +2670,9 @@
    "name": "Alford News Flash",
    "url": "https://www.townofalford.org/m/newsflash?cat=1,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
    "ok": true,
-   "scraped": 3,
+   "scraped": 2,
    "items": 5,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": null
   },
   {
@@ -2693,7 +2682,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-18T19:22:29-05:00",
+   "checked_at": "2026-12-19T10:26:30-05:00",
    "error": null
   }
  ]
