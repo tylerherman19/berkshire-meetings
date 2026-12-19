@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:03:45-05:00",
+ "updated": "2026-12-18T19:22:29-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,28 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Egremont",
+   "category": "General",
+   "topic": "Select Board",
+   "headline": "Egremont Continues in Regional Housing Repair Program",
+   "summary": "Egremont will continue participating in the regional Housing Rehabilitation Program administered by the Town of Great Barrington. Massachusetts awarded $1.35 million in federal Community Development Block Grant funding to support repairs to 15 homes across Egremont, Great Barrington, and Stockbridge . The program\u2026",
+   "posted": "2026-12-18T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/840",
+   "first_seen": "2026-12-18T19:22:29-05:00"
+  },
+  {
+   "town": "Egremont",
+   "category": "General",
+   "topic": "Green Committee",
+   "headline": "Green Committee Seeks New Members",
+   "summary": "New year, new volunteer opportunity! The Egremont Green Committee invites residents to help build a more sustainable and environmentally proactive community. Volunteers can contribute in a variety of ways, including: Developing educational and informational materials. Suggesting and leading environmental initiatives\u2026",
+   "posted": "2026-12-18T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/839",
+   "first_seen": "2026-12-18T19:22:29-05:00"
+  },
   {
    "town": "Sandisfield",
    "category": "General",
@@ -2551,6 +2573,7 @@
   }
  ],
  "towns": {
+  "Egremont": 45,
   "Sandisfield": 23,
   "Becket": 32,
   "Great Barrington": 54,
@@ -2558,7 +2581,6 @@
   "Otis": 16,
   "Sheffield": 10,
   "BHRSD": 14,
-  "Egremont": 43,
   "Alford": 5,
   "Tyringham": 5,
   "Monterey": 12
@@ -2571,7 +2593,7 @@
    "ok": true,
    "scraped": 29,
    "items": 54,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": null
   },
   {
@@ -2581,7 +2603,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2589,9 +2611,9 @@
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 3,
-   "items": 43,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "scraped": 5,
+   "items": 45,
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": null
   },
   {
@@ -2601,7 +2623,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": null
   },
   {
@@ -2611,18 +2633,18 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 23,
-   "checked_at": "2026-12-18T16:03:45-05:00",
-   "error": null
+   "checked_at": "2026-12-18T19:22:29-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
    "town": "Otis",
@@ -2631,7 +2653,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": null
   },
   {
@@ -2641,18 +2663,18 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": null
   },
   {
    "town": "Becket",
    "name": "Becket News & Announcements",
    "url": "https://www.townofbecket.org/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 32,
-   "checked_at": "2026-12-18T16:03:45-05:00",
-   "error": null
+   "checked_at": "2026-12-18T19:22:29-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
    "town": "Alford",
@@ -2661,7 +2683,7 @@
    "ok": true,
    "scraped": 3,
    "items": 5,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": null
   },
   {
@@ -2671,7 +2693,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-18T16:03:45-05:00",
+   "checked_at": "2026-12-18T19:22:29-05:00",
    "error": null
   }
  ]
