@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:56:26-05:00",
+ "updated": "2026-12-19T20:48:57-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Becket",
+   "category": "General",
+   "topic": null,
+   "headline": "Be Someone\u2019s Secret Santa \u2013 Support the Becket Food Pantry! Spread a little holiday cheer and help a neighbor in need by bringing a donation to Town Hall for our Holiday Donation Drive.",
+   "summary": null,
+   "posted": "2026-12-18T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofbecket.org/home/news/be-someone%E2%80%99s-secret-santa-%E2%80%93-support-becket-food-pantry-spread-little-holiday-cheer-and",
+   "first_seen": "2026-12-19T20:48:57-05:00"
+  },
   {
    "town": "Egremont",
    "category": "General",
@@ -2562,9 +2573,9 @@
   }
  ],
  "towns": {
+  "Becket": 33,
   "Egremont": 44,
   "Sandisfield": 23,
-  "Becket": 32,
   "Great Barrington": 54,
   "New Marlborough": 17,
   "Otis": 16,
@@ -2582,7 +2593,7 @@
    "ok": true,
    "scraped": 28,
    "items": 54,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": null
   },
   {
@@ -2592,7 +2603,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2602,7 +2613,7 @@
    "ok": true,
    "scraped": 5,
    "items": 44,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": null
   },
   {
@@ -2612,7 +2623,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": null
   },
   {
@@ -2622,7 +2633,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2632,7 +2643,7 @@
    "ok": false,
    "scraped": 0,
    "items": 23,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2642,7 +2653,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": null
   },
   {
@@ -2652,18 +2663,18 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": null
   },
   {
    "town": "Becket",
    "name": "Becket News & Announcements",
    "url": "https://www.townofbecket.org/node/1/news",
-   "ok": false,
-   "scraped": 0,
-   "items": 32,
-   "checked_at": "2026-12-19T17:56:26-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
+   "ok": true,
+   "scraped": 20,
+   "items": 33,
+   "checked_at": "2026-12-19T20:48:57-05:00",
+   "error": null
   },
   {
    "town": "Alford",
@@ -2672,7 +2683,7 @@
    "ok": true,
    "scraped": 2,
    "items": 5,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": null
   },
   {
@@ -2682,7 +2693,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-19T17:56:26-05:00",
+   "checked_at": "2026-12-19T20:48:57-05:00",
    "error": null
   }
  ]
