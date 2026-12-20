@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:48:57-05:00",
+ "updated": "2026-12-20T10:38:55-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2537,46 +2537,13 @@
    "date_only": true,
    "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/795",
    "first_seen": "2026-09-22T10:42:52-04:00"
-  },
-  {
-   "town": "Sandisfield",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "Employment Opportunity: Per Diem Firefighter/EMTs",
-   "summary": "Per Diem Firefighter/EMT Needed Position Type: Per Diem / Non-Benefited | Hourly Rate: $20.00-$30.00/hour | Effective",
-   "posted": "2026-09-21T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.sandisfieldma.gov/home/news/employment-opportunity-diem-firefighteremts",
-   "first_seen": "2026-09-30T17:23:50-04:00"
-  },
-  {
-   "town": "Sandisfield",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "Per Diem Firefighter/EMTs Vacancies",
-   "summary": "Per Diem Firefighter/EMT Needed Position Type: Per Diem / Non-Benefited | Hourly Rate: $20.00-$30.00/hour | Effective",
-   "posted": "2026-09-21T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.sandisfieldma.gov/home/news/diem-firefighteremts-vacancies",
-   "first_seen": "2026-09-21T16:59:24-04:00"
-  },
-  {
-   "town": "Great Barrington",
-   "category": "Road closures",
-   "topic": null,
-   "headline": "The Claire Teague Senior Center announces temporary closure in October",
-   "summary": "Claire Teague Senior Center Announces Temporary Closure in October The Claire Teague Senior Center will be temporarily closed to the public Monday, October 19 through Friday, October 23, 2026, while the Town completes several building maintenance projects and Senior Center staff participate in professional training\u2026",
-   "posted": "2026-09-21T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/219",
-   "first_seen": "2026-09-21T12:25:05-04:00"
   }
  ],
  "towns": {
   "Becket": 33,
   "Egremont": 44,
-  "Sandisfield": 23,
-  "Great Barrington": 54,
+  "Sandisfield": 21,
+  "Great Barrington": 53,
   "New Marlborough": 17,
   "Otis": 16,
   "Sheffield": 10,
@@ -2591,9 +2558,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 28,
-   "items": 54,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "scraped": 27,
+   "items": 53,
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": null
   },
   {
@@ -2603,7 +2570,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2613,7 +2580,7 @@
    "ok": true,
    "scraped": 5,
    "items": 44,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": null
   },
   {
@@ -2623,7 +2590,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": null
   },
   {
@@ -2633,7 +2600,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2642,8 +2609,8 @@
    "url": "https://www.sandisfieldma.gov/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 23,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "items": 21,
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2653,7 +2620,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": null
   },
   {
@@ -2663,27 +2630,27 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": null
   },
   {
    "town": "Becket",
    "name": "Becket News & Announcements",
    "url": "https://www.townofbecket.org/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 33,
-   "checked_at": "2026-12-19T20:48:57-05:00",
-   "error": null
+   "checked_at": "2026-12-20T10:38:55-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
    "town": "Alford",
    "name": "Alford News Flash",
    "url": "https://www.townofalford.org/m/newsflash?cat=1,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
    "ok": true,
-   "scraped": 2,
+   "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": null
   },
   {
@@ -2693,7 +2660,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-19T20:48:57-05:00",
+   "checked_at": "2026-12-20T10:38:55-05:00",
    "error": null
   }
  ]
