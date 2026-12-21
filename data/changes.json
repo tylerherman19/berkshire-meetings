@@ -1,4 +1,23 @@
 {
- "updated": "2026-12-20T10:33:29-05:00",
- "changes": []
+ "updated": "2026-12-21T14:40:02-05:00",
+ "changes": [
+  {
+   "type": "added",
+   "at": "2026-12-21T14:40:02-05:00",
+   "town": "Monterey",
+   "board": "Board of Health Meeting",
+   "title": "Board of Health Meeting",
+   "date": "2026-12-21",
+   "start": "14:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-21T14:40:02-05:00",
+   "town": "Becket",
+   "board": "Becket Cultural Council",
+   "title": "Cultural Council Agenda",
+   "date": "2026-12-28",
+   "start": "15:30"
+  }
+ ]
 }
