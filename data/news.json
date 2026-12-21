@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:23:15-05:00",
+ "updated": "2026-12-21T14:46:20-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2515,34 +2515,12 @@
    "date_only": true,
    "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=88971884",
    "first_seen": "2026-09-23T12:29:39-04:00"
-  },
-  {
-   "town": "Sandisfield",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "Board Vacancies",
-   "summary": "The Town of Sandisfield is seeking interested residents to fill the following vacancies",
-   "posted": "2026-09-22T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.sandisfieldma.gov/home/news/board-vacancies",
-   "first_seen": "2026-09-22T16:28:55-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "Public notices",
-   "topic": "Transportation Department",
-   "headline": "Help Keep South County Connected \u2014 Transportation Operators Needed",
-   "summary": "The South County Connector is hiring Transportation Operators to help residents in Egremont and neighboring communities get where they need to go \u2014 including work, medical appointments, shopping, and other essential destinations. Full-time, part-time, and on-demand positions are available, paying $22.57\u2013$24.69 per\u2026",
-   "posted": "2026-09-22T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/795",
-   "first_seen": "2026-09-22T10:42:52-04:00"
   }
  ],
  "towns": {
   "Becket": 33,
-  "Egremont": 44,
-  "Sandisfield": 21,
+  "Egremont": 43,
+  "Sandisfield": 20,
   "Great Barrington": 53,
   "New Marlborough": 17,
   "Otis": 16,
@@ -2560,7 +2538,7 @@
    "ok": true,
    "scraped": 27,
    "items": 53,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": null
   },
   {
@@ -2570,7 +2548,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2578,9 +2556,9 @@
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 5,
-   "items": 44,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "scraped": 4,
+   "items": 43,
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": null
   },
   {
@@ -2590,7 +2568,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": null
   },
   {
@@ -2600,7 +2578,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2609,8 +2587,8 @@
    "url": "https://www.sandisfieldma.gov/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 21,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "items": 20,
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2620,7 +2598,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": null
   },
   {
@@ -2630,7 +2608,7 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": null
   },
   {
@@ -2640,7 +2618,7 @@
    "ok": false,
    "scraped": 0,
    "items": 33,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2650,7 +2628,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": null
   },
   {
@@ -2660,7 +2638,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-20T18:23:15-05:00",
+   "checked_at": "2026-12-21T14:46:20-05:00",
    "error": null
   }
  ]
