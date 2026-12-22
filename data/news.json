@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:03:10-05:00",
+ "updated": "2026-12-22T12:29:45-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,28 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Egremont",
+   "category": "General",
+   "topic": "Select Board",
+   "headline": "Happy Holidays and Happy New Year, Egremont!",
+   "summary": "From our village centers to our rural homes, the Town of Egremont extends warm holiday wishes to all our residents. May this festive season bring moments of laughter, kindness, and togetherness with family, friends, and neighbors. As we welcome 2027, may the New Year bring good health, happiness, renewed hope, and\u2026",
+   "posted": "2026-12-22T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/841",
+   "first_seen": "2026-12-22T12:29:45-05:00"
+  },
+  {
+   "town": "Otis",
+   "category": "Public notices",
+   "topic": null,
+   "headline": "Transfer Station Holiday Hours",
+   "summary": "THURSDAY 12/24 CHRISTMAS EVE 7AM-11AM THURSDAY 12/31 NEW YEAR'S EVE 7AM-3PM",
+   "posted": "2026-12-22T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://townofotisma.com/news_detail_T12_R121.php",
+   "first_seen": "2026-12-22T12:29:45-05:00"
+  },
   {
    "town": "Great Barrington",
    "category": "General",
@@ -2504,39 +2526,17 @@
    "date_only": true,
    "url": "https://www.montereyma.gov/home/news/national-grid-warns-customers-about-utility-scams",
    "first_seen": "2026-09-24T12:29:30-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "Snow Plowing Services RFP",
-   "summary": "NOTICE",
-   "posted": "2026-09-23T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R106.php",
-   "first_seen": "2026-09-23T14:59:27-04:00"
-  },
-  {
-   "town": "BHRSD",
-   "category": "General",
-   "topic": null,
-   "headline": "BHRSD District Newsletter 09.23.2026",
-   "summary": "BHRSD News + NotesSeptember 23, 2026Dear BHRSD Community,And just like that, school\u2019s back in session! The 2026\u201327 school year is underway, and we\u2019re excited to have our buildings bustling with the...",
-   "posted": "2026-09-23T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=88971884",
-   "first_seen": "2026-09-23T12:29:39-04:00"
   }
  ],
  "towns": {
+  "Egremont": 44,
+  "Otis": 16,
   "Great Barrington": 54,
   "Becket": 33,
-  "Egremont": 43,
   "Sandisfield": 20,
   "New Marlborough": 17,
-  "Otis": 16,
   "Sheffield": 10,
-  "BHRSD": 14,
+  "BHRSD": 13,
   "Alford": 5,
   "Tyringham": 5,
   "Monterey": 12
@@ -2549,7 +2549,7 @@
    "ok": true,
    "scraped": 28,
    "items": 54,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": null
   },
   {
@@ -2559,7 +2559,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2567,9 +2567,9 @@
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 4,
-   "items": 43,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "scraped": 3,
+   "items": 44,
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": null
   },
   {
@@ -2579,7 +2579,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": null
   },
   {
@@ -2589,7 +2589,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2599,7 +2599,7 @@
    "ok": false,
    "scraped": 0,
    "items": 20,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2607,9 +2607,9 @@
    "name": "Otis Town News",
    "url": "https://townofotisma.com/newslist.php",
    "ok": true,
-   "scraped": 5,
+   "scraped": 6,
    "items": 16,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": null
   },
   {
@@ -2619,7 +2619,7 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": null
   },
   {
@@ -2629,7 +2629,7 @@
    "ok": false,
    "scraped": 0,
    "items": 33,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2639,7 +2639,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": null
   },
   {
@@ -2648,8 +2648,8 @@
    "url": "https://www.bhrsd.org/",
    "ok": true,
    "scraped": 8,
-   "items": 14,
-   "checked_at": "2026-12-21T21:03:10-05:00",
+   "items": 13,
+   "checked_at": "2026-12-22T12:29:45-05:00",
    "error": null
   }
  ]
