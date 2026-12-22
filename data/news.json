@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:46:20-05:00",
+ "updated": "2026-12-21T21:03:10-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "General",
+   "topic": null,
+   "headline": "Town Offices and Services Upcoming Holiday Hours",
+   "summary": "The Town of Great Barrington announces the following municipal office and facility closures in observance of the Christmas holiday: Thursday, December 24: All Town offices and facilities will close at noon. Friday, December 25: Town offices and facilities will be closed\u2026",
+   "posted": "2026-12-21T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/275",
+   "first_seen": "2026-12-21T21:03:10-05:00"
+  },
   {
    "town": "Becket",
    "category": "General",
@@ -2518,10 +2529,10 @@
   }
  ],
  "towns": {
+  "Great Barrington": 54,
   "Becket": 33,
   "Egremont": 43,
   "Sandisfield": 20,
-  "Great Barrington": 53,
   "New Marlborough": 17,
   "Otis": 16,
   "Sheffield": 10,
@@ -2536,9 +2547,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 27,
-   "items": 53,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "scraped": 28,
+   "items": 54,
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": null
   },
   {
@@ -2548,7 +2559,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2558,7 +2569,7 @@
    "ok": true,
    "scraped": 4,
    "items": 43,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": null
   },
   {
@@ -2568,7 +2579,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": null
   },
   {
@@ -2578,7 +2589,7 @@
    "ok": false,
    "scraped": 0,
    "items": 12,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2588,7 +2599,7 @@
    "ok": false,
    "scraped": 0,
    "items": 20,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2598,7 +2609,7 @@
    "ok": true,
    "scraped": 5,
    "items": 16,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": null
   },
   {
@@ -2608,7 +2619,7 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": null
   },
   {
@@ -2618,7 +2629,7 @@
    "ok": false,
    "scraped": 0,
    "items": 33,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2628,7 +2639,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": null
   },
   {
@@ -2638,7 +2649,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-21T14:46:20-05:00",
+   "checked_at": "2026-12-21T21:03:10-05:00",
    "error": null
   }
  ]
