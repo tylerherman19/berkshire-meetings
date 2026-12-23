@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:21:42-05:00",
+ "updated": "2026-12-23T13:56:00-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,28 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "General",
+   "topic": null,
+   "headline": "Town Launches Dedicated Housatonic Water Works Acquisition Webpage",
+   "summary": "Following Town Manager Liz Hartsgrove's presentation to the Selectboard and community on December 21, 2026, regarding the proposed municipal acquisition of Housatonic Water Works (HWW), the Town of Great Barrington is pleased to announce the launch of\u2026",
+   "posted": "2026-12-23T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/276",
+   "first_seen": "2026-12-23T13:56:00-05:00"
+  },
+  {
+   "town": "BHRSD",
+   "category": "General",
+   "topic": null,
+   "headline": "BHRSD District Newsletter 12.23.2026",
+   "summary": "BHRSD News + Notes December 23, 2026 Dear BHRSD Community, As we conclude a season filled with holiday concerts, winter sports, and opportunities to gather together, I hope the upcoming break offer...",
+   "posted": "2026-12-23T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=100489754",
+   "first_seen": "2026-12-23T13:56:00-05:00"
+  },
   {
    "town": "Egremont",
    "category": "General",
@@ -2496,14 +2518,14 @@
   }
  ],
  "towns": {
+  "Great Barrington": 55,
+  "BHRSD": 14,
   "Egremont": 43,
   "Otis": 15,
   "Becket": 33,
-  "Great Barrington": 54,
   "Sandisfield": 20,
   "New Marlborough": 17,
   "Sheffield": 10,
-  "BHRSD": 13,
   "Alford": 5,
   "Tyringham": 5,
   "Monterey": 11
@@ -2514,9 +2536,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 28,
-   "items": 54,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "scraped": 29,
+   "items": 55,
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": null
   },
   {
@@ -2526,7 +2548,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2536,7 +2558,7 @@
    "ok": true,
    "scraped": 3,
    "items": 43,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": null
   },
   {
@@ -2546,7 +2568,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": null
   },
   {
@@ -2556,7 +2578,7 @@
    "ok": false,
    "scraped": 0,
    "items": 11,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2566,7 +2588,7 @@
    "ok": false,
    "scraped": 0,
    "items": 20,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2576,7 +2598,7 @@
    "ok": true,
    "scraped": 6,
    "items": 15,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": null
   },
   {
@@ -2586,18 +2608,18 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": null
   },
   {
    "town": "Becket",
    "name": "Becket News & Announcements",
    "url": "https://www.townofbecket.org/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 33,
-   "checked_at": "2026-12-23T06:21:42-05:00",
-   "error": null
+   "checked_at": "2026-12-23T13:56:00-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
    "town": "Alford",
@@ -2606,7 +2628,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": null
   },
   {
@@ -2615,8 +2637,8 @@
    "url": "https://www.bhrsd.org/",
    "ok": true,
    "scraped": 8,
-   "items": 13,
-   "checked_at": "2026-12-23T06:21:42-05:00",
+   "items": 14,
+   "checked_at": "2026-12-23T13:56:00-05:00",
    "error": null
   }
  ]
