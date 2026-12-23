@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:15:39-05:00",
+ "updated": "2026-12-23T06:21:42-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2493,56 +2493,12 @@
    "date_only": true,
    "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/220",
    "first_seen": "2026-09-25T12:29:51-04:00"
-  },
-  {
-   "town": "Becket",
-   "category": "General",
-   "topic": null,
-   "headline": "The Town of Becket has been made aware of fraudulent emails in which the sender represents themselves as the Conservation Commission.",
-   "summary": "Please click here to view the Fraud Alert",
-   "posted": "2026-09-24T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofbecket.org/home/news/town-becket-has-been-made-aware-fraudulent-emails-which-sender-represents-themselves",
-   "first_seen": "2026-09-24T20:28:58-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Select Board",
-   "headline": "Be Alert for Door-to-Door Utility Scams",
-   "summary": "National Grid is warning Massachusetts customers about reports of door-to-door solicitors falsely claiming to represent the company and asking to see customers\u2019 utility bills. Residents should be cautious and verify the identity of anyone claiming to represent National Grid or another utility company. Watch for these\u2026",
-   "posted": "2026-09-24T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/796",
-   "first_seen": "2026-09-24T16:29:37-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "General",
-   "topic": null,
-   "headline": "Tax Collector's Vacation",
-   "summary": "Hello, The Collector's office will be closed for vacation the week of October 12th -16th. FY2027 second quarter taxes will be issued October 1st and due November 2nd. Please plan accordingly when paying in person at Town Hall. Thank you.",
-   "posted": "2026-09-24T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R107.php",
-   "first_seen": "2026-09-24T13:29:01-04:00"
-  },
-  {
-   "town": "Monterey",
-   "category": "General",
-   "topic": null,
-   "headline": "National Grid Warns Customers About Utility Scams",
-   "summary": "National Grid is alerting customers to be aware of scams targeting residents and businesses across its service territory following a recent",
-   "posted": "2026-09-24T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.montereyma.gov/home/news/national-grid-warns-customers-about-utility-scams",
-   "first_seen": "2026-09-24T12:29:30-04:00"
   }
  ],
  "towns": {
-  "Egremont": 44,
-  "Otis": 16,
-  "Becket": 34,
+  "Egremont": 43,
+  "Otis": 15,
+  "Becket": 33,
   "Great Barrington": 54,
   "Sandisfield": 20,
   "New Marlborough": 17,
@@ -2550,7 +2506,7 @@
   "BHRSD": 13,
   "Alford": 5,
   "Tyringham": 5,
-  "Monterey": 12
+  "Monterey": 11
  },
  "sources": [
   {
@@ -2560,7 +2516,7 @@
    "ok": true,
    "scraped": 28,
    "items": 54,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": null
   },
   {
@@ -2570,7 +2526,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2579,8 +2535,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 3,
-   "items": 44,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "items": 43,
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": null
   },
   {
@@ -2590,7 +2546,7 @@
    "ok": true,
    "scraped": 100,
    "items": 17,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": null
   },
   {
@@ -2599,8 +2555,8 @@
    "url": "https://www.montereyma.gov/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 12,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "items": 11,
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2610,7 +2566,7 @@
    "ok": false,
    "scraped": 0,
    "items": 20,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2619,8 +2575,8 @@
    "url": "https://townofotisma.com/newslist.php",
    "ok": true,
    "scraped": 6,
-   "items": 16,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "items": 15,
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": null
   },
   {
@@ -2630,7 +2586,7 @@
    "ok": false,
    "scraped": 0,
    "items": 5,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": null
   },
   {
@@ -2639,8 +2595,8 @@
    "url": "https://www.townofbecket.org/node/1/news",
    "ok": true,
    "scraped": 20,
-   "items": 34,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "items": 33,
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": null
   },
   {
@@ -2650,7 +2606,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": null
   },
   {
@@ -2660,7 +2616,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-22T22:15:39-05:00",
+   "checked_at": "2026-12-23T06:21:42-05:00",
    "error": null
   }
  ]
