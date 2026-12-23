@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-22T12:23:55-05:00",
+ "updated": "2026-12-23T12:01:37-05:00",
  "changes": [
   {
    "type": "added",
-   "at": "2026-12-22T12:23:55-05:00",
-   "town": "Richmond",
-   "board": "Miscellaneous",
-   "title": "Miscellaneous Meeting \u2013 Historical Commission",
-   "date": "2026-12-28",
+   "at": "2026-12-23T12:01:37-05:00",
+   "town": "Monterey",
+   "board": "Town Hall Closed in Observance of Christmas Day",
+   "title": "Town Hall Closed in Observance of Christmas Day",
+   "date": "2026-12-25",
    "start": ""
   },
   {
    "type": "added",
-   "at": "2026-12-22T12:23:55-05:00",
-   "town": "Great Barrington",
-   "board": "Berkshire County Retirement Board",
-   "title": "Berkshire County Retirement Board",
+   "at": "2026-12-23T12:01:37-05:00",
+   "town": "Richmond",
+   "board": "Miscellaneous",
+   "title": "Miscellaneous Meeting \u2013 Berkshire County Retirement Board",
    "date": "2026-12-30",
-   "start": "09:00"
+   "start": ""
   }
  ]
 }
