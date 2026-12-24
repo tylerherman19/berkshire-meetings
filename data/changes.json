@@ -1,23 +1,4 @@
 {
- "updated": "2026-12-23T12:01:37-05:00",
- "changes": [
-  {
-   "type": "added",
-   "at": "2026-12-23T12:01:37-05:00",
-   "town": "Monterey",
-   "board": "Town Hall Closed in Observance of Christmas Day",
-   "title": "Town Hall Closed in Observance of Christmas Day",
-   "date": "2026-12-25",
-   "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-23T12:01:37-05:00",
-   "town": "Richmond",
-   "board": "Miscellaneous",
-   "title": "Miscellaneous Meeting \u2013 Berkshire County Retirement Board",
-   "date": "2026-12-30",
-   "start": ""
-  }
- ]
+ "updated": "2026-12-24T12:01:56-05:00",
+ "changes": []
 }
