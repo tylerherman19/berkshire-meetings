@@ -1,4 +1,32 @@
 {
- "updated": "2026-12-25T12:04:36-05:00",
- "changes": []
+ "updated": "2026-12-26T11:01:30-05:00",
+ "changes": [
+  {
+   "type": "added",
+   "at": "2026-12-26T11:01:30-05:00",
+   "town": "Monterey",
+   "board": "Select Board",
+   "title": "Select Board Meeting",
+   "date": "2026-12-29",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-26T11:01:30-05:00",
+   "town": "Monterey",
+   "board": "Lake Garfield Committee",
+   "title": "Lake Garfield Committee Meeting 01/07/27",
+   "date": "2027-01-07",
+   "start": "19:00"
+  },
+  {
+   "type": "added",
+   "at": "2026-12-26T11:01:30-05:00",
+   "town": "Monterey",
+   "board": "Monterey Library",
+   "title": "Monterey Library Board of Trustees Meeting",
+   "date": "2027-01-11",
+   "start": "19:00"
+  }
+ ]
 }
