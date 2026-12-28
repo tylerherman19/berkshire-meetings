@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:01:34-05:00",
+ "updated": "2026-12-28T15:44:21-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,28 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "General",
+   "topic": null,
+   "headline": "South County Connector to Offer Free Rides and Extended Service on NYE",
+   "summary": "The Town of Great Barrington is pleased to announce that the South County Connector (SCC) will once again offer free transportation throughout New Year\u2019s Eve, Thursday, December 31, with extended service until 1:00 a.m. on New Year\u2019s Day, providing\u2026",
+   "posted": "2026-12-28T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/278",
+   "first_seen": "2026-12-28T15:44:21-05:00"
+  },
+  {
+   "town": "Great Barrington",
+   "category": "Public notices",
+   "topic": null,
+   "headline": "Town Offices and Services for New Year Holiday Weekend",
+   "summary": "In observance of New Year\u2019s Day, Town offices and services will be closed on Friday, January 1, 2027. TOWN OFFICES : Closed Friday, January 1, and will resume regular business hours on Monday, January 4. LIBRARIES AND TRANSFER STATION : Closed Friday, January 1\u2026",
+   "posted": "2026-12-28T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/277",
+   "first_seen": "2026-12-28T15:44:21-05:00"
+  },
   {
    "town": "Egremont",
    "category": "General",
@@ -2383,86 +2405,20 @@
    "date_only": true,
    "url": "https://www.newmarlboroughma.gov/m/newsflash/Home/Detail/127",
    "first_seen": "2026-09-30T12:22:38-04:00"
-  },
-  {
-   "town": "Sheffield",
-   "category": "General",
-   "topic": null,
-   "headline": "Comprehensive & Open Space Plan Survey",
-   "summary": "Sheffield Comprehensive Plan and Open Space and Recreation Plan Survey Survey open through November 6",
-   "posted": "2026-09-29T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.sheffieldma.gov/home/news/comprehensive-open-space-plan-survey",
-   "first_seen": "2026-09-29T20:28:41-04:00"
-  },
-  {
-   "town": "Monterey",
-   "category": "General",
-   "topic": null,
-   "headline": "Lake Garfield Drawdown",
-   "summary": "The Lake Garfield drawdown will begin on October 15, 2026 and will cease when either the 6' drawdown target is reached or by December 1",
-   "posted": "2026-09-29T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.montereyma.gov/home/news/lake-garfield-drawdown-0",
-   "first_seen": "2026-09-29T20:28:41-04:00"
-  },
-  {
-   "town": "Great Barrington",
-   "category": "General",
-   "topic": null,
-   "headline": "Public Input on GE Housatonic River Reaches 5 & 6 Transload Plan",
-   "summary": "The Town of Great Barrington encourages residents, businesses, and community stakeholders to review and share their input on the U.S. Environmental Protection Agency\u2019s (EPA) Final Design Plan for Rail Transload Areas in Reaches 5 and 6, associated with\u2026",
-   "posted": "2026-09-29T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/222",
-   "first_seen": "2026-09-29T14:28:44-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Community News",
-   "headline": "A New Way to Explore Egremont\u2019s Past and the Berkshires",
-   "summary": "Stockbridge resident Patrick White has created 1890s.net , a searchable website that explores the Berkshire cottage era through both its great houses and the people who built, worked in, and lived around them. The site brings together five historical surveys of Berkshire County, including village plans from 1858\u2026",
-   "posted": "2026-09-29T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/800",
-   "first_seen": "2026-09-29T14:28:44-04:00"
-  },
-  {
-   "town": "New Marlborough",
-   "category": "Public notices",
-   "topic": null,
-   "headline": "Early Voting for State Election 11/3/26",
-   "summary": "Early Voting State Election 11/3/26",
-   "posted": "2026-09-29T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.newmarlboroughma.gov/m/newsflash/Home/Detail/125",
-   "first_seen": "2026-09-29T14:28:44-04:00"
-  },
-  {
-   "town": "Otis",
-   "category": "Meeting notices",
-   "topic": null,
-   "headline": "Southern Berkshire District Department of Veterans' Services Board of Director's Meeting with Executive Session October 15 2026",
-   "summary": null,
-   "posted": "2026-09-29T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://townofotisma.com/news_detail_T12_R108.php",
-   "first_seen": "2026-09-29T08:28:29-04:00"
   }
  ],
  "towns": {
-  "Egremont": 41,
+  "Great Barrington": 54,
+  "Egremont": 40,
   "Tyringham": 6,
-  "Great Barrington": 53,
   "BHRSD": 14,
-  "Otis": 15,
+  "Otis": 14,
   "Becket": 32,
   "Sandisfield": 18,
-  "New Marlborough": 17,
-  "Sheffield": 10,
+  "New Marlborough": 16,
+  "Sheffield": 9,
   "Alford": 5,
-  "Monterey": 11
+  "Monterey": 10
  },
  "sources": [
   {
@@ -2470,9 +2426,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 29,
-   "items": 53,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "scraped": 31,
+   "items": 54,
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": null
   },
   {
@@ -2481,8 +2437,8 @@
    "url": "https://www.sheffieldma.gov/news",
    "ok": false,
    "scraped": 0,
-   "items": 10,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "items": 9,
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2491,8 +2447,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 4,
-   "items": 41,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "items": 40,
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": null
   },
   {
@@ -2501,8 +2457,8 @@
    "url": "https://www.newmarlboroughma.gov/m/newsflash?cat=1",
    "ok": true,
    "scraped": 100,
-   "items": 17,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "items": 16,
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": null
   },
   {
@@ -2511,28 +2467,28 @@
    "url": "https://www.montereyma.gov/node/1/news",
    "ok": false,
    "scraped": 0,
-   "items": 11,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "items": 10,
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 18,
-   "checked_at": "2026-12-27T21:01:34-05:00",
-   "error": null
+   "checked_at": "2026-12-28T15:44:21-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
    "town": "Otis",
    "name": "Otis Town News",
    "url": "https://townofotisma.com/newslist.php",
    "ok": true,
-   "scraped": 6,
-   "items": 15,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "scraped": 4,
+   "items": 14,
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": null
   },
   {
@@ -2542,7 +2498,7 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": null
   },
   {
@@ -2552,7 +2508,7 @@
    "ok": false,
    "scraped": 0,
    "items": 32,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2562,7 +2518,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": null
   },
   {
@@ -2572,7 +2528,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-27T21:01:34-05:00",
+   "checked_at": "2026-12-28T15:44:21-05:00",
    "error": null
   }
  ]
