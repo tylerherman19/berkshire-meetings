@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:18:58-05:00",
+ "updated": "2026-12-29T15:43:40-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Tyringham",
+   "category": "General",
+   "topic": null,
+   "headline": "Happy New Year 2027",
+   "summary": null,
+   "posted": "2026-12-29T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.tyringham-ma.gov/m/newsflash/Home/Detail/43",
+   "first_seen": "2026-12-29T15:43:40-05:00"
+  },
   {
    "town": "Sandisfield",
    "category": "General",
@@ -2364,11 +2375,11 @@
   }
  ],
  "towns": {
+  "Tyringham": 7,
   "Sandisfield": 18,
   "Egremont": 40,
   "New Marlborough": 16,
   "Great Barrington": 54,
-  "Tyringham": 6,
   "BHRSD": 13,
   "Otis": 14,
   "Becket": 30,
@@ -2384,7 +2395,7 @@
    "ok": true,
    "scraped": 30,
    "items": 54,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": null
   },
   {
@@ -2394,7 +2405,7 @@
    "ok": false,
    "scraped": 0,
    "items": 8,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2404,7 +2415,7 @@
    "ok": true,
    "scraped": 5,
    "items": 40,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": null
   },
   {
@@ -2414,7 +2425,7 @@
    "ok": true,
    "scraped": 101,
    "items": 16,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": null
   },
   {
@@ -2424,18 +2435,18 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 18,
-   "checked_at": "2026-12-29T07:18:58-05:00",
-   "error": null
+   "checked_at": "2026-12-29T15:43:40-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
    "town": "Otis",
@@ -2444,17 +2455,17 @@
    "ok": true,
    "scraped": 4,
    "items": 14,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": null
   },
   {
    "town": "Tyringham",
    "name": "Tyringham News Flash",
    "url": "https://www.tyringham-ma.gov/m/newsflash?cat=1,7,17,19",
-   "ok": false,
-   "scraped": 0,
-   "items": 6,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "ok": true,
+   "scraped": 1,
+   "items": 7,
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": null
   },
   {
@@ -2464,7 +2475,7 @@
    "ok": false,
    "scraped": 0,
    "items": 30,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2474,7 +2485,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": null
   },
   {
@@ -2484,7 +2495,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-29T07:18:58-05:00",
+   "checked_at": "2026-12-29T15:43:40-05:00",
    "error": null
   }
  ]
