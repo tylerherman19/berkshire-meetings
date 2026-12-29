@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:44:21-05:00",
+ "updated": "2026-12-28T22:36:57-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,28 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Egremont",
+   "category": "General",
+   "topic": "Transportation Department",
+   "headline": "South County Connector Offers Free Rides and Extended Hours on New Year's Eve",
+   "summary": "Ring in 2027 safely! The South County Connector will offer free rides throughout New Year's Eve, Thursday, December 31, with extended service until 1:00 a.m. on New Year's Day. Residents and visitors can use this free transportation service throughout Egremont, Great Barrington, Monterey, New Marlborough, Sheffield\u2026",
+   "posted": "2026-12-28T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/844",
+   "first_seen": "2026-12-28T22:36:57-05:00"
+  },
+  {
+   "town": "New Marlborough",
+   "category": "General",
+   "topic": null,
+   "headline": "New Marlborough Digital Equity Survey - Respond by 12/30!",
+   "summary": "New Marlborough Digital Equity Survey \u2013 Five Minutes of Your Time by December 30 As we wrap up our year-long Digital Equity grant, the Broadband Committee needs your help. If you received individual technology assistance from one of our Digital Navigators, attended one of our technology workshops, or used any of the\u2026",
+   "posted": "2026-12-28T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.newmarlboroughma.gov/m/newsflash/Home/Detail/146",
+   "first_seen": "2026-12-28T22:36:57-05:00"
+  },
   {
    "town": "Great Barrington",
    "category": "General",
@@ -2408,14 +2430,14 @@
   }
  ],
  "towns": {
+  "Egremont": 41,
+  "New Marlborough": 17,
   "Great Barrington": 54,
-  "Egremont": 40,
   "Tyringham": 6,
   "BHRSD": 14,
   "Otis": 14,
   "Becket": 32,
   "Sandisfield": 18,
-  "New Marlborough": 16,
   "Sheffield": 9,
   "Alford": 5,
   "Monterey": 10
@@ -2428,7 +2450,7 @@
    "ok": true,
    "scraped": 31,
    "items": 54,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": null
   },
   {
@@ -2438,7 +2460,7 @@
    "ok": false,
    "scraped": 0,
    "items": 9,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2446,9 +2468,9 @@
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 4,
-   "items": 40,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "scraped": 5,
+   "items": 41,
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": null
   },
   {
@@ -2456,9 +2478,9 @@
    "name": "New Marlborough News & Notices",
    "url": "https://www.newmarlboroughma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 100,
-   "items": 16,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "scraped": 101,
+   "items": 17,
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": null
   },
   {
@@ -2468,7 +2490,7 @@
    "ok": false,
    "scraped": 0,
    "items": 10,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2478,7 +2500,7 @@
    "ok": false,
    "scraped": 0,
    "items": 18,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2488,7 +2510,7 @@
    "ok": true,
    "scraped": 4,
    "items": 14,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": null
   },
   {
@@ -2498,7 +2520,7 @@
    "ok": false,
    "scraped": 0,
    "items": 6,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": null
   },
   {
@@ -2508,7 +2530,7 @@
    "ok": false,
    "scraped": 0,
    "items": 32,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2518,7 +2540,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": null
   },
   {
@@ -2528,7 +2550,7 @@
    "ok": true,
    "scraped": 8,
    "items": 14,
-   "checked_at": "2026-12-28T15:44:21-05:00",
+   "checked_at": "2026-12-28T22:36:57-05:00",
    "error": null
   }
  ]
