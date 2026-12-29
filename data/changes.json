@@ -1,95 +1,14 @@
 {
- "updated": "2026-12-28T15:37:29-05:00",
+ "updated": "2026-12-29T12:43:05-05:00",
  "changes": [
   {
    "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Select Board",
-   "title": "Select Board Meeting",
-   "date": "2026-12-28",
-   "start": "18:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Board Assessors",
-   "title": "Board of Assessors Meeting",
-   "date": "2026-12-29",
-   "start": "10:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
+   "at": "2026-12-29T12:43:05-05:00",
    "town": "Richmond",
-   "board": "Board of Health",
-   "title": "Board of Health Meeting",
-   "date": "2027-01-05",
+   "board": "Board of Selectmen",
+   "title": "Board of Selectmen Meeting",
+   "date": "2026-12-30",
    "start": ""
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Board Health",
-   "title": "SBPHC Monthly Meeting",
-   "date": "2027-04-09",
-   "start": "09:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Home",
-   "title": "Planning Board Meeting",
-   "date": "2027-04-13",
-   "start": "18:30"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Home",
-   "title": "Planning Board Meeting",
-   "date": "2027-04-13",
-   "start": "19:30"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Board Health",
-   "title": "Board of Health",
-   "date": "2027-04-14",
-   "start": "17:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Board Health",
-   "title": "Board of Health POSTPONED",
-   "date": "2027-04-14",
-   "start": "17:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Conservation Commission",
-   "title": "Conservation Commission Meeting",
-   "date": "2027-04-20",
-   "start": "19:00"
-  },
-  {
-   "type": "added",
-   "at": "2026-12-28T15:37:29-05:00",
-   "town": "Sandisfield",
-   "board": "Library",
-   "title": "Library Board of Trustees Meeting",
-   "date": "2027-04-26",
-   "start": "14:00"
   }
  ]
 }
