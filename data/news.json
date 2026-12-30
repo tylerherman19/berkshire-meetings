@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:50:21-05:00",
+ "updated": "2026-12-30T12:37:01-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,28 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Great Barrington",
+   "category": "General",
+   "topic": null,
+   "headline": "ACTUAL FY2027 TAX BILLS have been mailed",
+   "summary": "Actual Q3 FY2027 = Due on or before 2/1/2027 Actual Q4 FY2027 = Due on or before 5/3/2027 Please note a second mailing reminding you on Quarter 4 will not be sent.",
+   "posted": "2026-12-30T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/279",
+   "first_seen": "2026-12-30T12:37:01-05:00"
+  },
+  {
+   "town": "Monterey",
+   "category": "General",
+   "topic": null,
+   "headline": "2027 Water Vessel Storage Lottery",
+   "summary": "The will open on January 8, 2027",
+   "posted": "2026-12-30T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.montereyma.gov/home/news/2027-water-vessel-storage-lottery-0",
+   "first_seen": "2026-12-30T12:37:01-05:00"
+  },
   {
    "town": "Tyringham",
    "category": "General",
@@ -18,6 +40,17 @@
    "date_only": true,
    "url": "https://www.tyringham-ma.gov/m/newsflash/Home/Detail/43",
    "first_seen": "2026-12-29T15:43:40-05:00"
+  },
+  {
+   "town": "Monterey",
+   "category": "General",
+   "topic": null,
+   "headline": "South County Connector To Offer Free Rides and Extended Service On New Year's Eve",
+   "summary": "The Town of Great Barrington is pleased to announce that the South County Connector (SCC) will once again offer free transportation",
+   "posted": "2026-12-28T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.montereyma.gov/home/news/south-county-connector-offer-free-rides-and-extended-service-new-years-eve",
+   "first_seen": "2026-12-30T12:37:01-05:00"
   },
   {
    "town": "Sandisfield",
@@ -163,6 +196,17 @@
    "first_seen": "2026-12-21T21:03:10-05:00"
   },
   {
+   "town": "Monterey",
+   "category": "General",
+   "topic": null,
+   "headline": "SBRSD Superintendent's Message",
+   "summary": "Please take a moment to read Southern Berkshire School District Superintendent Brian Ricca's",
+   "posted": "2026-12-18T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.montereyma.gov/home/news/sbrsd-superintendents-message",
+   "first_seen": "2026-12-30T12:37:01-05:00"
+  },
+  {
    "town": "Becket",
    "category": "General",
    "topic": null,
@@ -295,6 +339,17 @@
    "first_seen": "2026-12-15T08:50:36-05:00"
   },
   {
+   "town": "Monterey",
+   "category": "General",
+   "topic": null,
+   "headline": "SBRSD Superintendent's Newsletter",
+   "summary": "Please take some time to read Southern Berkshire Regional School District Superintendent Brian Ricca's",
+   "posted": "2026-12-11T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.montereyma.gov/home/news/sbrsd-superintendents-newsletter",
+   "first_seen": "2026-12-30T12:37:01-05:00"
+  },
+  {
    "town": "BHRSD",
    "category": "General",
    "topic": null,
@@ -370,6 +425,28 @@
    "date_only": true,
    "url": "https://www.bhrsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=99237355",
    "first_seen": "2026-12-09T20:26:10-05:00"
+  },
+  {
+   "town": "Monterey",
+   "category": "General",
+   "topic": null,
+   "headline": "Fuel Assistance for Veterans",
+   "summary": "Are you a Veteran with 1 day of military service? Including National Guard or Reservists? You may qualify for up to $500 in fuel assistance",
+   "posted": "2026-12-08T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.montereyma.gov/home/news/fuel-assistance-veterans",
+   "first_seen": "2026-12-30T12:37:01-05:00"
+  },
+  {
+   "town": "Monterey",
+   "category": "General",
+   "topic": null,
+   "headline": "Free Weatherization Supplies for Monterey Residents",
+   "summary": "The Massachusetts Department of Energy Resources (DOER) is offering free weatherization supplies through its",
+   "posted": "2026-12-08T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.montereyma.gov/home/news/free-weatherization-supplies-monterey-residents",
+   "first_seen": "2026-12-30T12:37:01-05:00"
   },
   {
    "town": "Great Barrington",
@@ -2339,53 +2416,20 @@
    "date_only": true,
    "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/803",
    "first_seen": "2026-10-03T14:39:05-04:00"
-  },
-  {
-   "town": "Great Barrington",
-   "category": "General",
-   "topic": null,
-   "headline": "TOWN PROVIDES UPDATE ON HOUSATONIC WATER WORKS, REAFFIRMS COMMITMENT TO UNINTERRUPTED SERVICE",
-   "summary": "Public Statement FOR IMMEDIATE RELEASE Great Barrington, MA (October 1, 2026) Town Provides Update on Housatonic Water Works, Reaffirms Commitment to Uninterrupted Service The Town of Great Barrington is working closely with state officials, regulators, and local partners to protect uninterrupted water service for\u2026",
-   "posted": "2026-10-01T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/224",
-   "first_seen": "2026-10-01T17:46:29-04:00"
-  },
-  {
-   "town": "Great Barrington",
-   "category": "General",
-   "topic": null,
-   "headline": "TOWN LAUNCHES SEARCH FOR NEXT SUPERINTENDENT OF PUBLIC WORKS",
-   "summary": "Media Release FOR IMMEDIATE RELEASE Great Barrington, MA (October 1, 2026) Town Launches Search for Next Superintendent of Public Works The Town of Great Barrington has launched an active recruitment for its next Superintendent of Public Works, seeking an experienced and forward-thinking leader to help guide the\u2026",
-   "posted": "2026-10-01T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.townofgbma.gov/m/newsflash/Home/Detail/223",
-   "first_seen": "2026-10-01T17:46:29-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Select Board",
-   "headline": "Egremont News Issue 138: Town News, Updates & Reminders",
-   "summary": "The October 2026 issue of the Egremont Newsletter is now available , with updates and information from Town boards, departments, and community organizations. In Issue 138 , read about the newly paved Library parking lot and a change to the Town\u2019s policy on dogs on Town property; seasonal fire and home-heating safety\u2026",
-   "posted": "2026-10-01T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/802",
-   "first_seen": "2026-10-01T13:00:07-04:00"
   }
  ],
  "towns": {
+  "Great Barrington": 53,
+  "Monterey": 16,
   "Tyringham": 7,
   "Sandisfield": 18,
-  "Egremont": 40,
+  "Egremont": 39,
   "New Marlborough": 16,
-  "Great Barrington": 54,
   "BHRSD": 13,
   "Otis": 14,
   "Becket": 30,
   "Sheffield": 8,
-  "Alford": 5,
-  "Monterey": 10
+  "Alford": 5
  },
  "sources": [
   {
@@ -2393,9 +2437,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 30,
-   "items": 54,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "scraped": 31,
+   "items": 53,
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": null
   },
   {
@@ -2405,7 +2449,7 @@
    "ok": false,
    "scraped": 0,
    "items": 8,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2414,8 +2458,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 5,
-   "items": 40,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "items": 39,
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": null
   },
   {
@@ -2425,18 +2469,18 @@
    "ok": true,
    "scraped": 101,
    "items": 16,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": null
   },
   {
    "town": "Monterey",
    "name": "Monterey Town News",
    "url": "https://www.montereyma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
-   "items": 10,
-   "checked_at": "2026-12-29T20:50:21-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
+   "ok": true,
+   "scraped": 16,
+   "items": 16,
+   "checked_at": "2026-12-30T12:37:01-05:00",
+   "error": null
   },
   {
    "town": "Sandisfield",
@@ -2445,7 +2489,7 @@
    "ok": false,
    "scraped": 0,
    "items": 18,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2455,7 +2499,7 @@
    "ok": true,
    "scraped": 4,
    "items": 14,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": null
   },
   {
@@ -2465,7 +2509,7 @@
    "ok": true,
    "scraped": 1,
    "items": 7,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": null
   },
   {
@@ -2475,7 +2519,7 @@
    "ok": false,
    "scraped": 0,
    "items": 30,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2485,7 +2529,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": null
   },
   {
@@ -2495,7 +2539,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-29T20:50:21-05:00",
+   "checked_at": "2026-12-30T12:37:01-05:00",
    "error": null
   }
  ]
