@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:37:01-05:00",
+ "updated": "2026-12-30T18:30:05-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Egremont",
+   "category": "General",
+   "topic": "Select Board",
+   "headline": "January 2027 Issue of Egremont News Is Now Available!",
+   "summary": "Start the New Year by catching up on town news, community activities, municipal updates, and upcoming events. The January 2027 issue of Egremont News (Issue 139) is now available. Highlights from this issue include: Select Board Updates: Town personnel changes, road safety, the newly formed Short-Term Rental\u2026",
+   "posted": "2026-12-30T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/845",
+   "first_seen": "2026-12-30T18:30:05-05:00"
+  },
   {
    "town": "Great Barrington",
    "category": "General",
@@ -2419,11 +2430,11 @@
   }
  ],
  "towns": {
+  "Egremont": 40,
   "Great Barrington": 53,
   "Monterey": 16,
   "Tyringham": 7,
   "Sandisfield": 18,
-  "Egremont": 39,
   "New Marlborough": 16,
   "BHRSD": 13,
   "Otis": 14,
@@ -2439,7 +2450,7 @@
    "ok": true,
    "scraped": 31,
    "items": 53,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": null
   },
   {
@@ -2449,7 +2460,7 @@
    "ok": false,
    "scraped": 0,
    "items": 8,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2457,9 +2468,9 @@
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 5,
-   "items": 39,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "scraped": 6,
+   "items": 40,
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": null
   },
   {
@@ -2469,18 +2480,18 @@
    "ok": true,
    "scraped": 101,
    "items": 16,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": null
   },
   {
    "town": "Monterey",
    "name": "Monterey Town News",
    "url": "https://www.montereyma.gov/node/1/news",
-   "ok": true,
-   "scraped": 16,
+   "ok": false,
+   "scraped": 0,
    "items": 16,
-   "checked_at": "2026-12-30T12:37:01-05:00",
-   "error": null
+   "checked_at": "2026-12-30T18:30:05-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
@@ -2489,7 +2500,7 @@
    "ok": false,
    "scraped": 0,
    "items": 18,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2499,7 +2510,7 @@
    "ok": true,
    "scraped": 4,
    "items": 14,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": null
   },
   {
@@ -2509,7 +2520,7 @@
    "ok": true,
    "scraped": 1,
    "items": 7,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": null
   },
   {
@@ -2519,7 +2530,7 @@
    "ok": false,
    "scraped": 0,
    "items": 30,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2529,7 +2540,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": null
   },
   {
@@ -2539,7 +2550,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-30T12:37:01-05:00",
+   "checked_at": "2026-12-30T18:30:05-05:00",
    "error": null
   }
  ]
