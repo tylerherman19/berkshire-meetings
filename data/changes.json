@@ -1,13 +1,31 @@
 {
- "updated": "2026-12-29T12:43:05-05:00",
+ "updated": "2026-12-30T12:27:17-05:00",
  "changes": [
   {
    "type": "added",
-   "at": "2026-12-29T12:43:05-05:00",
+   "at": "2026-12-30T12:27:17-05:00",
    "town": "Richmond",
-   "board": "Board of Selectmen",
-   "title": "Board of Selectmen Meeting",
-   "date": "2026-12-30",
+   "board": "Library Trustees",
+   "title": "Library Trustees Meeting",
+   "date": "2027-01-04",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-12-30T12:27:17-05:00",
+   "town": "Richmond",
+   "board": "Planning Board",
+   "title": "Planning Board Meeting",
+   "date": "2027-01-04",
+   "start": ""
+  },
+  {
+   "type": "added",
+   "at": "2026-12-30T12:27:17-05:00",
+   "town": "Richmond",
+   "board": "Miscellaneous",
+   "title": "Miscellaneous Meeting \u2013 Berkshire Regional Planning Commission Executive Committee",
+   "date": "2027-01-07",
    "start": ""
   }
  ]
