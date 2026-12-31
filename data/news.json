@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:49:45-05:00",
+ "updated": "2026-12-31T18:26:27-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -8,6 +8,17 @@
   "General"
  ],
  "items": [
+  {
+   "town": "Egremont",
+   "category": "General",
+   "topic": "Agricultural Commission",
+   "headline": "Winter Farm Happenings: Discover and Support Egremont's Agricultural Community",
+   "summary": "Winter 2027 is a wonderful time to explore and support Egremont's agricultural community. From fresh local produce and maple sugaring to horseback riding and community initiatives, our farms offer plenty to enjoy throughout the colder months. Here are a few seasonal highlights: Blue Rider Stables: Enjoy open houses\u2026",
+   "posted": "2026-12-31T00:00:00-05:00",
+   "date_only": true,
+   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/846",
+   "first_seen": "2026-12-31T18:26:27-05:00"
+  },
   {
    "town": "Egremont",
    "category": "General",
@@ -2430,7 +2441,7 @@
   }
  ],
  "towns": {
-  "Egremont": 40,
+  "Egremont": 41,
   "Great Barrington": 53,
   "Monterey": 16,
   "Tyringham": 7,
@@ -2450,7 +2461,7 @@
    "ok": true,
    "scraped": 30,
    "items": 53,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": null
   },
   {
@@ -2460,7 +2471,7 @@
    "ok": false,
    "scraped": 0,
    "items": 8,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2468,9 +2479,9 @@
    "name": "Egremont News Flash",
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
-   "scraped": 6,
-   "items": 40,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "scraped": 7,
+   "items": 41,
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": null
   },
   {
@@ -2480,7 +2491,7 @@
    "ok": true,
    "scraped": 101,
    "items": 16,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": null
   },
   {
@@ -2490,18 +2501,18 @@
    "ok": false,
    "scraped": 0,
    "items": 16,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": false,
-   "scraped": 0,
+   "ok": true,
+   "scraped": 20,
    "items": 18,
-   "checked_at": "2026-12-31T12:49:45-05:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
+   "checked_at": "2026-12-31T18:26:27-05:00",
+   "error": null
   },
   {
    "town": "Otis",
@@ -2510,7 +2521,7 @@
    "ok": true,
    "scraped": 4,
    "items": 14,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": null
   },
   {
@@ -2520,7 +2531,7 @@
    "ok": true,
    "scraped": 1,
    "items": 7,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": null
   },
   {
@@ -2530,7 +2541,7 @@
    "ok": false,
    "scraped": 0,
    "items": 30,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2540,7 +2551,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": null
   },
   {
@@ -2550,7 +2561,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-31T12:49:45-05:00",
+   "checked_at": "2026-12-31T18:26:27-05:00",
    "error": null
   }
  ]
