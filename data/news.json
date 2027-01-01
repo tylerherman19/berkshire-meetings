@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:06:06-05:00",
+ "updated": "2027-01-01T18:30:37-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2439,7 +2439,7 @@
    "ok": true,
    "scraped": 24,
    "items": 53,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": null
   },
   {
@@ -2449,7 +2449,7 @@
    "ok": false,
    "scraped": 0,
    "items": 8,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2459,7 +2459,7 @@
    "ok": true,
    "scraped": 7,
    "items": 39,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": null
   },
   {
@@ -2469,7 +2469,7 @@
    "ok": true,
    "scraped": 101,
    "items": 16,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": null
   },
   {
@@ -2479,7 +2479,7 @@
    "ok": false,
    "scraped": 0,
    "items": 16,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
@@ -2489,7 +2489,7 @@
    "ok": false,
    "scraped": 0,
    "items": 18,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
@@ -2499,7 +2499,7 @@
    "ok": true,
    "scraped": 4,
    "items": 14,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": null
   },
   {
@@ -2509,7 +2509,7 @@
    "ok": true,
    "scraped": 1,
    "items": 7,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": null
   },
   {
@@ -2519,7 +2519,7 @@
    "ok": false,
    "scraped": 0,
    "items": 30,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2529,7 +2529,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": null
   },
   {
@@ -2539,7 +2539,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2027-01-01T13:06:06-05:00",
+   "checked_at": "2027-01-01T18:30:37-05:00",
    "error": null
   }
  ]
