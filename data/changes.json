@@ -1,4 +1,230 @@
 {
- "updated": "2026-12-31T12:42:16-05:00",
- "changes": []
+ "updated": "2027-01-01T12:56:14-05:00",
+ "changes": [
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-02",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "Parks Commissioners",
+   "title": "Parks Commissioners",
+   "date": "2027-01-04",
+   "start": "17:15"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "Board of Library Trustees Regular Meeting",
+   "title": "Board of Library Trustees Regular Meeting",
+   "date": "2027-01-04",
+   "start": "17:30"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "W.E.B. Du Bois Legacy Committee",
+   "title": "W.E.B. Du Bois Legacy Committee",
+   "date": "2027-01-04",
+   "start": "17:30"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-05",
+   "start": "07:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "Great Barrington Fire District Prudential Committee",
+   "title": "Great Barrington Fire District Prudential Committee",
+   "date": "2027-01-05",
+   "start": "16:30"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Tyringham",
+   "board": "Curriculum Subcommittee of Lee School Committee -Meeting 1.5.2027",
+   "title": "Curriculum Subcommittee of Lee School Committee -Meeting 1.5.2027",
+   "date": "2027-01-05",
+   "start": "17:15"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "Community Preservation Community",
+   "title": "Community Preservation Community",
+   "date": "2027-01-05",
+   "start": "17:30"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "Community Preservation Community",
+   "title": "Community Preservation Community",
+   "date": "2027-01-06",
+   "start": "17:30"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "Berkshire Regional Planning Commission Executive Committee",
+   "title": "Berkshire Regional Planning Commission Executive Committee",
+   "date": "2027-01-07",
+   "start": "16:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Tyringham",
+   "board": "Berkshire Regional Planning -Meeting 1.7.2027",
+   "title": "Berkshire Regional Planning -Meeting 1.7.2027",
+   "date": "2027-01-07",
+   "start": "16:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "BERKSHIRE HILLSREGIONAL SCHOOL DISTRICT School Committee Budget Planning Working Group Meeting",
+   "title": "BERKSHIRE HILLSREGIONAL SCHOOL DISTRICT School Committee Budget Planning Working Group Meeting",
+   "date": "2027-01-07",
+   "start": "16:45"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-09",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Community Cafe",
+   "title": "Community Cafe",
+   "date": "2027-01-09",
+   "start": "10:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Select Board",
+   "title": "Select Board Meeting",
+   "date": "2027-01-11",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-12",
+   "start": "07:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Great Barrington",
+   "board": "BERKSHIRE HILLS REGIONAL SCHOOL DISTRICT - MONUMENT MOUNTAIN REGIONAL HIGH SCHOOL BUILDING COMMITTEE (SBC) - FINANCE SUBCOMMITTEE MEETING",
+   "title": "BERKSHIRE HILLS REGIONAL SCHOOL DISTRICT - MONUMENT MOUNTAIN REGIONAL HIGH SCHOOL BUILDING COMMITTEE (SBC) - FINANCE SUBCOMMITTEE MEETING",
+   "date": "2027-01-12",
+   "start": "12:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Planning Board",
+   "title": "Planning Board Meeting",
+   "date": "2027-01-13",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-16",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-19",
+   "start": "07:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Conservation Commission",
+   "title": "Conservation Commission Meeting",
+   "date": "2027-01-20",
+   "start": "17:30"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-23",
+   "start": "08:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Select Board",
+   "title": "Select Board Meeting",
+   "date": "2027-01-25",
+   "start": "18:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-26",
+   "start": "07:00"
+  },
+  {
+   "type": "added",
+   "at": "2027-01-01T12:56:14-05:00",
+   "town": "Alford",
+   "board": "Highway",
+   "title": "Transfer Station",
+   "date": "2027-01-30",
+   "start": "08:00"
+  }
+ ]
 }
