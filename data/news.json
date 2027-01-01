@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:26:27-05:00",
+ "updated": "2027-01-01T13:06:06-05:00",
  "retention_days": 90,
  "categories": [
   "Road closures",
@@ -2416,32 +2416,10 @@
    "date_only": true,
    "url": "https://townofotisma.com/news_detail_T12_R110.php",
    "first_seen": "2026-10-05T15:14:01-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Police Department",
-   "headline": "Fall 2026 Hunting Season Is Underway in Massachusetts",
-   "summary": "With fall underway, hunters, hikers, dog walkers, and others enjoying Egremont\u2019s woods and trails should know that several Massachusetts hunting seasons are open or will open soon. According to MassWildlife, key 2026 fall hunting dates include: Black bear: September 7\u2013December 12 Deer \u2014 archery: October 5\u2013November 28\u2026",
-   "posted": "2026-10-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/804",
-   "first_seen": "2026-10-03T14:39:05-04:00"
-  },
-  {
-   "town": "Egremont",
-   "category": "General",
-   "topic": "Council on Aging",
-   "headline": "Council on Aging Newsletter: Fall and Winter Programs, Services and Events",
-   "summary": "The Egremont Council on Aging\u2019s 2026/2027 newsletter is packed with information to help older residents stay active, connected, and informed throughout the fall and winter. Inside, readers will find updates on COA programs and staff , including a welcome to new COA Assistant Melanie Vicneire; information about Tai Chi\u2026",
-   "posted": "2026-10-03T00:00:00-04:00",
-   "date_only": true,
-   "url": "https://www.egremont-ma.gov/m/newsflash/Home/Detail/803",
-   "first_seen": "2026-10-03T14:39:05-04:00"
   }
  ],
  "towns": {
-  "Egremont": 41,
+  "Egremont": 39,
   "Great Barrington": 53,
   "Monterey": 16,
   "Tyringham": 7,
@@ -2459,9 +2437,9 @@
    "name": "Great Barrington News Flash",
    "url": "https://www.townofgbma.gov/m/newsflash?cat=1",
    "ok": true,
-   "scraped": 30,
+   "scraped": 24,
    "items": 53,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": null
   },
   {
@@ -2471,7 +2449,7 @@
    "ok": false,
    "scraped": 0,
    "items": 8,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sheffieldma.gov/news"
   },
   {
@@ -2480,8 +2458,8 @@
    "url": "https://www.egremont-ma.gov/m/newsflash?cat=40,27,44,23,25,42,45,34,35,18,29,24,26,43,41,20,39,32,21,1,36,17,9,37,28,16,30,19,22,33,31,38,6,46",
    "ok": true,
    "scraped": 7,
-   "items": 41,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "items": 39,
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": null
   },
   {
@@ -2491,7 +2469,7 @@
    "ok": true,
    "scraped": 101,
    "items": 16,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": null
   },
   {
@@ -2501,18 +2479,18 @@
    "ok": false,
    "scraped": 0,
    "items": 16,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.montereyma.gov/node/1/news"
   },
   {
    "town": "Sandisfield",
    "name": "Sandisfield Town News",
    "url": "https://www.sandisfieldma.gov/node/1/news",
-   "ok": true,
-   "scraped": 20,
+   "ok": false,
+   "scraped": 0,
    "items": 18,
-   "checked_at": "2026-12-31T18:26:27-05:00",
-   "error": null
+   "checked_at": "2027-01-01T13:06:06-05:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sandisfieldma.gov/node/1/news"
   },
   {
    "town": "Otis",
@@ -2521,7 +2499,7 @@
    "ok": true,
    "scraped": 4,
    "items": 14,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": null
   },
   {
@@ -2531,7 +2509,7 @@
    "ok": true,
    "scraped": 1,
    "items": 7,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": null
   },
   {
@@ -2541,7 +2519,7 @@
    "ok": false,
    "scraped": 0,
    "items": 30,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofbecket.org/node/1/news"
   },
   {
@@ -2551,7 +2529,7 @@
    "ok": true,
    "scraped": 1,
    "items": 5,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": null
   },
   {
@@ -2561,7 +2539,7 @@
    "ok": true,
    "scraped": 8,
    "items": 13,
-   "checked_at": "2026-12-31T18:26:27-05:00",
+   "checked_at": "2027-01-01T13:06:06-05:00",
    "error": null
   }
  ]
